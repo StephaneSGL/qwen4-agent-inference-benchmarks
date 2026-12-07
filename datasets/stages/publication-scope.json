@@ -12,7 +12,9 @@
     "studies.jsonl": "Source file and SHA-256, projected public file and SHA-256, hardware, scope and primary reference per study. The CSV contains the same rows.",
     "native-input-fingerprints.jsonl": "256 numbered stock inputs with reference, native tokenizer and generation-route token counts and hashes. Case numbers follow the archived CPU replay order; source strings are omitted.",
     "input-fingerprints.jsonl": "118 native-render hashes, request counts and public source identifiers. Opaque upstream item IDs are omitted where the stable file, line and variant identify the record. Six long-window variants and repeated issue IDs are not independent samples.",
-    "receipts/": "Structured measurement projections. Only selected fields are exported. Free-form strings, machine paths, commands, full messages and token-ID transcripts are omitted. A source checksum identifies the original file and a separate checksum identifies each public projection."
+    "receipts/": "Structured measurement projections. Only selected fields are exported. Free-form strings, machine paths, commands, full messages and token-ID transcripts are omitted. A source checksum identifies the original file and a separate checksum identifies each public projection.",
+    "input-fingerprints.csv": "CSV view of input-fingerprints.jsonl with identical rows. Empty optional values represent JSON null.",
+    "native-input-fingerprints.csv": "CSV view of native-input-fingerprints.jsonl with identical rows. Empty optional values represent JSON null."
   },
   "selected_metrics": 365,
   "studies": 44,

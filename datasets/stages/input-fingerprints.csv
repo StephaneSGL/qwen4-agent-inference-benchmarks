@@ -1,0 +1,119 @@
+file,line,part,category,messages,input_tokens,max_output,token_ids_sha256,source_id
+short.jsonl,1,,mt_bench,1,44,256,909d92b7b72a986b91978f2f35b1d9697a76b3e9c8826db48847fc6b8b1ef380,spec-bench/81
+short.jsonl,2,,mt_bench,1,68,256,3b36a3db4b20b128009ef5486f8b5b2d71b17186c1853fb0fc2acf72e12a4eed,spec-bench/82
+short.jsonl,3,,mt_bench,1,79,256,8d683b6fbfd39fa2e7781580bdc91175fccfd6a9b9943c9b777c250081efab7c,spec-bench/83
+short.jsonl,4,,mt_bench,1,61,256,1aa5bf158253a23f4de40dd153876caf83afa2a4a03d822cf8a968758770a8ff,spec-bench/84
+short.jsonl,5,,mt_bench,1,44,256,0989361a665a35067a7442ce1ea8b51bddcf43ca232be1dffde1c1a798cc6f6c,spec-bench/85
+short.jsonl,6,,mt_bench,1,52,256,fe80c4dad2c2a0e2cb5a65e6640df2d837248a44576086930461a3d193c3b0b2,spec-bench/86
+short.jsonl,7,,mt_bench,1,54,256,0050ac0c1c0276a7ba8395260150342f7d5958bb086e86a84bfa97420ec117de,spec-bench/87
+short.jsonl,8,,mt_bench,1,52,256,b70eb28dcfcc922d4aa895f2b8d03db0578214736a3b527acc8c81cbf31b3962,spec-bench/88
+short.jsonl,9,,mt_bench,1,63,256,0ca8c198769ebac6ea2900f4694d20f64d157f9ce9925fd82d90cf47b91116a3,spec-bench/89
+short.jsonl,10,,mt_bench,1,118,256,e7be8ef5167436e5afa9ffcb19c85cb3ae93e1f060a1e2b2c3e919937310d874,spec-bench/90
+short.jsonl,11,,translation,1,47,256,accc16950512f207ac70d72cfa8037598a3c45fd3446460c6ff50e1de761f1c2,spec-bench/161
+short.jsonl,12,,translation,1,66,256,9810a84f02a62cb1e9134129848af220084960753dd597aa26cc8cc86f30fb38,spec-bench/162
+short.jsonl,13,,translation,1,68,256,91cdc8a7c839c57c4e6aabf15acad622b9f949dd180161c4ff95b8923df8880f,spec-bench/163
+short.jsonl,14,,translation,1,37,256,7e7d4ab1db238b5b5805ff3236c87a36be41f28ac5cc91462a0cfca44461d3a0,spec-bench/164
+short.jsonl,15,,translation,1,40,256,e5b71fdfed20e5b34c593983856714e7a79995bef95803ab605d6b2a402ea29f,spec-bench/165
+short.jsonl,16,,translation,1,78,256,e72ee4a94b2e7ad8b8f63402e9b52b9f8d69361338b2c7ffb8aa57ec5dd7316f,spec-bench/166
+short.jsonl,17,,translation,1,55,256,00821997cc8101bbdda74f8e810378c33f155f650b45ecb62874690413d68468,spec-bench/167
+short.jsonl,18,,translation,1,51,256,7ecd74c223efac66e015cc5105d3387f5ccf2fc6345bea084a38d3567c1f2b70,spec-bench/168
+short.jsonl,19,,translation,1,53,256,137c4ec3a581fbd8a7311a938d90e372ab055de218c2ab2178b431970264529c,spec-bench/169
+short.jsonl,20,,translation,1,46,256,d921c664c021e6997531c2bc6626a2b6792474c1d0f7de319c6b8f93f6d463c5,spec-bench/170
+short.jsonl,21,,summarization,1,699,256,3eb233ed6847c48918dcae17234ffb07565e3a8e4fa16674944b6885bc3bfc7e,spec-bench/241
+short.jsonl,22,,summarization,1,654,256,b74e5fc7ddac1c510f2c476a2bcbeb24800bc45fd7c7a8ba26c98eff7265927c,spec-bench/242
+short.jsonl,23,,summarization,1,605,256,a03f8203b422b9b2ea2f499389cf61d18f588830715e551001625a2a6b36eb54,spec-bench/243
+short.jsonl,24,,summarization,1,882,256,3a89e609cc5cde63e6df71ac3fca6822692c42de4213306768d6f12b0bddd95e,spec-bench/244
+short.jsonl,25,,summarization,1,413,256,8232922ed492ce69d977286eaf5b3a2676424c10a62ce32fea6f760d89ca7ffa,spec-bench/245
+short.jsonl,26,,summarization,1,755,256,eb7ebc01cccc94978973662bd0b0af5a760dd8bd5939bb53ddf3a4b18e9f42f3,spec-bench/246
+short.jsonl,27,,summarization,1,698,256,56278020d7bffdaaced4b5438c9fd474f401a715ee32dc65cf0ba4122ccc3992,spec-bench/247
+short.jsonl,28,,summarization,1,1143,256,cc24bd083c12efdff86902e6c09083c14cd06b941cd191d984984bbb77d5f480,spec-bench/248
+short.jsonl,29,,summarization,1,624,256,899e4d076061b0fd0a125c3bbfad40e370afbb35e266c744b00bce303e6db79c,spec-bench/249
+short.jsonl,30,,summarization,1,449,256,3e618231ebf6e602ab4dd61b348f3e28bf6dd72e7010729cbd546caf9cc25e84,spec-bench/250
+short.jsonl,31,,qa,1,32,256,79454b15da9912e45547058f9d7f0c28b27eea366516216096fe4cc01be15f04,spec-bench/321
+short.jsonl,32,,qa,1,36,256,15ed8d6bb1756cb4892350448cee70cf805206638921f8f7c19432c3edf442bd,spec-bench/322
+short.jsonl,33,,qa,1,33,256,eb4186ce0af47a80c77d2b385cc55a19af1de1bc3262c6f94b5183bea9c7890c,spec-bench/323
+short.jsonl,34,,qa,1,32,256,d27101fe7cda2d3e1843efcd42518a86afd46deda9bff72bfc318687e7aa0f8f,spec-bench/324
+short.jsonl,35,,qa,1,32,256,094b02302daad8fe177495cc0b34e70dbb00b8b1fe4fa4e038d4b858b0850a95,spec-bench/325
+short.jsonl,36,,qa,1,33,256,fa8c7393c055b5593e02dab187aa3b9c45f0c11be977d52b710eecd1cb006f98,spec-bench/326
+short.jsonl,37,,qa,1,34,256,6a67b8e53898b3b2f430ba37b45e757e316276cb617ef57e9c0293364436e5d9,spec-bench/327
+short.jsonl,38,,qa,1,33,256,7b65f8414cf22662a0aa8488133cd2ff3df654cb7c7b9e8556927c030598b536,spec-bench/328
+short.jsonl,39,,qa,1,31,256,a2ce999b45e5a192fc310ef684ace4d6aad3847f1a53c2d467b4371207070c1f,spec-bench/329
+short.jsonl,40,,qa,1,33,256,c251dcda6475078ca9713fd58f55e0b88f8ecc7db22056979dcf8ce4426c52c4,spec-bench/330
+short.jsonl,41,,math_reasoning,1,77,256,add8219d3e2c4decc1d01518902e532ba3e4c036c75f115af7298e8ec5347c21,spec-bench/401
+short.jsonl,42,,math_reasoning,1,73,256,b9b03b89c5ac0ae49a9d33e08b5b4b86eec2e03cfd6d83bb63c59b274a1e1ab1,spec-bench/402
+short.jsonl,43,,math_reasoning,1,63,256,bf805d553e6dffe01e4e04db7ddc99aaa3f4b5181a5c6f8f59c5049a8a59d0f7,spec-bench/403
+short.jsonl,44,,math_reasoning,1,119,256,9ef57e9d9c9d50c9d858d17fb194299c8f69f166dc74c63296109405a90c788f,spec-bench/404
+short.jsonl,45,,math_reasoning,1,129,256,8af6f9de7cc2c083f1c73fba122440058194e405c02a4c6971950d9effe2c6f0,spec-bench/405
+short.jsonl,46,,math_reasoning,1,63,256,936cc7f3685370a791e934064da420991acd850415a353de83abb2b18454d222,spec-bench/406
+short.jsonl,47,,math_reasoning,1,63,256,b4428f134faf0919dcd5aa34ab271a9f5473a9ab4d3de79b694fcd73d82452a2,spec-bench/407
+short.jsonl,48,,math_reasoning,1,67,256,35fe1e8717e56e6b83a199d99560dd9ff6e82c650f439f815459f5774ceb3774,spec-bench/408
+short.jsonl,49,,math_reasoning,1,90,256,125a3b889f197f141f6a6e9d2188274da6def129a88a92fc782ac346d15942de,spec-bench/409
+short.jsonl,50,,math_reasoning,1,87,256,e5b3a98e35f1f3ea6c7cfb969eacf5234d608add9c017d2bca0db0519221b29a,spec-bench/410
+short.jsonl,51,,rag,1,665,256,7c72fe5ed8db9595822ae6ca8cfb20008c1eca178a2e607003f61c6efa1a270e,spec-bench/481
+short.jsonl,52,,rag,1,736,256,43c5006d12d755de4c794e15ac36eef05e8451d2ca7e72a5087a1f7c4950d081,spec-bench/482
+short.jsonl,53,,rag,1,799,256,2f6e199e71ff4a1c289e464893d090241d2773a94b2d96c34a305de42513402b,spec-bench/483
+short.jsonl,54,,rag,1,675,256,457d9ab2a1adc20a7842578314772c4740b2782188137a66f1ccf87d4f15a275,spec-bench/484
+short.jsonl,55,,rag,1,718,256,e7c7c61761a4316860f9c96d5384f269f8750cdf9bd104b3509562b4af55c7a9,spec-bench/485
+short.jsonl,56,,rag,1,772,256,5c359e2eaaa0cdd60ab1e3a1ea94dd9b928b27d7ec0eb9083f522776aa6261ab,spec-bench/486
+short.jsonl,57,,rag,1,715,256,d9f224fc22d0ee977263bdec5453bfe9e63ac216c99228db3526afdfeee7b0ea,spec-bench/487
+short.jsonl,58,,rag,1,705,256,b439875df53ec28eeedb57e5be58e3b4d4e391a9bdaf40433e4baf64d84ff3c8,spec-bench/488
+short.jsonl,59,,rag,1,758,256,7b406407964deec473cfe9dcae4fc4a8b02489a4560125df12dae812731e3c0d,spec-bench/489
+short.jsonl,60,,rag,1,803,256,c77864037fd960e7a89943c56d18315b0cb7b78f0d6d8385f3195d68243aa314,spec-bench/490
+code.jsonl,1,,code (HumanEval),1,160,384,2228528bcbff945751022a45b96f4c4f09c2038f770329ad716b126e49e00629,HumanEval/0
+code.jsonl,2,,code (HumanEval),1,152,384,c8fbc2446b020dc0e72e264f272c64b6191d0f28e3a72261bdd0e15b1732b5f0,HumanEval/1
+code.jsonl,3,,code (HumanEval),1,121,384,a02133e7660ca810437413f6ddfbe6f08fff97e0d6e2fc6fa8a205c135455b77,HumanEval/2
+code.jsonl,4,,code (HumanEval),1,155,384,59ce4e66a4390be120d9064a8399d0e25c80b3828b049b31549afe7cbc377c9f,HumanEval/3
+code.jsonl,5,,code (HumanEval),1,154,384,b2826263bf48da484596e8fc7a960a9df61bd87d65f191ac759093723d8eda14,HumanEval/4
+code.jsonl,6,,code (HumanEval),1,130,384,8d0ad1944417cdc99a90a74c4dc102042d81d95161c153c8ec222c23af4cf928,HumanEval/5
+code.jsonl,7,,code (HumanEval),1,150,384,d08901bbd60dcc26bcd9fcd5da8d63fc13e8e3d0640bea930f5a7af7833423a7,HumanEval/6
+code.jsonl,8,,code (HumanEval),1,130,384,af22306b0ed83add8cd111b1616cb226bd6717e5f65c379594f714f479196295,HumanEval/7
+code.jsonl,9,,code (HumanEval),1,152,384,e62a57c5f2632a570c16f08a55a8ef2aa9dfca692e5fdc489dea1b64c26215dd,HumanEval/8
+code.jsonl,10,,code (HumanEval),1,136,384,eed040cb7aec994f6149208e6552a5729a1af297257cbb2dce540644ab49d89e,HumanEval/9
+code.jsonl,11,,code (HumanEval),1,186,384,c354b466eed92c1e8a51578aeff179e5dbb9401f7d9416f5068a143daabda1ff,HumanEval/10
+code.jsonl,12,,code (HumanEval),1,119,384,961bda131ccc8ce4543795546e1cd9af711fd96d0c157db822d96435238109b0,HumanEval/11
+code.jsonl,13,,code (HumanEval),1,141,384,c2494593d2c7a6da4439f45e1f3c6877c55a9b1900401ea1eb5ee8196f05ebdd,HumanEval/12
+code.jsonl,14,,code (HumanEval),1,107,384,e2e31f54c7e9edcf68bfd0a592c80d0d188d256e989a80315c349372eff4c33e,HumanEval/13
+code.jsonl,15,,code (HumanEval),1,94,384,78f835ee7894d355a27efb749a4ab2da9f0b75aaf038f704d2bab378000ccfc9,HumanEval/14
+code.jsonl,16,,code (HumanEval),1,106,384,eadda7315e92e7ba1db58bfc903f3dab79a05150548bdbd1646c08754eb86c6e,HumanEval/15
+code.jsonl,17,,code (HumanEval),1,105,384,cc7697de19bbf8569d05e92ada60ca51786aa61d56a40a7b7e8baa8d3ddde938,HumanEval/16
+code.jsonl,18,,code (HumanEval),1,210,384,2e9d01b11a6f909498b18f8165a2341a7400ac0a0205888278ddee6563c8bf3b,HumanEval/17
+code.jsonl,19,,code (HumanEval),1,125,384,79a2e2e3f0563a99c4de18461f75568fb89b5a3d7d035478b4901be3b27c46ba,HumanEval/18
+code.jsonl,20,,code (HumanEval),1,142,384,c101f2a98d05ea503fee574fd27aede1b2a7596ec119522c1b7b09527d1eb8c5,HumanEval/19
+agent.jsonl,1,2,agent,2,2339,256,9fd4f582c6837b175b7720e65f7b515a9999f6a774e3e53efda63cecb0524f0a,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,4,agent,4,2733,256,1323d329b9fab336ab4c6d205e3e69517ffb96f993c0a4ba58d6fb704e8fe4dd,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,6,agent,6,2873,256,455bae034cc7e856acb80576fb6da8be03ea8cd8eca82dc75284fb44026b0436,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,8,agent,8,3041,256,e185b6a3dec5c9480f2af7fc5287ec77e5285b9a7fe1e531f71d5c7824e7535a,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,10,agent,10,3162,256,f6c8439872654fad88dbe596dec6155f8d676bba0ab7155d3dcb9a5f13e4f035,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,12,agent,12,3317,256,f271167f12dfe85f7d2b60e1fdc13d17820018f9eaf8a6abc10bc0ee913202ea,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,14,agent,14,4663,256,059d7a4ef4be0e362e3d2e08d845711876ac2573a05be6f881beea3ecc871077,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,1,16,agent,16,6068,256,c9adc2d2ea619ab0c8f8c8c163741460b97e1ac748fecc67363de3f81359174c,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,2,agent,2,2339,256,9fd4f582c6837b175b7720e65f7b515a9999f6a774e3e53efda63cecb0524f0a,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,4,agent,4,2734,256,82db1cef2604d1a306b15e71210b61be8b5cf889defa345a37884651ec98c0dc,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,6,agent,6,4163,256,b812e3913556b598504b2dc3bf7c8e18135c73ad33f6865b9b2fe36d290dc05d,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,8,agent,8,5045,256,ce890356134bead310d90a4a50fe2621bd62a5dad026d939d0d0b301e7741873,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,10,agent,10,5785,256,ab510379fcf1e729068631effa1678b304773818f73eee93b657dd9886495e52,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,12,agent,12,6400,256,a314efda060875d3c30383083b091b11dc4fe55be75ae3462977b870d81836c6,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,14,agent,14,7053,256,1d2a81a21c45abde8fb85d3b7bbf3ff28937793fbf86fe2f9a93771a29742fab,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,2,16,agent,16,7721,256,eb4846054edce5b0c0fd9f9ffb6d1a8260c221712855dd133f398d3ff76d9934,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,2,agent,2,2339,256,9fd4f582c6837b175b7720e65f7b515a9999f6a774e3e53efda63cecb0524f0a,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,4,agent,4,2734,256,3c2aea8770f2857fa962b9d061fa0091e0c397df2bf81b2e3e2ef84209991042,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,6,agent,6,4128,256,aa2aff40bbc011ad3d5bb7c2ea4624ff2c357ffbeb346ff0243a88fe6d43b911,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,8,agent,8,5578,256,a489002f55cf3956a60374ff099329fe80d94952d82952f193b1aad17f8e840d,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,10,agent,10,7011,256,f38a9ce76aada242cf420e82006493cde7703f281142e8724c8da5f9d5b7240a,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,12,agent,12,8741,256,cd78f3bc8e4392e2e02c2d300d98940dacb3760fc2ce5fa96f59aacf47e7e19d,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,14,agent,14,9085,256,ba05ecb446e4b522bafc06a9d2916cc2127057f23347a7c0a42f4eb98c947658,swe-agent/AnalogJ__lexicon-336
+agent.jsonl,3,16,agent,16,10585,256,43a5cdb72b7a1cfc3396539b8a8e0b7fa977c9e88625b22a29049dada04801c4,swe-agent/AnalogJ__lexicon-336
+long.jsonl,1,4096,long,1,2055,256,4331aeb1d8da95ba0f3ad8c9bb95d8b715f0c6d4d0db78365ac2a536c176dd8c,
+long.jsonl,1,4096,long,1,2055,256,30e0a7d4de4ef8cc8e49fb400f72c6fa4509219ce25f43a92bc9fcf36e370d96,
+long.jsonl,1,4096,long,1,2055,256,d520afa0c555e72859f2f1fec9ad903686ffc06dee9c63e942d9476417d474d9,
+long.jsonl,1,8192,long,1,6168,256,5534cc755764650d4b2351f70293999b69ccd67b5c888d9ad497e96c9d344fb5,
+long.jsonl,1,8192,long,1,6168,256,d62b34e85b975e20c50ba58a8ea3b17adc10e0f076c797680d2aff9192006b41,
+long.jsonl,1,8192,long,1,6168,256,3bba1ce48f1fa75540c0ee722f1e84275e35c3f5cc5dbddf885f6a279d2a24c4,
+long.jsonl,1,16384,long,1,13520,256,1bf521355e02fe32f3af87941aac2f0bf02ca15951d831e55a489ccb1adf60d3,
+long.jsonl,1,16384,long,1,13520,256,a19c12fe0ec1a5e535c961d7a9b9855979e3ef66128427a9a632d41ad411d8bc,
+long.jsonl,1,16384,long,1,13520,256,c818d88aa27bc71931ad5fd0c8101e4093e30c12172c101e97e8d68ac9fb3ff9,
+long.jsonl,1,32768,long,1,29380,256,30a4d3dcc8312e4b2af5ef1e80c9327a99d53655b8d75feccb642034eacf1859,
+long.jsonl,1,32768,long,1,29380,256,c4a7307c055d3924420bc66084639ace75815a99b6fabd4e0e24637c3e965dd5,
+long.jsonl,1,32768,long,1,29380,256,d414d6373a70060b196de8c093c944840190ba64c8251d91fca4207e997c346d,
+long.jsonl,1,229376,long,1,242523,256,fb87380755f372d07b291b3b34ca9af07eda6c6fb4fdd3f46c90da529cec573f,
+long.jsonl,1,512000,long,1,544345,256,1ab82a62fe6af0b89f2b8e13c55022c49c80a5121a33d0edad2bdd0176ca14e2,
