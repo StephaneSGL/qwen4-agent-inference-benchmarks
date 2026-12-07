@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "Please cite this benchmark when using its results."
+title: "Qwen4 agent inference benchmarks"
+authors:
+  - name: "StephaneSGL"
+date-released: 2026-12-07
+license: Apache-2.0
+repository-code: https://github.com/StephaneSGL/qwen4-agent-inference-benchmarks

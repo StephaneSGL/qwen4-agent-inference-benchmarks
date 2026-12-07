@@ -1,0 +1,20 @@
+{
+  "tables": {
+    "turns.csv": "One row per completed model response. prompt includes cached input; wall_s is model call wall time. reasoning_chars counts characters; message_sha256 fingerprints the recorded message. action_names_json contains tool names in call order. No individual response token count exists for a request still in flight at timeout.",
+    "gpu-samples.csv": "One device-wide nvidia-smi sample per row. worker_s starts at worker startup; phase distinguishes setup, mission and shutdown. gpu_busy_pct records sampled accelerator activity.",
+    "milestones.csv": "One recorded progress checkpoint. elapsed_s starts at mission entry; exact and submitted count journals. No document IDs were recorded at these checkpoints.",
+    "compactions.csv": "One history compaction. before and after count input tokens under the native tokenizer. removed_messages counts discarded history messages.",
+    "hardware-profiles.json": "Captured model revisions, image digests, hardware, checked serve settings and command arguments. Transient model paths appear as placeholders. The startup failure has no active model profile.",
+    "raw/": "Byte-preserved GPU samples, final checkpoint records and DavidAU draft-token counters. Each public file is bound to its collector SHA-256 in provenance.json."
+  },
+  "missing_values": {
+    "power_w": "An empty value means nvidia-smi did not report power."
+  },
+  "units": {
+    "worker_s": "seconds since worker startup",
+    "elapsed_s": "seconds since mission startup",
+    "device_used_mib": "MiB on the complete device",
+    "gpu_busy_pct": "percent",
+    "power_w": "watts"
+  }
+}

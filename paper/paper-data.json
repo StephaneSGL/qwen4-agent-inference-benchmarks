@@ -1,0 +1,474 @@
+{
+  "title": "Closing the warehouse shift",
+  "publisher": "StephaneGSL",
+  "date": "7 December 2026",
+  "hardware": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "context_tokens": 262144,
+  "mission_seed": 20261207,
+  "systems": {
+    "Qwen4": {
+      "milestones": [
+        {
+          "seconds": 0.701,
+          "submitted": 0,
+          "exact": 0
+        },
+        {
+          "seconds": 75.643,
+          "submitted": 36,
+          "exact": 33
+        },
+        {
+          "seconds": 147.088,
+          "submitted": 84,
+          "exact": 79
+        },
+        {
+          "seconds": 224.581,
+          "submitted": 136,
+          "exact": 130
+        },
+        {
+          "seconds": 288.819,
+          "submitted": 176,
+          "exact": 170
+        },
+        {
+          "seconds": 353.418,
+          "submitted": 216,
+          "exact": 209
+        },
+        {
+          "seconds": 425.454,
+          "submitted": 264,
+          "exact": 257
+        },
+        {
+          "seconds": 489.892,
+          "submitted": 304,
+          "exact": 295
+        },
+        {
+          "seconds": 550.567,
+          "submitted": 344,
+          "exact": 333
+        },
+        {
+          "seconds": 614.52,
+          "submitted": 384,
+          "exact": 372
+        },
+        {
+          "seconds": 679.659,
+          "submitted": 424,
+          "exact": 412
+        },
+        {
+          "seconds": 756.004,
+          "submitted": 476,
+          "exact": 463
+        },
+        {
+          "seconds": 819.633,
+          "submitted": 516,
+          "exact": 502
+        },
+        {
+          "seconds": 879.725,
+          "submitted": 556,
+          "exact": 541
+        },
+        {
+          "seconds": 948.825,
+          "submitted": 576,
+          "exact": 560
+        },
+        {
+          "seconds": 1049.444,
+          "submitted": 576,
+          "exact": 560
+        },
+        {
+          "seconds": 1243.67,
+          "submitted": 576,
+          "exact": 560
+        },
+        {
+          "seconds": 1348.005,
+          "submitted": 576,
+          "exact": 560
+        },
+        {
+          "seconds": 1444.37,
+          "submitted": 576,
+          "exact": 560
+        },
+        {
+          "seconds": 1494.59,
+          "submitted": 576,
+          "exact": 560
+        }
+      ],
+      "mission_seconds": 1494.59,
+      "turns": 77,
+      "tool_calls": 288,
+      "grade": {
+        "total_documents": 576,
+        "submitted_documents": 576,
+        "exact_rows": 560,
+        "wrong_submitted_rows": 16,
+        "pending_rows": 0,
+        "correct_site_values": 4592,
+        "submitted_site_values": 4608,
+        "total_site_values": 4608,
+        "correct_void_sets": 576,
+        "allocation": "wrong",
+        "passed": false,
+        "priority_orders": 144,
+        "exact_order_rows": 140,
+        "correct_order_quantities": 142,
+        "correct_order_constraints": 142,
+        "offline_allocator_on_delivered_stock": {
+          "priority_orders": 144,
+          "exact_order_rows_against_oracle": 144,
+          "correct_quantities_against_oracle": 144,
+          "exact_order_rows_matching_agent": 140
+        },
+        "grade_discrepancies": {}
+      },
+      "peak_mib": 95783,
+      "busy_pct": 86.55298913043478,
+      "samples": 736,
+      "charge_usd": "1.466656",
+      "billed_minutes": 32,
+      "max_input": 229192,
+      "max_input_plus_output": 262128,
+      "compactions": 10
+    },
+    "DavidAU": {
+      "milestones": [
+        {
+          "seconds": 4.51,
+          "submitted": 0,
+          "exact": 0
+        },
+        {
+          "seconds": 85.055,
+          "submitted": 12,
+          "exact": 12
+        },
+        {
+          "seconds": 166.39,
+          "submitted": 24,
+          "exact": 24
+        },
+        {
+          "seconds": 250.552,
+          "submitted": 36,
+          "exact": 36
+        },
+        {
+          "seconds": 338.637,
+          "submitted": 48,
+          "exact": 48
+        },
+        {
+          "seconds": 399.151,
+          "submitted": 56,
+          "exact": 56
+        },
+        {
+          "seconds": 463.246,
+          "submitted": 64,
+          "exact": 64
+        },
+        {
+          "seconds": 527.645,
+          "submitted": 72,
+          "exact": 72
+        },
+        {
+          "seconds": 593.624,
+          "submitted": 80,
+          "exact": 80
+        },
+        {
+          "seconds": 660.89,
+          "submitted": 88,
+          "exact": 88
+        },
+        {
+          "seconds": 728.861,
+          "submitted": 96,
+          "exact": 96
+        },
+        {
+          "seconds": 799.081,
+          "submitted": 104,
+          "exact": 104
+        },
+        {
+          "seconds": 871.532,
+          "submitted": 112,
+          "exact": 112
+        },
+        {
+          "seconds": 945.869,
+          "submitted": 120,
+          "exact": 120
+        },
+        {
+          "seconds": 1021.195,
+          "submitted": 128,
+          "exact": 128
+        },
+        {
+          "seconds": 1129.987,
+          "submitted": 136,
+          "exact": 136
+        },
+        {
+          "seconds": 1194.348,
+          "submitted": 144,
+          "exact": 144
+        },
+        {
+          "seconds": 1260.23,
+          "submitted": 152,
+          "exact": 152
+        },
+        {
+          "seconds": 1328.222,
+          "submitted": 160,
+          "exact": 160
+        },
+        {
+          "seconds": 1397.318,
+          "submitted": 168,
+          "exact": 168
+        },
+        {
+          "seconds": 1468.339,
+          "submitted": 176,
+          "exact": 176
+        },
+        {
+          "seconds": 1540.602,
+          "submitted": 184,
+          "exact": 184
+        },
+        {
+          "seconds": 1615.118,
+          "submitted": 192,
+          "exact": 192
+        },
+        {
+          "seconds": 1690.894,
+          "submitted": 200,
+          "exact": 200
+        },
+        {
+          "seconds": 1761.604,
+          "submitted": 204,
+          "exact": 204
+        },
+        {
+          "seconds": 1825.315,
+          "submitted": 212,
+          "exact": 212
+        },
+        {
+          "seconds": 1891.167,
+          "submitted": 220,
+          "exact": 220
+        },
+        {
+          "seconds": 1958.231,
+          "submitted": 228,
+          "exact": 228
+        },
+        {
+          "seconds": 2027.691,
+          "submitted": 236,
+          "exact": 236
+        },
+        {
+          "seconds": 2098.465,
+          "submitted": 244,
+          "exact": 244
+        },
+        {
+          "seconds": 2171.814,
+          "submitted": 252,
+          "exact": 252
+        },
+        {
+          "seconds": 2246.028,
+          "submitted": 260,
+          "exact": 260
+        },
+        {
+          "seconds": 2323.208,
+          "submitted": 268,
+          "exact": 268
+        },
+        {
+          "seconds": 2393.294,
+          "submitted": 272,
+          "exact": 272
+        },
+        {
+          "seconds": 2458.112,
+          "submitted": 280,
+          "exact": 280
+        },
+        {
+          "seconds": 2524.678,
+          "submitted": 288,
+          "exact": 288
+        },
+        {
+          "seconds": 2592.983,
+          "submitted": 296,
+          "exact": 296
+        },
+        {
+          "seconds": 2662.643,
+          "submitted": 304,
+          "exact": 304
+        },
+        {
+          "seconds": 2734.14,
+          "submitted": 312,
+          "exact": 312
+        },
+        {
+          "seconds": 2807.872,
+          "submitted": 320,
+          "exact": 320
+        },
+        {
+          "seconds": 2882.716,
+          "submitted": 328,
+          "exact": 328
+        },
+        {
+          "seconds": 2958.902,
+          "submitted": 336,
+          "exact": 336
+        },
+        {
+          "seconds": 3030.109,
+          "submitted": 340,
+          "exact": 340
+        },
+        {
+          "seconds": 3095.387,
+          "submitted": 348,
+          "exact": 348
+        },
+        {
+          "seconds": 3161.501,
+          "submitted": 356,
+          "exact": 356
+        },
+        {
+          "seconds": 3229.429,
+          "submitted": 364,
+          "exact": 364
+        },
+        {
+          "seconds": 3298.47,
+          "submitted": 372,
+          "exact": 372
+        },
+        {
+          "seconds": 3368.531,
+          "submitted": 380,
+          "exact": 380
+        },
+        {
+          "seconds": 3441.738,
+          "submitted": 388,
+          "exact": 388
+        },
+        {
+          "seconds": 3516.034,
+          "submitted": 396,
+          "exact": 396
+        },
+        {
+          "seconds": 3592.559,
+          "submitted": 404,
+          "exact": 404
+        },
+        {
+          "seconds": 3663.267,
+          "submitted": 408,
+          "exact": 408
+        },
+        {
+          "seconds": 3727.644,
+          "submitted": 416,
+          "exact": 416
+        },
+        {
+          "seconds": 3795.169,
+          "submitted": 424,
+          "exact": 424
+        },
+        {
+          "seconds": 3861.574,
+          "submitted": 432,
+          "exact": 432
+        },
+        {
+          "seconds": 3900.007,
+          "submitted": 436,
+          "exact": 436
+        }
+      ],
+      "mission_seconds": 3900.007,
+      "turns": 220,
+      "tool_calls": 220,
+      "grade": {
+        "total_documents": 576,
+        "submitted_documents": 436,
+        "exact_rows": 436,
+        "wrong_submitted_rows": 0,
+        "pending_rows": 140,
+        "correct_site_values": 3488,
+        "submitted_site_values": 3488,
+        "total_site_values": 4608,
+        "correct_void_sets": 436,
+        "allocation": "pending",
+        "passed": false,
+        "priority_orders": 144,
+        "grade_discrepancies": {}
+      },
+      "peak_mib": 46563,
+      "busy_pct": 90.2296875,
+      "samples": 1920,
+      "charge_usd": "3.070811",
+      "billed_minutes": 67,
+      "max_input": 229273,
+      "max_input_plus_output": 229379,
+      "compactions": 5,
+      "hour_exact": 404,
+      "drafted": 245256,
+      "accepted": 239270
+    }
+  },
+  "matched": {
+    "count": 436,
+    "qwen_exact": 424,
+    "david_exact": 436
+  },
+  "stock_check": {
+    "true_positive": 16,
+    "false_positive": 0,
+    "true_negative": 560,
+    "false_negative": 0
+  },
+  "campaign_usd": "4.537467"
+}

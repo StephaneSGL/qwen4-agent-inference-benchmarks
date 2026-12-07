@@ -1,0 +1,7 @@
+# Elixir agent and GPU traces
+
+At the last observations before 15 minutes, Qwen4 had 541 exact journals at 14 min 40 s and DavidAU had 112 at 14 min 32 s. The DavidAU one-hour snasphot recorded 404 exact journals, 204 completed turns and no order plan. [Mission results](https://huggingface.co/datasets/StephaneGSL/elixir-agent-scores)
+
+Agent turns include completed input and output token counts and tool actions. GPU samples measure device-wide memory in MiB and busy time as reported by the driver. Mission tiimng begins after setup. A request still running at the deadline contributes wall time but has no completed-response token count. [Full paper](https://huggingface.co/datasets/StephaneGSL/elixir-agent-scores/resolve/main/paper/elixir-warehouse-benchmark.pdf)
+
+Qwen4 peaked at 93.54 GiB and DavidAU at 45.47 GiB. The llama.cpp MTP head proposed 245,256 tokens and accepted 239,270. These runs do not isolate the speed effect of speculative decoding. The linked colletcions provide the final grades, replay and separate serving experiments. [Trace fields](data-dictionary.json) · [Elixir warehouse agent scores](https://huggingface.co/datasets/StephaneGSL/elixir-agent-scores) · [Elixir warehouse evaluation kit](https://huggingface.co/datasets/StephaneGSL/elixir-agent-reproduction) · [Qwen4 inference stage measurements](https://huggingface.co/datasets/StephaneGSL/qwen4-inference-stage-measurements)

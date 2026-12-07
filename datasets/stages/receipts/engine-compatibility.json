@@ -1,0 +1,15 @@
+{
+  "native_sglang_prompt_cases": 256,
+  "native_sglang_parser_turns": 250,
+  "native_sglang_tool_calls": 253,
+  "llamacpp_exact_prompt_histories_before": 4,
+  "llamacpp_exact_prompt_histories_after": 36,
+  "restored_cumulative_input_positions": 21159,
+  "llamacpp_native_http_inputs": 8,
+  "llamacpp_synthetic_sse_one_token_no_visible_delta": true,
+  "matched_synthetic_graph_coordinates": 3072,
+  "five_trained_gate_layers_max_abs_error_native_fp32": 2.1457672119140625e-06,
+  "sampled_target_weight_coordinates": 41472,
+  "portable_client_tests_passed": 10,
+  "full_target_gpu_generations_this_comparison": 0
+}

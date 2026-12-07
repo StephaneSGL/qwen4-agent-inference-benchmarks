@@ -1,0 +1,23 @@
+{
+  "period": "baseline",
+  "server_settings": {
+    "kv_cache_dtype": "bfloat16",
+    "page_size": 64,
+    "disable_radix_cache": false,
+    "enable_cache_report": true,
+    "speculative_algorithm": "DFLASH",
+    "speculative_num_draft_tokens": 8,
+    "speculative_dflash_block_size": 8,
+    "mamba_ssm_dtype": "bfloat16",
+    "mamba_radix_cache_strategy": "extra_buffer",
+    "mamba_track_interval": 256,
+    "linear_attn_decode_backend": "flashinfer",
+    "linear_attn_prefill_backend": "flashinfer",
+    "enable_linear_replayssm_spec": false,
+    "speculative_use_block_verification": true
+  },
+  "measurement_status": "partial",
+  "startup_s": 216.04437740298454,
+  "period_wall_s": 232.2508733519935,
+  "gpu_device_mib_sampled_peak": 89283
+}

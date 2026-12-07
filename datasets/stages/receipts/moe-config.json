@@ -1,0 +1,44 @@
+{
+  "fp8_matching_files": [],
+  "default_cuda_blockwise_fp8": {
+    "BLOCK_SIZE_M": 64,
+    "BLOCK_SIZE_N": 128,
+    "BLOCK_SIZE_K": 128,
+    "GROUP_SIZE_M": 32,
+    "num_warps": 4,
+    "num_stages": 3
+  },
+  "checkpoint_down_weights": {
+    "revision": "47573dd0a42e3e771d6e204a77ec04cb1ccdbb63",
+    "index_names": 10240,
+    "checked_headers": [
+      {
+        "file": "model-00012-of-00033.safetensors-8-513112.bin",
+        "sha256": "8f7daffbfb11eb39890ac4d5143fd604d06692d28f081130cdb6859cad72b7c7",
+        "expert_down_tensors": 768
+      },
+      {
+        "file": "model-00021-of-00033.safetensors-8-427008.bin",
+        "sha256": "cd25cd7616d3cbcb04e58eb8e4f34423d1d10f52252959a925b1dc6db6ed7a15",
+        "expert_down_tensors": 512
+      },
+      {
+        "file": "model-00031-of-00033.safetensors-8-423152.bin",
+        "sha256": "4cf7d530dd589afbbc4117c740c898df6ce41333baaba0f4395ecc55e0063450",
+        "expert_down_tensors": 256
+      }
+    ],
+    "checked_down_weight_tensors": 1536,
+    "stored_dtype": "F8_E4M3",
+    "per_expert_stored_shape": [
+      2048,
+      512
+    ],
+    "expected_runtime_tp1_w2": [
+      256,
+      2048,
+      512
+    ],
+    "runtime_shape_observed": false
+  }
+}

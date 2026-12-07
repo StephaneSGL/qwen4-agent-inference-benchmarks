@@ -1,0 +1,13 @@
+{
+  "parameters": 395158784,
+  "size_bytes": 790533120,
+  "embedding": 2048,
+  "layers": 5,
+  "target_layers": [
+    20,
+    24,
+    28,
+    32,
+    36
+  ]
+}

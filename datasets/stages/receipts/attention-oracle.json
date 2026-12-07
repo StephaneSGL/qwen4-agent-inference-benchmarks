@@ -1,0 +1,434 @@
+{
+  "seed": 98123,
+  "sequence_lengths": [
+    37,
+    2057,
+    2060
+  ],
+  "compressed_offsets": [
+    0,
+    9,
+    523,
+    1038
+  ],
+  "verify_eight_positions": [
+    2045,
+    2046,
+    2047,
+    2048,
+    2049,
+    2050,
+    2051,
+    2052
+  ],
+  "results": [
+    {
+      "scores": "random",
+      "counts": {
+        "rows": 73,
+        "eligible": 59,
+        "excluded": 14,
+        "eligible_set_equal": 59,
+        "eligible_order_equal": 10,
+        "expanded_set_equal": 59,
+        "expanded_order_equal": 10,
+        "causal_violations": 0,
+        "excluded_rejected": 14,
+        "excluded_direct_mismatch": 14
+      },
+      "boundary": [
+        {
+          "position": 2043,
+          "visible_tokens": 2044,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 0,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2044,
+          "visible_tokens": 2045,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 1,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2047,
+          "visible_tokens": 2048,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 0,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2048,
+          "visible_tokens": 2049,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 1,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2049,
+          "visible_tokens": 2050,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 2,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2050,
+          "visible_tokens": 2051,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 3,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2051,
+          "visible_tokens": 2052,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 0,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2052,
+          "visible_tokens": 2053,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 1,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2053,
+          "visible_tokens": 2054,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 2,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2045,
+          "visible_tokens": 2046,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 2,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2046,
+          "visible_tokens": 2047,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 3,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2047,
+          "visible_tokens": 2048,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 0,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2048,
+          "visible_tokens": 2049,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 1,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2049,
+          "visible_tokens": 2050,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 2,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2050,
+          "visible_tokens": 2051,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 3,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2051,
+          "visible_tokens": 2052,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 0,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2052,
+          "visible_tokens": 2053,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 1,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        }
+      ]
+    },
+    {
+      "scores": "equal",
+      "counts": {
+        "rows": 73,
+        "eligible": 59,
+        "excluded": 14,
+        "eligible_set_equal": 59,
+        "eligible_order_equal": 15,
+        "expanded_set_equal": 59,
+        "expanded_order_equal": 15,
+        "causal_violations": 0,
+        "excluded_rejected": 14,
+        "excluded_direct_mismatch": 14
+      },
+      "boundary": [
+        {
+          "position": 2043,
+          "visible_tokens": 2044,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 0,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2044,
+          "visible_tokens": 2045,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 1,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2047,
+          "visible_tokens": 2048,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 0,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2048,
+          "visible_tokens": 2049,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 1,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2049,
+          "visible_tokens": 2050,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 2,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2050,
+          "visible_tokens": 2051,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 3,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2051,
+          "visible_tokens": 2052,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 0,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2052,
+          "visible_tokens": 2053,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 1,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2053,
+          "visible_tokens": 2054,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 2,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2045,
+          "visible_tokens": 2046,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 2,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2046,
+          "visible_tokens": 2047,
+          "row_start": 523,
+          "completed_blocks": 511,
+          "eligible": true,
+          "tail": 3,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2047,
+          "visible_tokens": 2048,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 0,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2048,
+          "visible_tokens": 2049,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 1,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2049,
+          "visible_tokens": 2050,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 2,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2050,
+          "visible_tokens": 2051,
+          "row_start": 523,
+          "completed_blocks": 512,
+          "eligible": true,
+          "tail": 3,
+          "selected_block_set_equal": true,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2051,
+          "visible_tokens": 2052,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 0,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        },
+        {
+          "position": 2052,
+          "visible_tokens": 2053,
+          "row_start": 523,
+          "completed_blocks": 513,
+          "eligible": false,
+          "tail": 1,
+          "selected_block_set_equal": false,
+          "selected_order_equal": false,
+          "expanded_order_equal": false
+        }
+      ]
+    }
+  ]
+}

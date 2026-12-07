@@ -1,0 +1,21 @@
+survey_id,provenance,reporter,model,equipment_or_service,workload,url
+S01,external_report,Hugging Face community,Qwen4-35B-A3B,akashml service; GPU unspecified,PLE development split; 29 tasks and three attempts per task,https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/47
+S02,external_report,Alibaba,Qwen4-Max,Qwen hosted service; GPU unspecified,"Work360 at High reasoning, relative to Qwen3.8-Max",https://data.alibabagroup.com/ecms-files/1532295521/cecc5998-4c9c-4267-9e18-dafbfe2aa10f/%5BPress%20Release%5D%20Alibaba%20Unveils%20Qwen4-Max.pdf
+S03,external_report,tonyd2wild,Qwen4-35B-A3B NVFP4,DGX Spark,NVFP4 serving at two concurrency levels,https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark
+S04,external_report,Joshua Warren,Qwen4-35B-A3B NVFP4,DGX Spark,"TensorFold, greedy code generation, 600 tokens",https://joshuawarren.com/blog/qwen4-35b-day0-multi-hardware-benchmarks/
+S05,external_report,lulakien,Qwen4-35B-A3B W4A16,2 x RTX 3090,W4A16 model at around one million input tokens,https://github.com/lulakien/qwen4-35b-a3b-2x3090
+S06,external_report,Gufo,Qwen4-35B-A3B Q4,"Strix Halo, 128 GB","2,048-token prompt, 128-token decode; two alternating pairs",https://github.com/gufo-org/gufo/blob/main/docs/internal/models/qwen4-35b-a3b/BENCHMARKS.md
+S07,external_report,akynte,Qwen4-35B-A3B Q4_K_M,"RTX 4060 Laptop, 8 GB; 61 GiB system RAM","65,302-token input, mixed host and GPU execution",https://gist.github.com/akynte/4f252e4a9fa3e152f7351f19c6837fb8
+S08,external_report,Atomic Engine,Qwen4-35B-A3B AD-IQ2_XS MTP,"RTX 4070 Laptop, 8 GB; 16 GB system RAM","Greedy 128-token generation, one observation per input length",https://github.com/AtomicBot-ai/atomic-engine#benchmarks
+S09,external_report,PolyStrata contributor,Qwen4-35B-A3B UD-Q4_K_M DFlash2,Radeon RX 7900 XTX,DFlash2 long-context suite; three runs. Follow-up RTX comment uses different weights.,https://github.com/simplexai-labs/PolyStrata/issues/525
+S10,external_report,kr4ckhe4d,Qwen4-35B-A3B UD-Q6_K_XL MTP,See linked hardware profile,"UD-Q6_K_XL and MTP, filled context and agent evaluation",https://github.com/kr4ckhe4d/local-llm-benchmarks
+S11,external_report,Artificial Analysis,Qwen4-35B-A3B Xhigh,Alibaba API; GPU unspecified,Xhigh; Intelligence Index v5.0.2 and individual tests,https://artificialanalysis.ai/models/qwen4-35b-a3b/
+S12,earlier_project_publication,StephaneGSL,Qwen4-35B-A3B community FP8 abliterated,RTX PRO 6000 Blackwell Server Edition,"Community FP8 target, BF16 KV, four French prompts; eight requests per arm, 256-token cap",https://huggingface.co/datasets/StephaneGSL/qwen4-fp8-vllm-benchmark
+S13,external_report,Radiance benchmark author,Qwen4 IQ8R; Radiance 2.5 without draft,"4 x Radeon AI PRO R9700, TP4","Radiance 2.5, IQ8R, int8 KV, around one million input tokens",https://www.reddit.com/r/LocalLLaMA/comments/1yeky7k/qwen_4_35ba3b_benchmarks_4x_r9700_up_to_1m/
+S14,external_report,AMD,Qwen4 35B BF16 or FP8 MXFP4 experts,AMD Instinct MI350 series,"vLLM, concurrency 64",https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html
+S15,external_report,oMLX,Qwen4 oQ6h fp16 MTP,"Apple M1 Max, 32-core GPU, 64 GB","oMLX 0.8.5, Python code, 32,768 tokens",https://omlx.ai/benchmarks/performance/1efyfjn6
+S16,external_report,kaushikvira,Qwen4 NVFP4 int8 KV spec 8,RTX 5090,"Basalt NVFP4, int8 KV, speculative depth 8; two repeats",https://huggingface.co/kaushikvira/Qwen4-35B-A3B-nvfp4-basalt
+S17,external_report,SGLang maintainers,Qwen4 NVFP4 DFlash2,RTX PRO 6000,"ShareGPT, one active request",https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B
+S18,external_report,vLLM and Inferact,Qwen4-35B-A3B-FP8,1 x B300,Single SPEED-Bench request with recommended sampling,https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html
+S19,external_report,vLLM and Inferact,Qwen4-35B-A3B BF16 with NVFP4 KV FP8 indexer MTP3,"1 x GB200, TP1","8K uncached input, 1K output, concurrency 1",https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html
+S20,external_report,vLLM and Inferact,Qwen4-35B-A3B BF16 with NVFP4 KV FP8 indexer MTP3,"1 x GB200, TP1","512 input tokens, 2,048 generated tokens, concurrency 32",https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html

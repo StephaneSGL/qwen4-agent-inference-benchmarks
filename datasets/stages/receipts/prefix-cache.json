@@ -1,0 +1,9557 @@
+{
+  "cpu_affinity": [
+    14
+  ],
+  "tokenizer_sha256": {
+    "tokenizer_config.json": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+    "encoding_qwen4.py": "65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+    "tokenization_qwen4.py": "ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+    "tiktoken.model": "8dde380a6405e935f5de16a99eb61c824f3f814dd1ed298784c72babb7a03cdd"
+  },
+  "archive_sha256": {
+    "agent-01-stock-court-ambre.jsonl": "931eec070e279ed1754b8fe7225b71fe8731ffc2fd98ddb13b66eae489529b95",
+    "agent-01-stock-court-lilas.jsonl": "05dc9592984762caa9ca69e65d6c2359ec474562240f538dfa902e1405c570ab",
+    "agent-01-stock-long-etain.jsonl": "492263a3c15426a4bd83e1b627979467309a63db3337c828dad8d315c180e4f8",
+    "agent-01-stock-long-opale.jsonl": "039233bb55a3ff18d0f6044628f7a27b9a25f4912ac22bcbdde0253cd90cfc34",
+    "agent-02-combo-court-ambre.jsonl": "28bd325c0aeb9851d3af886f5893eefcb3ecbc30c09f35436fe053a76f3ac42e",
+    "agent-02-combo-court-lilas.jsonl": "1414d29a93653a7a4b9f97f7aa511cfe21ca57e794aa6d697cc082acebe76d07",
+    "agent-02-combo-long-etain.jsonl": "18748efc305e357c1b65d11a3e4ec311808aad38d7c93232e5a0c88e3c4677cf",
+    "agent-02-combo-long-opale.jsonl": "8c8ee1927cd2888e34234e0b59ca36651c1e029e1eab1d93eca5e968d0f7d41d",
+    "agent-03-sans-saut-court-ambre.jsonl": "bc17cb125cdbc4c4147e3b714a5a2448c00fddfcc61d27063197af37355a2940",
+    "agent-03-sans-saut-court-lilas.jsonl": "380f4eb7618120ff40c1c930074c47a1dda33711054eab4209a9f0c283395af1",
+    "agent-03-sans-saut-long-etain.jsonl": "a15b6dfda8b4677727fded08ec4eee1fdc2a0671e7f605e7f05c9ff11fec50ff",
+    "agent-03-sans-saut-long-opale.jsonl": "0d7d7dd8cc3cd4291802963222ee7072d4fc7296743b1d82b5723f30a4cbd315",
+    "agent-04-dflash2-court-ambre.jsonl": "331fdd4d4f27d580ea9c63e4968d36e9f55e25b70d7dab9ce54878916364cc18",
+    "agent-04-dflash2-court-lilas.jsonl": "db489dea95350476fb9840e1af7675bf4a0f88063a240c8350348bba3ea1854f",
+    "agent-04-dflash2-long-etain.jsonl": "c9279e347ee842e9be5875c37c87007d8446a110070f8c4d34aa9358fce1c0fa",
+    "agent-04-dflash2-long-opale.jsonl": "c768e530b263385f8f538535a04983a5dad4c1e9f7aec877755bae8d1ff9fffc",
+    "agent-05-sans-saut-court-ambre.jsonl": "6d0e12397c71f259e6e95b84d00eed56b2483799a164605e353ae8053851bad5",
+    "agent-05-sans-saut-court-lilas.jsonl": "9dccf8e2a20025fc1e7e5cad4bf42bc4f404edbaf730c98712305c92d3bd1c78",
+    "agent-05-sans-saut-long-etain.jsonl": "eacf67b0347d9d69f8f38120409eeee99c376a829680e6c40ee25d6d4b00d2ac",
+    "agent-05-sans-saut-long-opale.jsonl": "b1d69c8848dfd9c5b34ff868f30f0a273bf32172e1dbcdc5eebd1c026637a851",
+    "agent-06-combo-court-ambre.jsonl": "8d7946e71785d330b7c9ebcce17f02b30f91afe7fde146ade3d7841bea43a86d",
+    "agent-06-combo-court-lilas.jsonl": "ca0faeb57fecd65fdfd7806272f76d545d3a9d238ecacd443d26c1ae8b218638",
+    "agent-06-combo-long-etain.jsonl": "28c3c4968534ccc63af11260e6c96c7f0123493b24b5df44cadcca77739019c7",
+    "agent-06-combo-long-opale.jsonl": "b0910c76fc7dad45cc1451c2f1f2dbdf932bd29177a5dd72d2f6fb4dcaf9c2ee",
+    "agent-07-stock-court-ambre.jsonl": "25f68938ab4cf70500ef00d563c6b622ce2bb990218de5ff59e4806bb408826e",
+    "agent-07-stock-court-lilas.jsonl": "6530fa811466564652f6438a5225038ba75d42db8a2e04e31de7e9579f39885c",
+    "agent-07-stock-long-etain.jsonl": "467d8652954b01b67eac2089af6e08196649ec4b5b20ac8eafceefb4bf405b1b",
+    "agent-07-stock-long-opale.jsonl": "4607e98c0075c60d4e9dad7c9a7e4cd4436e3b1d21305d9951b1b066d07bbd68"
+  },
+  "unique_requests": 256,
+  "periods": 6,
+  "summary": {
+    "short": {
+      "stock": {
+        "totals_ms": [
+          516.31007,
+          509.760047,
+          506.784655,
+          517.231082,
+          604.888114,
+          542.873216
+        ],
+        "median_total_ms": 516.770576,
+        "turns_per_period": 68
+      },
+      "previous": {
+        "totals_ms": [
+          391.213232,
+          390.460755,
+          401.510831,
+          395.404323,
+          427.26423,
+          409.943599
+        ],
+        "median_total_ms": 398.457577,
+        "turns_per_period": 68
+      },
+      "segments8": {
+        "totals_ms": [
+          371.331616,
+          364.594677,
+          372.498616,
+          367.678505,
+          364.545318,
+          369.861931
+        ],
+        "median_total_ms": 368.770218,
+        "turns_per_period": 68
+      }
+    },
+    "long": {
+      "stock": {
+        "totals_ms": [
+          2921.622964,
+          2855.895346,
+          2815.382631,
+          2874.389582,
+          3272.852937,
+          2954.005765
+        ],
+        "median_total_ms": 2898.006273,
+        "turns_per_period": 182
+      },
+      "previous": {
+        "totals_ms": [
+          1874.090399,
+          1869.617196,
+          1879.093949,
+          1867.837637,
+          2010.939346,
+          1945.804719
+        ],
+        "median_total_ms": 1876.5921739999999,
+        "turns_per_period": 182
+      },
+      "segments8": {
+        "totals_ms": [
+          1784.655999,
+          1800.724682,
+          1849.695342,
+          1795.409577,
+          1796.207282,
+          1810.310433
+        ],
+        "median_total_ms": 1798.4659820000002,
+        "turns_per_period": 182
+      }
+    },
+    "standalone": {
+      "stock": {
+        "totals_ms": [
+          15.109121,
+          14.823031,
+          14.621401,
+          15.436994,
+          15.237631,
+          14.913949
+        ],
+        "median_total_ms": 15.011535,
+        "turns_per_period": 6
+      },
+      "previous": {
+        "totals_ms": [
+          15.41553,
+          15.467275,
+          15.554429,
+          15.947966,
+          18.141444,
+          16.146691
+        ],
+        "median_total_ms": 15.7511975,
+        "turns_per_period": 6
+      },
+      "segments8": {
+        "totals_ms": [
+          14.197715,
+          14.066968,
+          14.638312,
+          14.258386,
+          15.120459,
+          16.043145
+        ],
+        "median_total_ms": 14.448349,
+        "turns_per_period": 6
+      }
+    }
+  },
+  "raw": [
+    {
+      "period": 1,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2831222
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2620154
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2472085
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2452538
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2347811
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2385311
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5746842,
+        6972430,
+        7623376,
+        8882326
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5776247,
+        6969214,
+        7487730,
+        8058916,
+        8981103
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5519403,
+        7290859,
+        8162190,
+        8642725,
+        9539714,
+        11854814,
+        12056944,
+        13399743,
+        14798096,
+        15096447
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13111801,
+        13846614,
+        15765417,
+        15772080,
+        17993353,
+        17868718,
+        18684193,
+        19501193,
+        21355555,
+        22274885,
+        23916126,
+        23980778,
+        26080812,
+        24572422,
+        25531288,
+        30118896
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        7154783,
+        7197353,
+        7679901,
+        9140502
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        7003097,
+        7312751,
+        7533887,
+        9346190,
+        9543261,
+        11265343
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        7034737,
+        7693638,
+        9273051,
+        9013754,
+        10653722,
+        10651758,
+        11661860,
+        12916442,
+        13102313,
+        14039958
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12646073,
+        13890557,
+        14334603,
+        16174147,
+        16394673,
+        17012676,
+        17533787,
+        20179430,
+        19439466,
+        20252497,
+        20600973,
+        22413396,
+        23599800,
+        25763815,
+        26533063,
+        27947126
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5801545,
+        6640525,
+        8552835,
+        8396491
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5615735,
+        6141225,
+        7940823,
+        7972573,
+        9251771,
+        9357110
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6531379,
+        7160574,
+        8731001,
+        8929545,
+        9933084,
+        10990345,
+        11433740,
+        12840039,
+        13118924,
+        14310848
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12234408,
+        14779330,
+        15938173,
+        14704560,
+        16899362,
+        18405419,
+        18030132,
+        19530587,
+        19226043,
+        21288838,
+        20321807,
+        23109206,
+        22960647,
+        25526808,
+        23849881,
+        26163888
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6967160,
+        6749851,
+        7769380,
+        8136612,
+        9065431
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5461795,
+        6310273,
+        8154034,
+        8050981,
+        9476115
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5693781,
+        7060115,
+        7875280,
+        8601707,
+        10380548,
+        10577959,
+        10889987,
+        12087381,
+        13020819,
+        13450017
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12763164,
+        15040583,
+        15857100,
+        15582873,
+        17326287,
+        17037893,
+        18117607,
+        19392277,
+        19094597,
+        19954666,
+        21110613,
+        23189597,
+        23508578,
+        23967102,
+        25379471,
+        25747063
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6343785,
+        6583587,
+        7857787,
+        8197166
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6000549,
+        6835541,
+        7513428,
+        7870681,
+        8717916,
+        9365365
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6060231,
+        7627052,
+        8492442,
+        8817544,
+        10003096,
+        10700801,
+        11099080,
+        12079216,
+        13656065,
+        13929931
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11918052,
+        13562519,
+        15411090,
+        15137285,
+        15709382,
+        15961256,
+        18321731,
+        17878857,
+        19505420,
+        19950358,
+        20814966,
+        21993195,
+        21694822,
+        23983292,
+        23706311,
+        24844193
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5746591,
+        6275538,
+        7279238,
+        8261557
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5881836,
+        6282410,
+        7097826,
+        7737180,
+        9246281,
+        9535085
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5478466,
+        6901786,
+        7772026,
+        8878749,
+        9593305,
+        10836606,
+        11245416,
+        11446034,
+        12667303,
+        13774137
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11786054,
+        14350363,
+        15157182,
+        16404040,
+        17595082,
+        17292833,
+        18227594,
+        18601588,
+        19945709,
+        20217711,
+        21257349,
+        23373754,
+        23899975,
+        25318456,
+        24565599,
+        26264988
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6270989,
+        6647838,
+        7743100,
+        8363630
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5905781,
+        6447271,
+        7510693,
+        8343521,
+        8960383
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5710323,
+        7305457,
+        8131943,
+        8868400,
+        9530827,
+        11562002,
+        12048939,
+        12596169,
+        13274967,
+        14150356
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12470743,
+        14331317,
+        15734008,
+        16124453,
+        16825484,
+        17290680,
+        17758920,
+        19752826,
+        20042551,
+        21241619,
+        21728687,
+        22666913,
+        24276474,
+        24003620,
+        25876657,
+        25460323
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2794613
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2613772
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2519905
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2497023
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2492965
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2497252
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5842842,
+        5121304,
+        5583273,
+        5738787
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5669145,
+        5211323,
+        5367517,
+        5527037,
+        5849274
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6326523,
+        6429297,
+        6071733,
+        5762020,
+        5892596,
+        6193973,
+        6586854,
+        6774737,
+        7075053,
+        7027573
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11539960,
+        11389247,
+        11527858,
+        11167359,
+        11254773,
+        11806873,
+        12320360,
+        12548269,
+        13099387,
+        12806195,
+        13387309,
+        13203443,
+        12956237,
+        13827448,
+        15841291,
+        15299599
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5973018,
+        5204200,
+        5520806,
+        5787678
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6046155,
+        5792598,
+        5519223,
+        5508483,
+        7709808,
+        6488769
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5954152,
+        6640825,
+        5932912,
+        5735911,
+        6269766,
+        7045938,
+        6756092,
+        6524656,
+        6868894,
+        7249831
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13952584,
+        12248414,
+        12483357,
+        11576369,
+        12187069,
+        11868539,
+        11774903,
+        13894003,
+        13284596,
+        13559623,
+        14111323,
+        12822635,
+        13775550,
+        14690893,
+        13574141,
+        14267487
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5881374,
+        5490620,
+        6067936,
+        5639951
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6102742,
+        5264994,
+        5669857,
+        5832202,
+        6134542,
+        6055293
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5981142,
+        5912885,
+        5944464,
+        5873651,
+        6051205,
+        6215875,
+        6202099,
+        6709374,
+        6832877,
+        6816746
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12175818,
+        10837989,
+        11273569,
+        11089282,
+        11521606,
+        11225458,
+        11369850,
+        12555352,
+        12644230,
+        11916109,
+        12936000,
+        13093355,
+        12626527,
+        13944208,
+        14050358,
+        13511303
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5898778,
+        5123308,
+        5591960,
+        5945215,
+        5904198
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5671150,
+        5081178,
+        5410949,
+        5546304,
+        6264887
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6060072,
+        6125845,
+        6316685,
+        5876736,
+        5962237,
+        6701138,
+        6613333,
+        6957902,
+        7355621,
+        7035048
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11556061,
+        12038509,
+        11346646,
+        11022857,
+        11903585,
+        12256669,
+        12431099,
+        12732376,
+        13409451,
+        14753371,
+        13054622,
+        13326885,
+        14397270,
+        13794806,
+        16533363,
+        13510521
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5882187,
+        5806484,
+        6071282,
+        5849485
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5768753,
+        5282256,
+        6153968,
+        6205525,
+        6625536,
+        6444044
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5779102,
+        5907854,
+        5786917,
+        6002733,
+        6186750,
+        6688785,
+        7694939,
+        6876919,
+        7084460,
+        7073530
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12418845,
+        11791704,
+        11715521,
+        11567973,
+        11203186,
+        11595054,
+        11643525,
+        11634518,
+        12207708,
+        12327633,
+        12290213,
+        12617018,
+        13018103,
+        13869657,
+        13668058,
+        13272563
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5708249,
+        5373949,
+        5655088,
+        5484247
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5920378,
+        5278539,
+        5501499,
+        5656341,
+        5962858,
+        5935056
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5811854,
+        5980361,
+        5737454,
+        5843073,
+        5898778,
+        6246222,
+        6341391,
+        6631518,
+        6912336,
+        6923938
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11758101,
+        11753261,
+        11315037,
+        11204108,
+        11475980,
+        11435533,
+        11449820,
+        12108832,
+        12246340,
+        11808736,
+        13362131,
+        13624445,
+        12603342,
+        14397511,
+        13837798,
+        13546288
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6366578,
+        5230269,
+        5729129,
+        5589656
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5644819,
+        5162101,
+        5388897,
+        5500879,
+        5996502
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5841860,
+        6195035,
+        5741191,
+        5814299,
+        6293731,
+        6342784,
+        6666303,
+        7087747,
+        7273215,
+        7262466
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11673191,
+        12588745,
+        11746049,
+        11330305,
+        11847880,
+        12218237,
+        14823113,
+        13253978,
+        12665349,
+        12784865,
+        12720573,
+        14996469,
+        14342117,
+        14016083,
+        15860276,
+        14976612
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2480180
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2346679
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2384810
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2408425
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2309089
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2268532
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5837162,
+        4882114,
+        6098073,
+        6321584
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6671983,
+        5907554,
+        5466213,
+        5548969,
+        6057146
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5792167,
+        5742363,
+        5584115,
+        5473627,
+        6210644,
+        6024184,
+        6003815,
+        6350959,
+        6349756,
+        6342262
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12006589,
+        11800461,
+        11356785,
+        11512629,
+        12216855,
+        11349722,
+        11226710,
+        11656440,
+        11876304,
+        12239778,
+        12213308,
+        12773924,
+        12899029,
+        13032230,
+        13599970,
+        13304002
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5446396,
+        4758681,
+        5100074,
+        5166218
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5439653,
+        4932899,
+        4934121,
+        4996749,
+        5693161,
+        5486121
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5531326,
+        5330948,
+        5241801,
+        5222244,
+        5769313,
+        5776157,
+        5896714,
+        6150612,
+        6225583,
+        6421311
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11746670,
+        12215542,
+        11265503,
+        11835517,
+        11585286,
+        11100733,
+        11063463,
+        11267657,
+        11989466,
+        11680876,
+        11668432,
+        12445045,
+        12677382,
+        13177373,
+        13664029,
+        13060954
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5957749,
+        5172209,
+        5183641,
+        5086909
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5375772,
+        5181316,
+        5284561,
+        5091477,
+        5498063,
+        5520636
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5691848,
+        5174394,
+        5094133,
+        5258392,
+        6008774,
+        5947981,
+        6211797,
+        7480586,
+        6673847,
+        6531800
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        10930583,
+        10674962,
+        10708825,
+        10545478,
+        11153973,
+        11092016,
+        12301043,
+        12015325,
+        12251520,
+        13089318,
+        13595701,
+        13848728,
+        13365758,
+        13393440,
+        13918669,
+        13493999
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6681121,
+        5858712,
+        6495421,
+        6567587,
+        5414816
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5767180,
+        5305521,
+        5094283,
+        5250837,
+        5659417
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5651653,
+        5186988,
+        5260987,
+        5227033,
+        5711605,
+        6047097,
+        6068277,
+        8421087,
+        7370459,
+        6821385
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11603359,
+        10786722,
+        10879286,
+        10688657,
+        10844280,
+        11313233,
+        11422689,
+        11455761,
+        12695667,
+        12140130,
+        12775877,
+        12521368,
+        12373239,
+        13237376,
+        13525298,
+        13450428
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6110366,
+        5054608,
+        5123397,
+        5086308
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5448509,
+        5068474,
+        5438561,
+        5003482,
+        5551784,
+        5489907
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5340236,
+        5359612,
+        5262850,
+        5457687,
+        5786156,
+        5867719,
+        5949714,
+        7478973,
+        7456321,
+        6957772
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11394295,
+        11461232,
+        10941654,
+        10993771,
+        11177417,
+        11714108,
+        11555118,
+        11687468,
+        12658857,
+        12693292,
+        12165388,
+        12846149,
+        13374836,
+        12799352,
+        14918182,
+        13542350
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5850236,
+        5076278,
+        5516047,
+        5759365
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5509435,
+        6070481,
+        5167710,
+        5030462,
+        5615213,
+        5545482
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5435405,
+        5225099,
+        5164946,
+        7218823,
+        6393419,
+        6155741,
+        5877828,
+        6708483,
+        6324349,
+        6383981
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12158104,
+        12173853,
+        11319385,
+        10606272,
+        11131601,
+        11470429,
+        11099140,
+        12344966,
+        11852158,
+        12131755,
+        12158545,
+        12671681,
+        12847282,
+        12830170,
+        13560875,
+        13480203
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5699733,
+        5035031,
+        5036213,
+        4943719
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5512139,
+        4812833,
+        4860122,
+        5260395,
+        5463227
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5618399,
+        5519313,
+        5625523,
+        5715432,
+        5721464,
+        5818987,
+        6232185,
+        7369918,
+        6475403,
+        6478950
+      ]
+    },
+    {
+      "period": 1,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        10927547,
+        11825888,
+        10971470,
+        12743106,
+        11764002,
+        11025662,
+        11357576,
+        11874390,
+        11874580,
+        12753565,
+        12578004,
+        13113944,
+        13757044,
+        13332194,
+        14242398,
+        13492657
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2590377
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2379310
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2408666
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2473628
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2447428
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2523622
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6120775,
+        6742015,
+        7284417,
+        8026273
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5702558,
+        6303690,
+        7149583,
+        7700130,
+        8991611
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5603141,
+        6945348,
+        7818712,
+        8758512,
+        9726234,
+        10833139,
+        11457595,
+        13975315,
+        14880731,
+        14128514
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11982213,
+        14347476,
+        16535547,
+        16529515,
+        16595290,
+        18404706,
+        17933619,
+        20443866,
+        20752177,
+        22026016,
+        22369923,
+        24429040,
+        22992165,
+        25221773,
+        24583260,
+        25306522
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6761251,
+        6354426,
+        7647851,
+        8562934
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5590237,
+        6325341,
+        7022242,
+        7718785,
+        9056423,
+        9595528
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5464840,
+        6904111,
+        8884199,
+        8887986,
+        10156265,
+        10123553,
+        11883256,
+        11658483,
+        12812506,
+        13296397
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11328212,
+        13642078,
+        14847278,
+        15545793,
+        16419127,
+        17054063,
+        16650603,
+        23909853,
+        20058089,
+        20623704,
+        21169152,
+        21101194,
+        22589817,
+        24529069,
+        25585458,
+        24857156
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6865087,
+        6578247,
+        8355213,
+        8799820
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6494359,
+        6690408,
+        7382291,
+        7904344,
+        9305673,
+        10785579
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5931199,
+        7272795,
+        8638857,
+        8913454,
+        10127410,
+        11573393,
+        11810399,
+        12424085,
+        13339478,
+        13267543
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11876023,
+        16945408,
+        14034256,
+        15090555,
+        15272769,
+        16809141,
+        16943404,
+        18597138,
+        18908865,
+        19703342,
+        20110859,
+        22256940,
+        22146923,
+        23720836,
+        23902739,
+        24089951
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5723949,
+        6493116,
+        7714356,
+        8438970,
+        9254456
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5597520,
+        7154623,
+        7374506,
+        7952936,
+        9094615
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5440334,
+        6957050,
+        7970478,
+        8756849,
+        9888710,
+        10639694,
+        11400808,
+        12024633,
+        12901925,
+        13445839
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11508981,
+        13112130,
+        14083840,
+        15534872,
+        16024524,
+        17821888,
+        18199820,
+        17851134,
+        19314950,
+        20407117,
+        21263940,
+        21924263,
+        22637766,
+        24067870,
+        25195173,
+        25900932
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5856207,
+        6331622,
+        7623656,
+        8253782
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6356259,
+        7168138,
+        7310135,
+        8983405,
+        9125634,
+        9422242
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5706516,
+        7367874,
+        7999193,
+        9039071,
+        9765398,
+        10887752,
+        11565016,
+        12060610,
+        13501283,
+        14920696
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12314649,
+        12954814,
+        14447584,
+        15413243,
+        15597460,
+        16330431,
+        17049444,
+        18031513,
+        18569336,
+        20377992,
+        20253768,
+        20205547,
+        22980231,
+        23820103,
+        23931904,
+        24029658
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6232335,
+        6655662,
+        7276431,
+        7830595
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5513241,
+        6463851,
+        7136779,
+        7897761,
+        9027489,
+        9472487
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5428091,
+        6898911,
+        7975107,
+        8648756,
+        9238466,
+        9998878,
+        10892030,
+        12066161,
+        12819249,
+        13517684
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11920586,
+        12445645,
+        13915884,
+        14054324,
+        15900891,
+        16114754,
+        16905072,
+        18143163,
+        19129390,
+        20031309,
+        21184912,
+        22666401,
+        22577824,
+        24709578,
+        24654684,
+        24866914
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6407185,
+        6440407,
+        8245476,
+        9284242
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5719640,
+        6416653,
+        7458464,
+        7798865,
+        9435266
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5762762,
+        7251044,
+        8988446,
+        9228817,
+        9780216,
+        10519368,
+        11309396,
+        11874730,
+        13041687,
+        13887370
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12100885,
+        13791890,
+        15529602,
+        16240511,
+        15623098,
+        17217060,
+        17902600,
+        19929858,
+        21428880,
+        20974174,
+        22114551,
+        22994658,
+        22823176,
+        25771979,
+        25486711,
+        25950254
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2560121
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2320088
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2296865
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2306614
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2276386
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2306894
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6026838,
+        4955932,
+        5088342,
+        4986039
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5339765,
+        4786673,
+        4774611,
+        4870240,
+        5694432
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6016539,
+        5298407,
+        6072454,
+        5461273,
+        5471152,
+        5757692,
+        5832753,
+        6031517,
+        6240060,
+        6659660
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11280882,
+        10454245,
+        10676795,
+        11905768,
+        11061929,
+        11169913,
+        11334403,
+        11594833,
+        13290837,
+        13529526,
+        12707127,
+        13852114,
+        14287644,
+        14288555,
+        13852604,
+        14366241
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6263875,
+        5063074,
+        5115262,
+        6036316
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5385631,
+        5032396,
+        6234259,
+        5060680,
+        5368950,
+        6266039
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5713678,
+        5343823,
+        5307433,
+        5308817,
+        6734391,
+        6013093,
+        5836119,
+        6311264,
+        6577015,
+        6618342
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12412673,
+        11068963,
+        12173603,
+        10638311,
+        10758798,
+        11571078,
+        11421106,
+        12372367,
+        13235131,
+        13287640,
+        12470281,
+        13724463,
+        12253985,
+        13108043,
+        13217708,
+        13837566
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6214482,
+        5132134,
+        5900070,
+        5428853
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5368318,
+        6069739,
+        4998612,
+        4997871,
+        5648456,
+        5630582
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5384308,
+        5910489,
+        5222675,
+        5264633,
+        5525495,
+        5714781,
+        5977415,
+        6294051,
+        6531790,
+        7551028
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        10913670,
+        11125359,
+        10519989,
+        10309803,
+        11763280,
+        11055758,
+        11144294,
+        11909996,
+        11981912,
+        11934914,
+        12910280,
+        13686491,
+        12455995,
+        12636875,
+        13724373,
+        13454605
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5534070,
+        4964168,
+        5163904,
+        5775045,
+        5322021
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5824427,
+        4921788,
+        4997220,
+        4871002,
+        5488194
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6154088,
+        5198920,
+        5565539,
+        5239426,
+        5409345,
+        5886935,
+        6687773,
+        6096821,
+        6697722,
+        6774847
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        10902579,
+        11106574,
+        11696465,
+        10714114,
+        11073701,
+        11784721,
+        11743152,
+        12404487,
+        12711806,
+        12540794,
+        12648967,
+        14316798,
+        13083015,
+        13519197,
+        15492272,
+        13832457
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5978027,
+        5143865,
+        5322231,
+        5155247
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6218880,
+        5107076,
+        4888134,
+        5086659,
+        5591880,
+        5367066
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5742503,
+        6851401,
+        5446316,
+        5326540,
+        5762580,
+        6032149,
+        6781369,
+        7089960,
+        7402980,
+        8638617
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13276870,
+        10682365,
+        10443745,
+        10499240,
+        11032454,
+        10899203,
+        11791012,
+        12021826,
+        11824886,
+        12104653,
+        11818895,
+        13059701,
+        12927592,
+        12621105,
+        13841183,
+        13189556
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5534802,
+        5026465,
+        5006527,
+        4928461
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5578965,
+        4809726,
+        4843731,
+        5040251,
+        5580137,
+        5470059
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5664376,
+        5603381,
+        5483605,
+        6298439,
+        5733426,
+        5691878,
+        5909708,
+        6361258,
+        6464853,
+        6704735
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11216200,
+        10456009,
+        10877642,
+        10707081,
+        10786892,
+        11531965,
+        11092347,
+        11165284,
+        12498995,
+        11795981,
+        12151511,
+        13409039,
+        12366686,
+        12578064,
+        13501142,
+        12894951
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5494857,
+        5226611,
+        5580989,
+        5691197
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5856067,
+        5002589,
+        5045190,
+        4949079,
+        5469599
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5955805,
+        5432419,
+        6081482,
+        5907474,
+        6009446,
+        6158055,
+        6023091,
+        7315856,
+        6984261,
+        6843516
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12203529,
+        11543536,
+        11369739,
+        11909696,
+        11886883,
+        11353549,
+        14358526,
+        12836992,
+        12393456,
+        13862994,
+        13703273,
+        13613814,
+        12957739,
+        12971725,
+        13948114,
+        15048175
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2741282
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2637457
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2648737
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2504937
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2459130
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2475732
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5974279,
+        5425826,
+        6348494,
+        5813026
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5800923,
+        5373649,
+        5574657,
+        5399377,
+        5927051
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6083686,
+        5868580,
+        5860064,
+        5843823,
+        6014074,
+        6396995,
+        6546146,
+        7434619,
+        7023936,
+        6888611
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12013501,
+        11600353,
+        11146578,
+        11993053,
+        11682147,
+        11652812,
+        11510023,
+        12963900,
+        12948351,
+        12570369,
+        13457721,
+        13117930,
+        12909388,
+        13966279,
+        13886718,
+        14186262
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6325291,
+        5231881,
+        5475070,
+        5370633
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5911150,
+        5191806,
+        5483175,
+        5421890,
+        6008283,
+        5867559
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5945495,
+        6125815,
+        5611606,
+        5901372,
+        6449253,
+        6514557,
+        6646895,
+        6509618,
+        6960526,
+        6831524
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11670906,
+        10756374,
+        10644153,
+        11375559,
+        11360481,
+        11323342,
+        11604571,
+        11784800,
+        12125242,
+        12351468,
+        12087430,
+        13016449,
+        13200476,
+        13764909,
+        14083799,
+        13839569
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6307487,
+        6099765,
+        5618570,
+        5632075
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6077164,
+        5490178,
+        5438049,
+        5474950,
+        5878268,
+        6093644
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5750608,
+        6731174,
+        6370356,
+        5684324,
+        5940256,
+        6068266,
+        6113782,
+        7084781,
+        6973480,
+        7079621
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12081169,
+        12111736,
+        11452575,
+        11699660,
+        11139916,
+        11399625,
+        12789682,
+        11724397,
+        12037476,
+        12916872,
+        12881585,
+        14332258,
+        13412656,
+        14826648,
+        13135213,
+        13633561
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6731715,
+        5281645,
+        6543972,
+        5845437,
+        5888167
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6305322,
+        5234396,
+        5599654,
+        5590337,
+        6039963
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5622677,
+        6711047,
+        6111558,
+        5987574,
+        5955684,
+        6611839,
+        6930199,
+        6826794,
+        7229032,
+        7329672
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13101990,
+        12317193,
+        11004301,
+        12362107,
+        13891978,
+        12275143,
+        11619269,
+        12813287,
+        13324911,
+        12544611,
+        12647655,
+        13834650,
+        13521000,
+        13365387,
+        14348067,
+        14735246
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6004366,
+        5200623,
+        5679033,
+        5455913
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6049682,
+        5075196,
+        5373869,
+        5382435,
+        5770325,
+        5852540
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6348034,
+        6162974,
+        5945615,
+        6296296,
+        6021778,
+        6210054,
+        7028664,
+        6478539,
+        6739941,
+        6813890
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12137324,
+        11718175,
+        12609493,
+        11529349,
+        12621426,
+        11860062,
+        12230731,
+        12026595,
+        12793870,
+        12606237,
+        14060465,
+        13246512,
+        12964080,
+        13481736,
+        13218250,
+        14146858
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6466977,
+        5224598,
+        6070450,
+        5610905
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6289803,
+        5171678,
+        5406741,
+        5627507,
+        5977856,
+        5845316
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6699545,
+        6507763,
+        5797106,
+        5832653,
+        5876806,
+        6106829,
+        7319492,
+        6992717,
+        7346473,
+        7425131
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12850948,
+        11126330,
+        11862877,
+        11346154,
+        11210248,
+        12120322,
+        11723975,
+        11365231,
+        12640833,
+        12784362,
+        12286605,
+        13414489,
+        12546344,
+        14511304,
+        13595530,
+        14074051
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6205866,
+        6040674,
+        5584545,
+        6372680
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5909878,
+        5084644,
+        5520284,
+        5413884,
+        5697709
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6026017,
+        6081752,
+        5999927,
+        5675056,
+        5885101,
+        6270888,
+        6856600,
+        6799964,
+        7330984,
+        6962109
+      ]
+    },
+    {
+      "period": 2,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12520916,
+        12351136,
+        10926594,
+        11486989,
+        12753965,
+        12095224,
+        12228476,
+        13326994,
+        14042762,
+        13456818,
+        13848325,
+        14419501,
+        13075621,
+        14052720,
+        14734054,
+        15300981
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        3026529
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2658146
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2493565
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2465923
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2455995
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2454271
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6797950,
+        5791926,
+        6092342,
+        5546965
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5556933,
+        5393065,
+        5916450,
+        5627727,
+        6456758
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5962788,
+        7541280,
+        6150131,
+        6135183,
+        6000449,
+        6803350,
+        6653428,
+        6839048,
+        6833728,
+        7047089
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12432379,
+        11650447,
+        11225257,
+        11678510,
+        11809026,
+        12295592,
+        12287527,
+        12826622,
+        12326991,
+        13228028,
+        14093247,
+        13311244,
+        13138749,
+        13177042,
+        14410114,
+        15077620
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6000138,
+        5192818,
+        6040273,
+        5425907
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5656871,
+        5339985,
+        5666870,
+        5625613,
+        5854714,
+        5896813
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5583343,
+        6223379,
+        5630321,
+        5638557,
+        6085419,
+        6233357,
+        6166561,
+        6627830,
+        7317559,
+        7040046
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12124250,
+        11906249,
+        11138533,
+        11216210,
+        11402310,
+        11066648,
+        11718075,
+        12149978,
+        12104322,
+        12464039,
+        13273383,
+        12984379,
+        12656431,
+        13085920,
+        13939317,
+        13860158
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5903876,
+        5167730,
+        6006490,
+        5742643
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5787297,
+        5241960,
+        5611476,
+        5703750,
+        5863822,
+        6817958
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5963088,
+        5892025,
+        5909227,
+        5898687,
+        5913665,
+        6373872,
+        6313719,
+        6800926,
+        7257475,
+        7044284
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11568042,
+        11395748,
+        10735705,
+        10783174,
+        12587532,
+        11806511,
+        11924583,
+        12030082,
+        13782011,
+        13555515,
+        13372180,
+        13890665,
+        14285078,
+        14260291,
+        14345893,
+        14127120
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6414769,
+        5702608,
+        6564080,
+        5887657,
+        5813877
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5853812,
+        5493063,
+        5564788,
+        5901772,
+        7051137
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5950925,
+        6626698,
+        7025819,
+        7071335,
+        7001815,
+        7464405,
+        7168719,
+        7554174,
+        8527617,
+        9419016
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13883943,
+        12236841,
+        11853089,
+        11583120,
+        11739936,
+        13163446,
+        12968709,
+        13023412,
+        13713812,
+        13036938,
+        13342232,
+        13115085,
+        13735062,
+        14452473,
+        14371260,
+        13926252
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        8968297,
+        6587043,
+        5940636,
+        5884541
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5842050,
+        5482133,
+        5552044,
+        5740710,
+        6130613,
+        6351049
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5923373,
+        5857850,
+        5607750,
+        5674505,
+        6457840,
+        6397887,
+        6787521,
+        7069962,
+        7010240,
+        7391017
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11857457,
+        11683870,
+        10843628,
+        10950879,
+        11724657,
+        11875090,
+        11758170,
+        12209089,
+        12466083,
+        12091408,
+        12653907,
+        13439455,
+        12995049,
+        13819371,
+        13640034,
+        13513225
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6134651,
+        5146380,
+        6299732,
+        5586419
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5705133,
+        5359532,
+        6276669,
+        5526095,
+        6292799,
+        6132317
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5927571,
+        6073366,
+        5776156,
+        5846067,
+        7172385,
+        7107213,
+        6620096,
+        6496843,
+        6936331,
+        7110589
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11536152,
+        12035492,
+        11117834,
+        11803565,
+        11685153,
+        11987632,
+        12889220,
+        12856779,
+        12440364,
+        12165867,
+        12479798,
+        14419051,
+        12963179,
+        14441413,
+        14390326,
+        14010320
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5953089,
+        5574466,
+        5794400,
+        5688290
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5935496,
+        5269272,
+        5674024,
+        6335960,
+        6372308
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6607973,
+        6686390,
+        5771538,
+        6260068,
+        6166641,
+        6250990,
+        6262852,
+        6721336,
+        7607825,
+        7367563
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11698488,
+        11828944,
+        11386119,
+        11216169,
+        11608639,
+        11453917,
+        11455600,
+        13186649,
+        12645721,
+        12222774,
+        13387488,
+        14040397,
+        12801595,
+        14045457,
+        14408530,
+        13671533
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2528651
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2361306
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2378158
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2366015
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2376315
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2610956
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6200825,
+        6286107,
+        7196360,
+        7851674
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5698290,
+        6206065,
+        7112533,
+        7754732,
+        8491840
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5463227,
+        7399703,
+        8239224,
+        9519184,
+        9934837,
+        10220705,
+        10800907,
+        11989435,
+        12437339,
+        13061444
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11489855,
+        13971297,
+        14387601,
+        15214458,
+        15973948,
+        16297127,
+        17900926,
+        21055065,
+        22045270,
+        23827716,
+        23406884,
+        23153456,
+        24054824,
+        24329220,
+        25118076,
+        27238578
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6945809,
+        6673295,
+        7685301,
+        8232902
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5574787,
+        7119466,
+        7132150,
+        8173069,
+        8731310,
+        9768013
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5504996,
+        7398110,
+        7915996,
+        8915056,
+        9500178,
+        10262102,
+        10998991,
+        12011927,
+        12565240,
+        13459252
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11747931,
+        12852180,
+        13860177,
+        14203664,
+        15185874,
+        15411488,
+        17036548,
+        17410031,
+        18970119,
+        19222695,
+        19810111,
+        20434376,
+        21342176,
+        23388469,
+        24991838,
+        24958565
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5804950,
+        6367439,
+        7442765,
+        7890327
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5745639,
+        6270537,
+        7225795,
+        7830034,
+        9544090,
+        9637566
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5619461,
+        6899371,
+        8532716,
+        9207868,
+        9858393,
+        10849880,
+        11020000,
+        11530862,
+        12415257,
+        13200826
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11196773,
+        14231737,
+        14346333,
+        14709106,
+        15754866,
+        17680972,
+        16794804,
+        18262527,
+        20070532,
+        20075280,
+        20824591,
+        21328810,
+        22967466,
+        23733147,
+        25339472,
+        24400174
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5818446,
+        6521850,
+        7448365,
+        10138500,
+        9464661
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6058417,
+        6271980,
+        7256022,
+        8084853,
+        9090046
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5578564,
+        7032091,
+        8223594,
+        8742962,
+        9809651,
+        10835312,
+        11324012,
+        11980188,
+        12546474,
+        13350127
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11393423,
+        12962537,
+        14825395,
+        15600765,
+        16401463,
+        17272733,
+        17873464,
+        17687804,
+        19179704,
+        19470902,
+        20851301,
+        21289917,
+        22886143,
+        23096319,
+        24348727,
+        24730506
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6085188,
+        6359565,
+        7849881,
+        8369770
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5491871,
+        6086591,
+        6929819,
+        7842436,
+        8895078,
+        9373910
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5454861,
+        6857392,
+        8098759,
+        8702556,
+        9893339,
+        10180389,
+        11471439,
+        12093872,
+        14057579,
+        13822808
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11762568,
+        13264255,
+        13538733,
+        15742332,
+        16037497,
+        15978386,
+        16613111,
+        18256456,
+        18276914,
+        19449732,
+        20645393,
+        20781881,
+        21797212,
+        24033784,
+        23850619,
+        26599544
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6942562,
+        6604896,
+        7893552,
+        8040018
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5349442,
+        6456156,
+        7320995,
+        9263763,
+        9345177,
+        10589158
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5697878,
+        7115078,
+        8110091,
+        8622806,
+        9402454,
+        10112371,
+        10634554,
+        11975689,
+        12752361,
+        13919509
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12206433,
+        12606627,
+        14443867,
+        14367823,
+        15923522,
+        16464992,
+        17446861,
+        17833088,
+        19348442,
+        19043968,
+        20253656,
+        21337236,
+        21974997,
+        23799041,
+        24313169,
+        24305645
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5815480,
+        6815293,
+        7668990,
+        7891108
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5669275,
+        7103074,
+        7305756,
+        8559667,
+        10119374
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5617277,
+        6974122,
+        7824473,
+        9524644,
+        9769606,
+        10469893,
+        11973575,
+        12011006,
+        12660098,
+        13968752
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12164515,
+        14980878,
+        14166815,
+        15464238,
+        16007391,
+        17878263,
+        19022437,
+        19465632,
+        19998335,
+        21162116,
+        21560186,
+        24998099,
+        23190366,
+        23831552,
+        24546649,
+        26844446
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2812285
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2331009
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2350836
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2507602
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2359913
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2276667
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5461944,
+        4790510,
+        5383196,
+        5002419
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5753233,
+        4826999,
+        4802032,
+        4936515,
+        5801223
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5478926,
+        5125190,
+        5679214,
+        5243503,
+        5892565,
+        6950878,
+        6047817,
+        6648158,
+        6310122,
+        6293780
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11649274,
+        10629935,
+        10650794,
+        11551260,
+        11531853,
+        11633274,
+        12885262,
+        12006377,
+        13430619,
+        12491491,
+        12948230,
+        15489565,
+        13624303,
+        14736377,
+        13972680,
+        14648622
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5827753,
+        5116584,
+        5089483,
+        4952585
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5979168,
+        5061120,
+        5101094,
+        5348821,
+        5453279,
+        5769894
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6071572,
+        5944463,
+        5572843,
+        5407552,
+        5541264,
+        5721082,
+        6313447,
+        6251231,
+        7454166,
+        6650181
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11671666,
+        10505701,
+        10494450,
+        11333750,
+        11903243,
+        11332027,
+        11313923,
+        12311472,
+        12784311,
+        13179766,
+        12201104,
+        13791298,
+        12816933,
+        15964549,
+        19286184,
+        14689870
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6698833,
+        5309377,
+        5403705,
+        5467716
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5872147,
+        5423742,
+        5491339,
+        5407822,
+        5834425,
+        6283872
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5929715,
+        5668544,
+        5785513,
+        5612107,
+        5885392,
+        6523243,
+        7006573,
+        6719492,
+        7073478,
+        6935549
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11732461,
+        11330153,
+        10693885,
+        11823723,
+        11578340,
+        11165584,
+        13119974,
+        12409316,
+        13435217,
+        13942211,
+        13935499,
+        13107420,
+        12524042,
+        14430422,
+        14233370,
+        14503649
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5832011,
+        5876375,
+        5230859,
+        5143525,
+        5653886
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        7096342,
+        5567814,
+        5381723,
+        5318975,
+        5823465
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        7389133,
+        6023091,
+        5808377,
+        6479330,
+        6123620,
+        6295324,
+        6799223,
+        7176813,
+        7339449,
+        7284206
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11181333,
+        11140606,
+        11599461,
+        11439450,
+        12309608,
+        12646161,
+        12718638,
+        12061480,
+        13007622,
+        12352398,
+        14899004,
+        13225021,
+        13410070,
+        13728459,
+        15127092,
+        15787305
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5867689,
+        5077901,
+        5134608,
+        5328573
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5491560,
+        5519774,
+        5579535,
+        5365252,
+        5541504,
+        5826530
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5517970,
+        5353430,
+        5487332,
+        5624180,
+        5684373,
+        6408536,
+        7288293,
+        6412474,
+        6738868,
+        6883230
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11345833,
+        11021632,
+        10760792,
+        11401217,
+        11622253,
+        11588209,
+        11553064,
+        11816419,
+        12955855,
+        12343863,
+        12262339,
+        13063206,
+        12796294,
+        13176971,
+        14401707,
+        13410391
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5820590,
+        5292796,
+        5208156,
+        5519332
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5536925,
+        4999002,
+        5151309,
+        5300650,
+        5474528,
+        5581610
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5518311,
+        5373047,
+        5485078,
+        5373287,
+        5631724,
+        5851338,
+        6297538,
+        6946891,
+        6687382,
+        6795195
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11770743,
+        11147249,
+        10594148,
+        10550416,
+        11300708,
+        10926463,
+        11592086,
+        11811590,
+        12730611,
+        13150582,
+        12097709,
+        13066112,
+        13056304,
+        13573297,
+        14324482,
+        14784658
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6411312,
+        5111705,
+        5783099,
+        5356837
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5658805,
+        5010514,
+        5113107,
+        5018730,
+        5840878
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5751600,
+        5329815,
+        5263591,
+        5267337,
+        5550872,
+        6389401,
+        6311434,
+        7300275,
+        6822546,
+        7240152
+      ]
+    },
+    {
+      "period": 3,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12621916,
+        12732945,
+        11351184,
+        11138793,
+        11343479,
+        11466550,
+        12093742,
+        12150498,
+        13446519,
+        12664706,
+        13076151,
+        13685919,
+        13527340,
+        13707650,
+        14193495,
+        15396489
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2975502
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2610455
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2540844
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2587201
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2620333
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2613631
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6244528,
+        5255445,
+        5656571,
+        5754845
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5906942,
+        5141441,
+        6041105,
+        6379061,
+        6414047
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5856647,
+        6062174,
+        6259105,
+        5915177,
+        6343645,
+        6408066,
+        6407304,
+        7447393,
+        6865067,
+        7311507
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11730637,
+        12564117,
+        11460098,
+        11251115,
+        12141441,
+        11496206,
+        11385638,
+        13440047,
+        13373090,
+        13391354,
+        13334216,
+        13750601,
+        13215393,
+        13081811,
+        14153470,
+        13919028
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5807365,
+        5110602,
+        6439676,
+        5496459
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5651191,
+        6025736,
+        5627847,
+        5684673,
+        5968327,
+        5867789
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5653165,
+        6554281,
+        6029072,
+        5673804,
+        6430458,
+        6442871,
+        6324298,
+        7059763,
+        6769356,
+        7523395
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11643764,
+        12126943,
+        11460429,
+        12494296,
+        11319794,
+        11227270,
+        12517339,
+        12722796,
+        11893855,
+        13085288,
+        12306552,
+        13596230,
+        12838664,
+        13994841,
+        15207654,
+        14899043
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6567105,
+        6187971,
+        5882926,
+        5683992
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6511771,
+        5329344,
+        5725070,
+        6157113,
+        6919819,
+        6457760
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        7020669,
+        6277750,
+        5764895,
+        6354044,
+        6197850,
+        7674500,
+        7323700,
+        6894551,
+        6962119,
+        6944937
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11811499,
+        11530661,
+        11733783,
+        11586095,
+        11547873,
+        12089092,
+        11624979,
+        12463457,
+        13442801,
+        12351827,
+        12926990,
+        12905770,
+        13845780,
+        14393321,
+        13928055,
+        14340241
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5761629,
+        5245156,
+        5478696,
+        5501720,
+        6581593
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5821572,
+        5324295,
+        5969500,
+        5506187,
+        6262020
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6107590,
+        5975141,
+        6138178,
+        5653725,
+        6046555,
+        7774839,
+        6495270,
+        6791247,
+        6893008,
+        6772783
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11991789,
+        11844381,
+        11636760,
+        11524199,
+        11225506,
+        11719005,
+        13399650,
+        13758866,
+        12616856,
+        12697739,
+        14057128,
+        12776536,
+        14075222,
+        13641906,
+        13505460,
+        14030207
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6271038,
+        5323113,
+        6648809,
+        5669756
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5922331,
+        5258791,
+        5368929,
+        5379238,
+        6111908,
+        6271158
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5715080,
+        6064649,
+        5550210,
+        5625843,
+        6591972,
+        6330800,
+        6448071,
+        6776169,
+        6612731,
+        6810653
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12131452,
+        10898751,
+        11754162,
+        11580254,
+        11263878,
+        12499285,
+        12652774,
+        12469739,
+        13212859,
+        13257212,
+        13356038,
+        12821091,
+        13800544,
+        15341366,
+        14677126,
+        14101291
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6365846,
+        5224306,
+        5953069,
+        5953460
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5716494,
+        5107938,
+        5343111,
+        5387804,
+        6074047,
+        6409869
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6493316,
+        6108462,
+        5777949,
+        5886183,
+        6197378,
+        6238736,
+        6300694,
+        7313561,
+        8432918,
+        7106290
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11648122,
+        11050727,
+        11265031,
+        11283746,
+        11714678,
+        11409713,
+        11210979,
+        11979015,
+        11930333,
+        11783827,
+        12694271,
+        13036376,
+        12404987,
+        14758148,
+        13444484,
+        14024466
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5865343,
+        5085586,
+        5523581,
+        5814568
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5897925,
+        5161118,
+        5721483,
+        5424624,
+        5800191
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5645750,
+        6258874,
+        5993966,
+        5683191,
+        5915808,
+        6536417,
+        6424026,
+        6512162,
+        6672243,
+        6667474
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12351897,
+        11586797,
+        10855509,
+        11785231,
+        11409052,
+        11686524,
+        12141200,
+        12965082,
+        12517529,
+        12432418,
+        12471863,
+        14410343,
+        13008674,
+        13599035,
+        13675870,
+        13345959
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2446787
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2524102
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2369231
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2320229
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2319848
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2278189
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6557467,
+        5435123,
+        5626845,
+        5090285
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5409866,
+        4806060,
+        4848008,
+        5309999,
+        5659606
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5587460,
+        5215891,
+        5764755,
+        5173712,
+        5566862,
+        6219972,
+        5929825,
+        8213986,
+        6621537,
+        6787531
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12293717,
+        10940480,
+        10730664,
+        10695148,
+        10895404,
+        11734104,
+        11603188,
+        11906378,
+        13151813,
+        13001781,
+        13464983,
+        13296917,
+        12754435,
+        14176933,
+        15128295,
+        14667878
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6503144,
+        5145688,
+        5965893,
+        5168031
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5684914,
+        4928961,
+        4907851,
+        4957955,
+        5248222,
+        5326589
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5904367,
+        5176737,
+        5214688,
+        5772750,
+        5478375,
+        5794070,
+        6357440,
+        6097792,
+        6520357,
+        6430067
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11374036,
+        11675504,
+        10154780,
+        10854187,
+        11078830,
+        11403522,
+        11014449,
+        11850323,
+        12538017,
+        12355023,
+        12077310,
+        13075269,
+        12790353,
+        13491583,
+        14596944,
+        13274955
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5468296,
+        5598542,
+        5227904,
+        5010384
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5559638,
+        4841416,
+        4781743,
+        4955000,
+        5595846,
+        5454349
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6147695,
+        5449561,
+        5208787,
+        5305941,
+        6500640,
+        5889960,
+        5792717,
+        6150431,
+        6500029,
+        6873231
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11276522,
+        10192481,
+        11433668,
+        10487216,
+        11085001,
+        10882560,
+        12003801,
+        12115552,
+        12225639,
+        11999213,
+        11991929,
+        13648839,
+        12288137,
+        14494070,
+        13468079,
+        13121556
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6018973,
+        5524592,
+        5361706,
+        6473439,
+        5665457
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5762290,
+        4968625,
+        5077249,
+        5620503,
+        5573956
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5593642,
+        5726752,
+        5410998,
+        5411439,
+        7233270,
+        6342011,
+        5920848,
+        6532810,
+        6546236,
+        6479981
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11523777,
+        11225566,
+        11693608,
+        11443066,
+        11374757,
+        10776420,
+        11825085,
+        12199200,
+        12328974,
+        11843139,
+        13105175,
+        13378601,
+        12793278,
+        12701385,
+        13535916,
+        13015086
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5561662,
+        5252239,
+        5021465,
+        4941845
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5839325,
+        4919543,
+        6226213,
+        5179002,
+        5560660,
+        5481070
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5361324,
+        5058986,
+        5070437,
+        5287155,
+        5510585,
+        5655649,
+        5723266,
+        5945905,
+        6341390,
+        6481925
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11761555,
+        10989982,
+        11859199,
+        11214696,
+        13099805,
+        11999022,
+        12983476,
+        12277627,
+        12403695,
+        11804697,
+        12882927,
+        12866145,
+        14124986,
+        13233376,
+        14664922,
+        13732637
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5859523,
+        5120401,
+        5263500,
+        5054798
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6108762,
+        5166127,
+        5010595,
+        4944620,
+        5544650,
+        5950193
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5563125,
+        5216682,
+        5103179,
+        5187247,
+        5750367,
+        6383850,
+        5806493,
+        6497734,
+        6923036,
+        6602913
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12734898,
+        11325855,
+        11045357,
+        10423786,
+        11286931,
+        12107236,
+        11677157,
+        11242388,
+        12941187,
+        12371744,
+        11977241,
+        14344920,
+        13637918,
+        13473999,
+        13838907,
+        13722338
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6293971,
+        5108158,
+        5168802,
+        5040310
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5468166,
+        5705122,
+        4972903,
+        4957224,
+        5837241
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5637034,
+        5145989,
+        5122645,
+        5591047,
+        6723650,
+        6090798,
+        6433553,
+        6896605,
+        6438904,
+        6491743
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        10906706,
+        11419391,
+        10402827,
+        10431791,
+        11175943,
+        11312069,
+        11196161,
+        12427909,
+        13610797,
+        12832412,
+        13546125,
+        13331842,
+        13435547,
+        13558729,
+        13955266,
+        13402585
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2956697
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2415828
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2415237
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2402093
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2634430
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2612709
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6307326,
+        6247283,
+        7221848,
+        8215359
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6072494,
+        6242614,
+        7385326,
+        8467413,
+        10473450
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6554020,
+        7326114,
+        8523668,
+        8835526,
+        9430907,
+        10748548,
+        11348818,
+        11846254,
+        12582962,
+        14087044
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12580016,
+        13987857,
+        14272503,
+        16626245,
+        16243564,
+        17714945,
+        17389031,
+        19171818,
+        20792089,
+        22491187,
+        24435879,
+        23664476,
+        23214049,
+        24939367,
+        26390490,
+        27220603
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6480962,
+        6482295,
+        7497577,
+        7910705
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6793601,
+        6525336,
+        7605620,
+        8649957,
+        8774121,
+        10864136
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5824556,
+        7045746,
+        7905034,
+        9298037,
+        9622738,
+        11140496,
+        11235525,
+        11689630,
+        12951475,
+        13817456
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11175311,
+        13412784,
+        13515769,
+        13994360,
+        15867947,
+        17151534,
+        18874698,
+        18350641,
+        18910335,
+        19407712,
+        20470422,
+        20520207,
+        21480365,
+        24007994,
+        23652784,
+        25199757
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5998073,
+        6533351,
+        7579190,
+        8141158
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5398515,
+        6168164,
+        7417196,
+        7786692,
+        9415097,
+        10378230
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5676268,
+        7727470,
+        8121652,
+        8768379,
+        9848884,
+        10241062,
+        10879223,
+        12085174,
+        12974690,
+        13766921
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12373327,
+        13221755,
+        15293986,
+        14929149,
+        16634561,
+        17728249,
+        17614876,
+        19067942,
+        19967586,
+        19477213,
+        22003930,
+        22395137,
+        22214417,
+        25624086,
+        24620657,
+        25541631
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6565712,
+        6437040,
+        8355171,
+        8231980,
+        9333794
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5700573,
+        6613041,
+        7842436,
+        7925893,
+        9640491
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5991481,
+        7517344,
+        8923903,
+        9511608,
+        9986432,
+        10613383,
+        10984913,
+        13113641,
+        14036709,
+        13606870
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12469889,
+        13355005,
+        14120867,
+        14752096,
+        15741268,
+        19180915,
+        18927988,
+        18516053,
+        20326432,
+        19934263,
+        21219283,
+        22045959,
+        22679001,
+        22892784,
+        24730965,
+        25602075
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5857388,
+        6264565,
+        7505722,
+        7974805
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5408674,
+        6464211,
+        7286088,
+        9178211,
+        9706616,
+        10234510
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6588765,
+        7619807,
+        8741579,
+        10396345,
+        11043483,
+        11126189,
+        11375849,
+        12853020,
+        14268946,
+        14225694
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11900787,
+        12943461,
+        14722230,
+        14388471,
+        16449291,
+        18223692,
+        18137770,
+        18225466,
+        18868396,
+        19988044,
+        21707342,
+        22274730,
+        22486879,
+        23022407,
+        24920311,
+        26065818
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6465383,
+        7266913,
+        8767187,
+        9391953
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5821470,
+        6345978,
+        7073538,
+        9125081,
+        8809948,
+        9896072
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5479086,
+        7306758,
+        8687217,
+        8618488,
+        9159647,
+        10601431,
+        11183597,
+        11737600,
+        12223415,
+        14048511
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12305479,
+        12511257,
+        13568236,
+        14413127,
+        14858105,
+        17013784,
+        19110131,
+        19246298,
+        18832689,
+        18996247,
+        20604785,
+        21634965,
+        22584674,
+        25589882,
+        25323360,
+        26078431
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6020926,
+        6722257,
+        7474453,
+        8590595
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6698242,
+        6528963,
+        7108454,
+        7908220,
+        9655439
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6107409,
+        7708203,
+        8201582,
+        10246162,
+        10398038,
+        10469783,
+        11699919,
+        12156368,
+        13877319,
+        13443051
+      ]
+    },
+    {
+      "period": 4,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11792884,
+        14377891,
+        14796700,
+        15714748,
+        15622925,
+        17259577,
+        20131013,
+        20004214,
+        19880311,
+        20410850,
+        22586988,
+        25342656,
+        23173622,
+        25231246,
+        24909530,
+        26043976
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2881065
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2731273
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2461314
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2336128
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2324927
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2385752
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6119823,
+        5534170,
+        5141891,
+        5070157
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5486029,
+        4846786,
+        4884927,
+        5263701,
+        5575788
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5491429,
+        5137634,
+        5160136,
+        5458668,
+        5819027,
+        6602802,
+        5971784,
+        6152805,
+        6318116,
+        6375544
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11922058,
+        10661364,
+        11279066,
+        10738478,
+        11025649,
+        12010313,
+        11159872,
+        11459767,
+        12653824,
+        12643326,
+        12265103,
+        13986424,
+        14775379,
+        14635827,
+        14638462,
+        15694050
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5594192,
+        4876442,
+        4993282,
+        4985637
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5711984,
+        4979215,
+        5059055,
+        5290992,
+        5606186,
+        5854192
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5468176,
+        5584726,
+        5362096,
+        5322711,
+        5892575,
+        5904557,
+        6628821,
+        6337042,
+        6961447,
+        6749018
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11593237,
+        10729532,
+        10631147,
+        11127582,
+        11305767,
+        11031831,
+        11483281,
+        11490745,
+        11796070,
+        13635734,
+        13564149,
+        13567415,
+        13073254,
+        12854122,
+        14594118,
+        13000537
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5993274,
+        5208386,
+        5153614,
+        5122164
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5810700,
+        4929111,
+        5051651,
+        5065457,
+        5925055,
+        5541764
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5628948,
+        5182508,
+        5334304,
+        6407714,
+        6003914,
+        5800451,
+        5824657,
+        6175878,
+        6865928,
+        6580861
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12929473,
+        10929438,
+        11139083,
+        11443076,
+        11740335,
+        11218162,
+        11832709,
+        12332961,
+        12973216,
+        14105308,
+        12384678,
+        12716733,
+        13281868,
+        12602478,
+        13547838,
+        13270156
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5764273,
+        5640119,
+        5224807,
+        5391030,
+        5319726
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5817363,
+        5371052,
+        4975678,
+        5003551,
+        5972224
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5718217,
+        5207174,
+        5691637,
+        5366424,
+        5680705,
+        6838635,
+        6250529,
+        6200044,
+        6343112,
+        7522163
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11811419,
+        10694246,
+        10884063,
+        10919600,
+        11411035,
+        12520324,
+        12605243,
+        11827970,
+        12514713,
+        12378717,
+        12890751,
+        13449032,
+        12859292,
+        13276478,
+        13825571,
+        15228022
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6361979,
+        5242751,
+        5477182,
+        5255865
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6335669,
+        4904915,
+        4971761,
+        5008851,
+        5645870,
+        5748013
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6001930,
+        5382414,
+        5189231,
+        5717004,
+        5451935,
+        5809769,
+        6289622,
+        6257772,
+        6617520,
+        6374141
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11682015,
+        10303199,
+        11059593,
+        12104501,
+        10749940,
+        11151806,
+        11593078,
+        11250362,
+        11536451,
+        12375210,
+        11942195,
+        12604252,
+        12754745,
+        13436889,
+        15193457,
+        13573657
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5593321,
+        5122755,
+        5331929,
+        5059236
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5351986,
+        4916036,
+        4890237,
+        4985397,
+        5885251,
+        5460742
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5472504,
+        5661289,
+        5307843,
+        5283408,
+        5494005,
+        6167001,
+        5864592,
+        6445316,
+        6530606,
+        6867340
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11253008,
+        11227409,
+        11009739,
+        10753166,
+        11109147,
+        11883995,
+        11086664,
+        10986806,
+        12148403,
+        12013610,
+        12871895,
+        13635484,
+        12579736,
+        13162983,
+        13206686,
+        13384781
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5789851,
+        4851034,
+        5025151,
+        4982621
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5274972,
+        5264813,
+        5199249,
+        5491730,
+        5960703
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5486731,
+        5195252,
+        5302283,
+        6041835,
+        6118810,
+        5863930,
+        5795242,
+        6402484,
+        7374064,
+        6505278
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11100089,
+        11342065,
+        10786389,
+        11008737,
+        12267707,
+        11249020,
+        11100971,
+        11846756,
+        13369623,
+        13385101,
+        12819777,
+        12852930,
+        14072446,
+        13571983,
+        13935428,
+        13707859
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2710874
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2410038
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2376054
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2442219
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2603401
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2695045
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5860043,
+        7042860,
+        7311546,
+        8445472
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5676097,
+        6350206,
+        7010139,
+        7653750,
+        8967565
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5570318,
+        6977647,
+        7769489,
+        8519691,
+        9709311,
+        10730594,
+        11150585,
+        12180213,
+        12444591,
+        13302957
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11399604,
+        13114954,
+        14971188,
+        15450771,
+        15982712,
+        16189582,
+        17099355,
+        18390786,
+        20081450,
+        20633399,
+        23469248,
+        22541311,
+        22529849,
+        23148474,
+        24962891,
+        25360499
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5689732,
+        6143928,
+        7228510,
+        8379727
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5460561,
+        6684325,
+        7013315,
+        8413772,
+        10248285,
+        9995169
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6211195,
+        7680721,
+        7863695,
+        8535902,
+        9781426,
+        11184919,
+        11923390,
+        12292685,
+        13166961,
+        13282659
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13645041,
+        13659028,
+        14729953,
+        16046403,
+        17243596,
+        17519276,
+        17738970,
+        19166036,
+        20455274,
+        20563197,
+        22715959,
+        23184813,
+        23587762,
+        24062525,
+        25300877,
+        25441933
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6065790,
+        6715615,
+        7816006,
+        10809723
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5999206,
+        7380115,
+        7817569,
+        9286635,
+        9517700,
+        10824321
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6163765,
+        8713045,
+        9002851,
+        9731723,
+        10166642,
+        13331731,
+        12821962,
+        13207096,
+        15673530,
+        13989349
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13090346,
+        14838678,
+        15167227,
+        20300301,
+        22318341,
+        23938491,
+        24734130,
+        25702423,
+        27471543,
+        27313235,
+        29542913,
+        25343377,
+        32988321,
+        65833892,
+        51439560,
+        35842304
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6733538,
+        8891130,
+        10086732,
+        12756037,
+        11527624
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6638670,
+        10329048,
+        10972439,
+        13934486,
+        12251086
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6041666,
+        9778711,
+        11184959,
+        11972412,
+        11046147,
+        11217119,
+        12717224,
+        13006719,
+        13840158,
+        14647689
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        15821479,
+        20068395,
+        24662074,
+        24874534,
+        20828436,
+        17092191,
+        18798714,
+        19315126,
+        19938731,
+        21530738,
+        23571060,
+        24940939,
+        24659849,
+        24644461,
+        26091375,
+        28147256
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6656563,
+        8908944,
+        8084071,
+        9182158
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6691899,
+        6931601,
+        7804865,
+        9899870,
+        11261553,
+        10812748
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6143046,
+        7939248,
+        8793506,
+        9087700,
+        10067104,
+        10888762,
+        11550126,
+        12457285,
+        20307855,
+        23591297
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        14784657,
+        15003990,
+        16623289,
+        15170183,
+        19333722,
+        20305401,
+        23822392,
+        22354559,
+        25184718,
+        21735925,
+        24307326,
+        22644725,
+        23574616,
+        26590094,
+        32748179,
+        38399378
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        8887313,
+        10345048,
+        11990656,
+        12983545
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        8945142,
+        10010839,
+        10697320,
+        14242375,
+        12750907,
+        10779656
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        7461168,
+        11724054,
+        8836457,
+        9295662,
+        10162975,
+        15207172,
+        11479314,
+        12427218,
+        13916322,
+        14109696
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12105723,
+        13252091,
+        14290355,
+        15596415,
+        16324826,
+        18248669,
+        17496773,
+        19931607,
+        22467452,
+        26411487,
+        22305076,
+        25150944,
+        25583298,
+        26423339,
+        35725864,
+        30143604
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        7159710,
+        9485629,
+        9763613,
+        10625626
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6261809,
+        8365751,
+        9831921,
+        9325087,
+        10273423
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6280074,
+        9278379,
+        12084763,
+        12960201,
+        14292129,
+        12134277,
+        12827281,
+        12945914,
+        15010441,
+        14895846
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13760408,
+        16500237,
+        15407479,
+        16881134,
+        17940559,
+        18257454,
+        22514460,
+        22606282,
+        24132967,
+        24430057,
+        25921966,
+        27924456,
+        25542220,
+        26038775,
+        26885259,
+        26142672
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        3303930
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2857480
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2708780
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2827583
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        3027610
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        3416061
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6790165,
+        6613432,
+        6284132,
+        6750220
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6690747,
+        6209271,
+        6042497,
+        7056126,
+        6424256
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6301504,
+        6652335,
+        6754076,
+        6269715,
+        6806585,
+        7019827,
+        7237156,
+        8388975,
+        7534757,
+        7308461
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11969656,
+        13784053,
+        11122472,
+        12883567,
+        12705081,
+        11902079,
+        12737082,
+        14114935,
+        14800586,
+        13159146,
+        13695425,
+        14423998,
+        13405049,
+        15158359,
+        15799868,
+        16226781
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        7226546,
+        6540384,
+        6242122,
+        6749318
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        7287712,
+        5693509,
+        7225253,
+        6670800,
+        6932723,
+        6803379
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6684706,
+        7255801,
+        8007516,
+        6826353,
+        7290155,
+        6382888,
+        6271729,
+        7319141,
+        7861020,
+        7786921
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13711565,
+        12104680,
+        13475041,
+        13150038,
+        12202926,
+        12093359,
+        14959816,
+        12510825,
+        13523311,
+        17832765,
+        14068398,
+        17377458,
+        14402947,
+        14961830,
+        16540001,
+        15016673
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6475993,
+        6651643,
+        8443117,
+        8134345
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6065660,
+        5599593,
+        5977845,
+        6253274,
+        6802328,
+        6527340
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6301104,
+        6898358,
+        6064238,
+        6569379,
+        9050109,
+        7406405,
+        7275408,
+        7458914,
+        7219543,
+        7220174
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12922681,
+        14158497,
+        14229682,
+        13636524,
+        15434329,
+        16158623,
+        12392853,
+        13090907,
+        12832751,
+        13423574,
+        12720671,
+        12986380,
+        13686529,
+        15304655,
+        14907999,
+        14343486
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6849516,
+        5784251,
+        6202398,
+        6954304,
+        6783582
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6635092,
+        5646270,
+        5776896,
+        5941256,
+        6190505
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6089996,
+        7634805,
+        7597084,
+        6427391,
+        6538631,
+        6754558,
+        7445097,
+        7128812,
+        8482741,
+        8578251
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13820130,
+        14880507,
+        17220352,
+        11953335,
+        12332600,
+        14968702,
+        13669116,
+        14197000,
+        14701520,
+        16395850,
+        15178097,
+        15546320,
+        14140023,
+        14565323,
+        15118215,
+        15007326
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6494277,
+        5744847,
+        5725860,
+        6758154
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        7040135,
+        5834184,
+        6026967,
+        6007812,
+        6221544,
+        6392736
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6724651,
+        6611939,
+        6062114,
+        5696555,
+        7140293,
+        9063645,
+        6497012,
+        6614754,
+        6935468,
+        6741513
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12307291,
+        12096145,
+        11959757,
+        11281240,
+        11452292,
+        11569423,
+        12033306,
+        12214667,
+        12794850,
+        12717955,
+        14237927,
+        13037147,
+        13866939,
+        14406194,
+        13775116,
+        13970062
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5898245,
+        5170785,
+        5798948,
+        6163625
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5836980,
+        5201563,
+        5667370,
+        5684824,
+        6207928,
+        6833316
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6156611,
+        6201286,
+        6077002,
+        5962676,
+        6291014,
+        6296946,
+        6232465,
+        6464301,
+        7280137,
+        7526460
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12317281,
+        11231146,
+        10828858,
+        10941770,
+        11128042,
+        11799606,
+        12119137,
+        12547865,
+        12165415,
+        12158481,
+        12977795,
+        12499514,
+        12687728,
+        14006541,
+        13765798,
+        13778311
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6235771,
+        5276014,
+        5689933,
+        5808226
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5858230,
+        5169923,
+        5354392,
+        5386722,
+        5847119
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6621738,
+        6858843,
+        6499216,
+        6112749,
+        6264705,
+        6542628,
+        7429829,
+        8938098,
+        8746919,
+        8108467
+      ]
+    },
+    {
+      "period": 5,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12977434,
+        12227091,
+        11484052,
+        12414835,
+        13067523,
+        12840656,
+        12420915,
+        13274943,
+        15242739,
+        14999340,
+        13670067,
+        14769748,
+        15309785,
+        14627209,
+        14140202,
+        14254228
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2747594
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2500247
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2732304
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2467936
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2877267
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "group": "standalone",
+      "turn_ns": [
+        2717797
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6806576,
+        6093183,
+        5506697,
+        5357437
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5905428,
+        5345284,
+        5090945,
+        5580527,
+        5674463
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5740157,
+        5662782,
+        5719799,
+        5370742,
+        6126324,
+        6123700,
+        5927420,
+        6528262,
+        6498335,
+        6921481
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12283367,
+        11640286,
+        11187484,
+        10955246,
+        10587444,
+        11643161,
+        11214384,
+        12300779,
+        13077021,
+        13859073,
+        13497052,
+        13087120,
+        13190946,
+        14643119,
+        13712157,
+        14396896
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6203600,
+        5149886,
+        5803657,
+        5339964
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5718387,
+        5031713,
+        5085825,
+        4940682,
+        5322552,
+        5564978
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6414657,
+        5368488,
+        5435955,
+        5274831,
+        5427599,
+        5725840,
+        6532118,
+        6048809,
+        6375965,
+        6453631
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11190810,
+        11782513,
+        10385854,
+        10302818,
+        12075696,
+        11683127,
+        11339089,
+        11576606,
+        11691863,
+        13158414,
+        11972893,
+        14737047,
+        13122006,
+        13111586,
+        14829981,
+        14143719
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6126545,
+        5184532,
+        5134127,
+        4986849
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5341687,
+        4849360,
+        4951171,
+        5515645,
+        5335215,
+        6018612
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6587172,
+        5394006,
+        5392072,
+        5773370,
+        5680144,
+        5873067,
+        6274324,
+        6632608,
+        6514135,
+        6771910
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11704627,
+        11241615,
+        11209144,
+        10953222,
+        11557821,
+        12203096,
+        11359206,
+        12099971,
+        12165655,
+        12731040,
+        12362335,
+        13166399,
+        12785152,
+        13272749,
+        13605666,
+        13175837
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6399258,
+        5043996,
+        5267617,
+        5995458,
+        5405407
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5997131,
+        5217323,
+        5123567,
+        6496992,
+        5958018
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5840997,
+        5313314,
+        5415917,
+        5401440,
+        6399088,
+        6014885,
+        5967395,
+        6779605,
+        6674978,
+        7582566
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12027605,
+        10810063,
+        12215769,
+        11433897,
+        12007437,
+        12132232,
+        11349288,
+        11874547,
+        12521545,
+        12671998,
+        13778542,
+        13023059,
+        13185455,
+        12922250,
+        13369321,
+        13844746
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5651440,
+        4855000,
+        4950551,
+        4895477
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5254262,
+        5197085,
+        5146970,
+        5018759,
+        5404516,
+        5374389
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5268719,
+        5082259,
+        5724809,
+        5261907,
+        5539700,
+        6298609,
+        5752992,
+        5990499,
+        6580980,
+        6451236
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11538685,
+        10736464,
+        10231213,
+        10711036,
+        11943496,
+        11448656,
+        11057379,
+        11882030,
+        12435904,
+        12318602,
+        12958749,
+        13781657,
+        12198787,
+        12745376,
+        13950626,
+        14287911
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5921889,
+        5713818,
+        5106054,
+        5192115
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5845847,
+        5289538,
+        5308875,
+        5368858,
+        5500997,
+        5646541
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5425495,
+        5219548,
+        5204599,
+        5968057,
+        5889389,
+        6428914,
+        6350156,
+        6885464,
+        6819900,
+        6587322
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11046337,
+        10437120,
+        11167185,
+        10549963,
+        10725313,
+        12148623,
+        11607654,
+        11656667,
+        12586437,
+        12342117,
+        12688329,
+        13771488,
+        14503867,
+        13324106,
+        13661822,
+        13242031
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6132065,
+        5079153,
+        5007067,
+        5432799
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5732773,
+        4904925,
+        4860391,
+        4889245,
+        5310238
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5718436,
+        5386181,
+        5234055,
+        5626704,
+        5749395,
+        5721943,
+        5964760,
+        6790775,
+        6522380,
+        6430247
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "segments8",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11158478,
+        10833797,
+        10478879,
+        12661779,
+        11331204,
+        11380697,
+        11299874,
+        13289671,
+        13735411,
+        14002393,
+        13108961,
+        14002613,
+        14365757,
+        15364087,
+        15221779,
+        15413259
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2928804
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2665559
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2602290
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2608902
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2680246
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "group": "standalone",
+      "turn_ns": [
+        2660890
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6159767,
+        5454369,
+        7230423,
+        5942438
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6134259,
+        5263119,
+        5531365,
+        5687047,
+        6791958
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6541647,
+        7823780,
+        6254456,
+        6090717,
+        6386484,
+        6520115,
+        6449793,
+        6796346,
+        7686842,
+        7494240
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12455110,
+        12551692,
+        12218785,
+        11164250,
+        13036495,
+        11771312,
+        11674661,
+        13880383,
+        14276429,
+        13638057,
+        13688523,
+        13669396,
+        13327543,
+        14604106,
+        14623603,
+        13837683
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        7351952,
+        5495116,
+        6209131,
+        5687007
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5870513,
+        5990819,
+        5665566,
+        5651721,
+        5888947,
+        5972204
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6272610,
+        6758695,
+        5879730,
+        7129954,
+        6968380,
+        7426582,
+        7038171,
+        6831261,
+        7311726,
+        7093265
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12015573,
+        10851922,
+        10631396,
+        11353546,
+        11799275,
+        12873748,
+        12136480,
+        13567113,
+        13415839,
+        12559877,
+        13622749,
+        13495449,
+        12974047,
+        13883168,
+        13999046,
+        14032740
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6394389,
+        5246318,
+        5507389,
+        5442898
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6510357,
+        5218055,
+        5444541,
+        6221083,
+        6714572,
+        6366326
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        7851122,
+        6580169,
+        6346418,
+        6898198,
+        6553549,
+        6553368,
+        6385442,
+        6460904,
+        6728589,
+        8402800
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13003232,
+        11866572,
+        12944521,
+        11305425,
+        12416657,
+        12329313,
+        11556708,
+        12964789,
+        13345766,
+        13409717,
+        13825049,
+        13740670,
+        14634864,
+        14635345,
+        14454815,
+        13901333
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5982253,
+        5472403,
+        6597161,
+        6294781,
+        7210124
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6056853,
+        5294859,
+        5859361,
+        6081751,
+        5978817
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5972705,
+        6447800,
+        6354654,
+        5780022,
+        6431518,
+        6487915,
+        6810863,
+        7333647,
+        7002764,
+        7109576
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11979815,
+        11690409,
+        12567210,
+        12178439,
+        12118155,
+        13211604,
+        13176878,
+        12336096,
+        12631051,
+        12552463,
+        12530642,
+        14095528,
+        15301920,
+        14879745,
+        14209853,
+        14301616
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6571763,
+        5515985,
+        5538868,
+        5394567
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6553459,
+        5382814,
+        5501899,
+        6436288,
+        5835807,
+        6013903
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5991771,
+        6738406,
+        5912982,
+        5953599,
+        6003042,
+        6940738,
+        6407885,
+        7045645,
+        6665600,
+        7149370
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13252962,
+        13952499,
+        14175188,
+        12589893,
+        13289060,
+        12969508,
+        12215859,
+        13259564,
+        13636374,
+        14290054,
+        14039252,
+        12734827,
+        13567013,
+        13558467,
+        14471616,
+        14848606
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6381835,
+        5338240,
+        6809600,
+        5788509
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6414917,
+        6306523,
+        7026289,
+        5853080,
+        5983596,
+        6034121
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5783418,
+        7036618,
+        6662323,
+        6865355,
+        6605106,
+        6330229,
+        6725653,
+        7610068,
+        7268826,
+        6845859
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13690285,
+        12869350,
+        11342034,
+        11480414,
+        12502368,
+        12952927,
+        11920013,
+        12743403,
+        14375656,
+        13719299,
+        15113965,
+        13608070,
+        13019533,
+        16573233,
+        15349378,
+        15304354
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6127696,
+        7165320,
+        6546305,
+        5749165
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6105225,
+        5268880,
+        5436426,
+        6368310,
+        6622197
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5842941,
+        6167592,
+        5699941,
+        5709460,
+        6696077,
+        6230851,
+        7748008,
+        6895412,
+        6658316,
+        7614887
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "previous",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12793317,
+        12307532,
+        12029960,
+        11931574,
+        12521986,
+        11729213,
+        11672376,
+        13379490,
+        13008692,
+        13755298,
+        12855994,
+        14038351,
+        14120636,
+        13319577,
+        15075864,
+        15070844
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2622016
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2407413
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2491320
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2443450
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2388507
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "group": "standalone",
+      "turn_ns": [
+        2561243
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6595387,
+        6592532,
+        7544444,
+        8599039
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-01-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5629560,
+        6300933,
+        7545516,
+        7820754,
+        9623288
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5553536,
+        7758156,
+        8167878,
+        9910138,
+        9688070,
+        11164871,
+        11865950,
+        12480768,
+        13722065,
+        15066186
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-01-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13095144,
+        15972281,
+        14837745,
+        16327491,
+        17794793,
+        17983878,
+        18645455,
+        20333132,
+        21760469,
+        22224272,
+        24190323,
+        23215789,
+        24606397,
+        25011390,
+        26102624,
+        26692274
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6247402,
+        7334358,
+        8056468,
+        8924984
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-02-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6073795,
+        7522103,
+        9036754,
+        8976951,
+        12310056,
+        12371812
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6217897,
+        7734031,
+        8468033,
+        10590128,
+        10470112,
+        12265743,
+        12148823,
+        18149891,
+        17782530,
+        13890652
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-02-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13043798,
+        15885468,
+        15117352,
+        16253542,
+        16903885,
+        16713748,
+        18012502,
+        18275017,
+        21152114,
+        20487553,
+        23332389,
+        22231686,
+        23335615,
+        26480626,
+        24029361,
+        26399793
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        5992773,
+        7556867,
+        9398535,
+        10227245
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5777537,
+        6599164,
+        9378978,
+        9210100,
+        11307389,
+        11427785
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6484689,
+        7799995,
+        8413581,
+        10466215,
+        11142699,
+        11970427,
+        11642089,
+        12495555,
+        13685085,
+        14214993
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-03-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12255794,
+        13382004,
+        14953724,
+        15709467,
+        16389768,
+        17092861,
+        17444042,
+        19218353,
+        20610253,
+        19600202,
+        21490671,
+        22988241,
+        23275481,
+        24589184,
+        26135065,
+        26262595
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6783822,
+        6965474,
+        7382870,
+        8402971,
+        10098743
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6544701,
+        8288334,
+        7699166,
+        8518808,
+        9094943
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5772718,
+        7786209,
+        11074770,
+        9894899,
+        9509664,
+        12093148,
+        12155515,
+        13234858,
+        17958481,
+        17076541
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-04-dflash2-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11956811,
+        15982932,
+        16021083,
+        16699170,
+        18316384,
+        18623463,
+        21609054,
+        20733145,
+        20224427,
+        19788246,
+        21314730,
+        22691982,
+        25726486,
+        24021726,
+        25073867,
+        26456720
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6752934,
+        7049371,
+        8547633,
+        8758821
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5658794,
+        6627828,
+        7298481,
+        8344330,
+        8928941,
+        10882258
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-etain",
+      "group": "long",
+      "turn_ns": [
+        6287358,
+        8164411,
+        8083208,
+        9089753,
+        9302614,
+        10977067,
+        11533825,
+        12531654,
+        12693208,
+        14033300
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-05-sans-saut-long-opale",
+      "group": "long",
+      "turn_ns": [
+        13919136,
+        13487523,
+        13878179,
+        14573818,
+        14750400,
+        16301552,
+        17469420,
+        19539076,
+        19505433,
+        19211250,
+        20890701,
+        23105350,
+        23129016,
+        25901405,
+        24588584,
+        24542316
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        7230032,
+        6368891,
+        8244072,
+        8134876
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-06-combo-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        5556441,
+        6278621,
+        7153257,
+        7780038,
+        9541514,
+        9536284
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5526935,
+        6982436,
+        8366862,
+        8517456,
+        9316480,
+        10227966,
+        11724504,
+        11884806,
+        13278018,
+        13144237
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-06-combo-long-opale",
+      "group": "long",
+      "turn_ns": [
+        11115578,
+        13677200,
+        13289921,
+        14657015,
+        15086473,
+        15967442,
+        18656916,
+        17974140,
+        18656134,
+        20608800,
+        20390349,
+        22142157,
+        22359206,
+        24283159,
+        23436304,
+        26354298
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-ambre",
+      "group": "short",
+      "turn_ns": [
+        6723077,
+        7559612,
+        7534495,
+        8147850
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-07-stock-court-lilas",
+      "group": "short",
+      "turn_ns": [
+        6229769,
+        7257234,
+        7864196,
+        7994221,
+        9127004
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-etain",
+      "group": "long",
+      "turn_ns": [
+        5917541,
+        7556918,
+        8937818,
+        9851297,
+        10955376,
+        11443936,
+        11893172,
+        12883135,
+        12947847,
+        13260365
+      ]
+    },
+    {
+      "period": 6,
+      "variant": "stock",
+      "episode": "agent-07-stock-long-opale",
+      "group": "long",
+      "turn_ns": [
+        12548114,
+        14058828,
+        15119125,
+        15038984,
+        16274069,
+        16126382,
+        18022481,
+        19303012,
+        21526057,
+        21021848,
+        21658206,
+        23358027,
+        23969778,
+        24063214,
+        24125933,
+        25976527
+      ]
+    }
+  ]
+}

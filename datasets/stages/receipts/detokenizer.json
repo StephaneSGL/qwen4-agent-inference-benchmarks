@@ -1,0 +1,123 @@
+{
+  "affinity": [
+    4
+  ],
+  "tokenizer_files": {
+    "tokenizer_config.json": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+    "encoding_qwen4.py": "65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+    "tokenization_qwen4.py": "ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+    "tiktoken.model": "8dde380a6405e935f5de16a99eb61c824f3f814dd1ed298784c72babb7a03cdd"
+  },
+  "traces": 250,
+  "tokens": 53271,
+  "identical_emissions": {
+    "1": 53271,
+    "3": 17851,
+    "8": 6736
+  },
+  "safeguards": [
+    "utf8",
+    "eos-trim",
+    "eos-keep",
+    "eos-skip",
+    "stop-string",
+    "stop-string-keep",
+    "invalid-byte",
+    "literal-replacement"
+  ],
+  "benchmark_episodes": 4,
+  "benchmark_turns": 36,
+  "benchmark_tokens": 8429,
+  "measurements": {
+    "1": {
+      "rows": 8429,
+      "raw_ms": {
+        "stock": [
+          116.929296,
+          110.976426,
+          118.764053,
+          117.178364,
+          119.235931,
+          116.20572,
+          119.199853,
+          116.782036
+        ],
+        "candidate": [
+          109.487961,
+          106.248256,
+          111.11147,
+          110.521778,
+          111.282983,
+          113.940632,
+          110.368959,
+          112.566781
+        ]
+      },
+      "median_ms": {
+        "stock": 117.05383,
+        "candidate": 110.81662399999999
+      },
+      "paired_ms_saved": 7.0489605
+    },
+    "3": {
+      "rows": 2822,
+      "raw_ms": {
+        "stock": [
+          42.768545,
+          42.655662,
+          41.368677,
+          41.17455,
+          41.621051,
+          41.735817,
+          42.086368,
+          41.431544
+        ],
+        "candidate": [
+          38.844869,
+          39.865994,
+          40.097149,
+          39.345303,
+          39.529981,
+          40.445827,
+          38.963844,
+          38.051584
+        ]
+      },
+      "median_ms": {
+        "stock": 41.678433999999996,
+        "candidate": 39.437642
+      },
+      "paired_ms_saved": 2.4403690000000005
+    },
+    "8": {
+      "rows": 1067,
+      "raw_ms": {
+        "stock": [
+          18.340676,
+          18.182748,
+          17.246784,
+          19.432965,
+          17.311667,
+          18.43295,
+          18.186656,
+          16.972688
+        ],
+        "candidate": [
+          18.57643,
+          17.062647,
+          18.397142,
+          17.266562,
+          17.86538,
+          16.890483,
+          16.171017,
+          17.225664
+        ]
+      },
+      "median_ms": {
+        "stock": 18.184702,
+        "candidate": 17.246113
+      },
+      "paired_ms_saved": 0.4421735000000009
+    }
+  }
+}

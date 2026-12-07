@@ -1,0 +1,1 @@
+{"arm": "david", "gpu": {"name": "NVIDIA RTX PRO 6000 Blackwell Server Edition", "total_mib": 97887, "driver": "620.73.04"}, "status": "time_budget", "context_tokens": 262144, "reasoning": "xhigh", "profile_image": "ghcr.io/ggml-org/llama.cpp@sha256:d46d723bff6f3c1f17c3d5a870da1220361b6f0241a91518a482e57b3ce2974e"}

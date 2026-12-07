@@ -1,0 +1,20 @@
+{
+  "tables": {
+    "episodes.csv": "One row per scored agent. Time starts after model and engine setup. The strict pass requires every journal and the complete order plan to be exact.",
+    "journals.csv": "One row for every (arm, journal). A fully exact journal matches eight balances and the voided-event set.",
+    "orders.csv": "One row per (arm, priority order). Exactness compares filled units and the limiting component in order.",
+    "stock-conservation.csv": "One row per submitted journal. Difference is submitted total minus reconstructed total. The independent full-row audit includes site balances and voids.",
+    "audit-summary.json": "Independent replay for each scored arm, its latest milestone at or before 900 seconds, and the worker timer snapshot if the episode lasted an hour.",
+    "campaign.json": "Observed campaign charges in US dollars, reconciled against the account-level movement. The unscored startup is recorded separately."
+  },
+  "missing_values": {
+    "empty_exactness": "Missing submission, with correctness left unscored for that item.",
+    "empty_limiting_sku": "For a submitted full fill, no component was limiting. Consult plan_submitted to distinguish a missing plan."
+  },
+  "units": {
+    "time": "seconds unless the field says minutes",
+    "device_memory": "MiB (2^20 bytes)",
+    "tokens": "counts from each native server tokenizer",
+    "charge_usd": "US dollars"
+  }
+}

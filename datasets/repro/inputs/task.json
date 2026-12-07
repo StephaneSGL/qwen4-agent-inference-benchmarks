@@ -1,0 +1,263 @@
+{
+  "seed": 20261207,
+  "system": "You are completing one warehouse release mission. Use the supplied tools. Work independently, preserve accuracy, and submit the deliverable incrementally. Tool outputs are the authoritative evidence. Do not assume an external shell, network, or files. The task is finished when every SKU has been submitted and you have checked the release status.",
+  "user": "ELIXIR - warehouse cutover reconciliation\n\nA single cutover release needs a verified closing inventory for 576 products at eight depots. Each product has an opening stock and an ordered event journal. Reconstruct the closing stock at each depot and identify the journal events that were voided. Submit one manifest row per product. All quantities are whole units.\n\nRules: process journal entries in ascending sequence order. A receipt adds units; a dispatch subtracts units; a transfer subtracts from its source and adds to its destination; an adjustment adds the signed delta; a count replaces the current quantity at the named depot. A void cancels the referenced earlier non-void event completely, as though that event never occurred. The void has no other stock effect. Apply voids before replaying the journal; this also matters for a canceled count. No event is voided more than once. Opening balances are not events. All other journal entries remain effective even if a count later supersedes their effect at one depot. The result is the closing quantity after the last journal entry.\n\nUse list_documents to enumerate products, and read_documents to obtain source evidence in batches. Submit the 8 closing quantities and the IDs of all voided events for each product using submit_manifest. Submissions can be replaced to correct mistakes. Use release_status to find missing rows and read_manifest to review saved rows. The calculate tool performs bounded arithmetic only. Then read the release plan and allocate the prioritized orders using the reconstructed stocks. Submit the full allocation as the single final release deliverable. The evaluator independently checks all values. Finish by reporting the status and any unresolved uncertainty. Do not invent evidence or declare completion for missing rows.",
+  "tools": [
+    {
+      "type": "function",
+      "function": {
+        "name": "list_documents",
+        "description": "List product source documents and their IDs.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "offset": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 100
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "read_documents",
+        "description": "Read one to four product source documents.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 1,
+              "maxItems": 4,
+              "uniqueItems": true
+            }
+          },
+          "required": [
+            "ids"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "submit_manifest",
+        "description": "Submit or replace one or more independent product rows. quantities must contain all eight named sites, voided_event_ids must contain exactly the canceled event IDs.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "rows": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 8,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "document_id": {
+                    "type": "string"
+                  },
+                  "quantities": {
+                    "type": "object",
+                    "properties": {
+                      "Aster": {
+                        "type": "integer"
+                      },
+                      "Birch": {
+                        "type": "integer"
+                      },
+                      "Cedar": {
+                        "type": "integer"
+                      },
+                      "Dune": {
+                        "type": "integer"
+                      },
+                      "Elm": {
+                        "type": "integer"
+                      },
+                      "Fjord": {
+                        "type": "integer"
+                      },
+                      "Grove": {
+                        "type": "integer"
+                      },
+                      "Harbor": {
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "Aster",
+                      "Birch",
+                      "Cedar",
+                      "Dune",
+                      "Elm",
+                      "Fjord",
+                      "Grove",
+                      "Harbor"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "voided_event_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "uniqueItems": true
+                  }
+                },
+                "required": [
+                  "document_id",
+                  "quantities",
+                  "voided_event_ids"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "rows"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "read_manifest",
+        "description": "Read submitted manifest rows by IDs or page, for review and recovery.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "maxItems": 24
+            },
+            "offset": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "limit": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 24
+            }
+          },
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "calculate",
+        "description": "Evaluate up to 24 integer arithmetic expressions using +, -, *, //, %, parentheses and unary signs; no stock-specific logic.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "expressions": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 24,
+              "items": {
+                "type": "string",
+                "maxLength": 300
+              }
+            }
+          },
+          "required": [
+            "expressions"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "get_release_plan",
+        "description": "Read the bill of materials and priority-ordered cutover orders.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "submit_release_plan",
+        "description": "Submit or replace the complete order allocation.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "allocations": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 144,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "order_id": {
+                    "type": "string"
+                  },
+                  "filled": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "limiting_sku": {
+                    "type": [
+                      "string",
+                      "null"
+                    ]
+                  }
+                },
+                "required": [
+                  "order_id",
+                  "filled",
+                  "limiting_sku"
+                ],
+                "additionalProperties": false
+              }
+            }
+          },
+          "required": [
+            "allocations"
+          ],
+          "additionalProperties": false
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "release_status",
+        "description": "Return coverage and submission validation, without revealing the correct answers.",
+        "parameters": {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        }
+      }
+    }
+  ]
+}

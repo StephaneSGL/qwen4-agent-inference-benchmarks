@@ -1,0 +1,1 @@
+{"columns": ["worker_s", "phase", "gpu_busy_pct", "device_used_mib", "power_w"], "source": "nvidia-smi, device-wide sampled counters", "summary": {"all": {"samples": 1, "peak_device_mib": 0, "gpu_busy_mean_pct": 0.0, "gpu_busy_median_pct": 0, "gpu_busy_p95_pct": 0}}, "samples": [[0.05, "setup", 0, 0, 29.81]], "errors": []}

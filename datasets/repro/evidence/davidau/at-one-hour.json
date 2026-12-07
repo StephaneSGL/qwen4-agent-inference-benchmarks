@@ -1,0 +1,1 @@
+{"elapsed_s":3600.0,"turns_completed":204,"max_completed_prompt":229273,"completed_output_tokens":297782,"grade":{"allocation_exact":false,"release_plan_submitted":false,"total_documents":576,"submitted_documents":404,"correct_site_values":3232,"total_site_values":4608,"correct_void_sets":404,"exact_rows":404,"passed":false,"tool_calls":204}}

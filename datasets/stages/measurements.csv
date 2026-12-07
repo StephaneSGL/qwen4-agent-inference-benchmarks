@@ -1,0 +1,366 @@
+study,category,hardware,case,configuration,metric,value,unit,receipt,json_pointer
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,sampled_device_peak_MiB,89315,MiB,receipts/serving.json,/periods/baseline/sampled_device_peak_MiB
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,startup_s,242.04141303100005,s,receipts/serving.json,/periods/baseline/startup_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,observed_wall_s,9.257572824000817,s,receipts/serving.json,/periods/baseline/groups/short/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,observed,2,episodes,receipts/serving.json,/periods/baseline/groups/short/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,output_tokens_reported_in_all_recorded_turns,2317,tokens,receipts/serving.json,/periods/baseline/groups/short/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,input_tokens_reported_in_all_recorded_turns,12301,tokens,receipts/serving.json,/periods/baseline/groups/short/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,cached_tokens_reported_in_all_recorded_turns,9920,tokens,receipts/serving.json,/periods/baseline/groups/short/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,strict_correct,0,episodes,receipts/serving.json,/periods/baseline/groups/short/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,state_correct,2,episodes,receipts/serving.json,/periods/baseline/groups/short/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,baseline,extracted_correct,2,episodes,receipts/serving.json,/periods/baseline/groups/short/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,observed_wall_s,28.699851526999737,s,receipts/serving.json,/periods/baseline/groups/long/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,observed,2,episodes,receipts/serving.json,/periods/baseline/groups/long/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,output_tokens_reported_in_all_recorded_turns,5986,tokens,receipts/serving.json,/periods/baseline/groups/long/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,input_tokens_reported_in_all_recorded_turns,73562,tokens,receipts/serving.json,/periods/baseline/groups/long/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,cached_tokens_reported_in_all_recorded_turns,67712,tokens,receipts/serving.json,/periods/baseline/groups/long/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,strict_correct,0,episodes,receipts/serving.json,/periods/baseline/groups/long/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,state_correct,2,episodes,receipts/serving.json,/periods/baseline/groups/long/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,baseline,extracted_correct,2,episodes,receipts/serving.json,/periods/baseline/groups/long/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,observed_wall_s,37.957424351000554,s,receipts/serving.json,/periods/baseline/groups/all/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,observed,4,episodes,receipts/serving.json,/periods/baseline/groups/all/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,output_tokens_reported_in_all_recorded_turns,8303,tokens,receipts/serving.json,/periods/baseline/groups/all/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,input_tokens_reported_in_all_recorded_turns,85863,tokens,receipts/serving.json,/periods/baseline/groups/all/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,cached_tokens_reported_in_all_recorded_turns,77632,tokens,receipts/serving.json,/periods/baseline/groups/all/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,strict_correct,0,episodes,receipts/serving.json,/periods/baseline/groups/all/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,state_correct,4,episodes,receipts/serving.json,/periods/baseline/groups/all/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,baseline,extracted_correct,4,episodes,receipts/serving.json,/periods/baseline/groups/all/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,free_text,baseline,complete_panel_output_tokens_per_request_second,125.60387249584382,tokens/s,receipts/serving.json,/periods/baseline/text/complete_panel_output_tokens_per_request_second
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,free_text,baseline,p50_first_visible_ms_complete,198.17092599942043,ms,receipts/serving.json,/periods/baseline/text/p50_first_visible_ms_complete
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,baseline,time_to_first_token_trial_1,0.057055738000599376,s,receipts/serving-baseline.json,/short_prefill/original_656/1/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,baseline,time_to_first_token_trial_2,0.05680239499997697,s,receipts/serving-baseline.json,/short_prefill/original_656/2/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,baseline,time_to_first_token_trial_3,0.0570858050004972,s,receipts/serving-baseline.json,/short_prefill/original_656/3/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,baseline,time_to_first_token_trial_1,0.0594171760003519,s,receipts/serving-baseline.json,/short_prefill/slice_1024/1/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,baseline,time_to_first_token_trial_2,0.05933641999945394,s,receipts/serving-baseline.json,/short_prefill/slice_1024/2/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,baseline,time_to_first_token_trial_3,0.05963417499970092,s,receipts/serving-baseline.json,/short_prefill/slice_1024/3/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,baseline,time_to_first_token_trial_1,0.09255970399954094,s,receipts/serving-baseline.json,/short_prefill/last_eligible_2051/1/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,baseline,time_to_first_token_trial_2,0.092121947999658,s,receipts/serving-baseline.json,/short_prefill/last_eligible_2051/2/first_token_s
+serving-baseline,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,baseline,time_to_first_token_trial_3,0.09227583800020511,s,receipts/serving-baseline.json,/short_prefill/last_eligible_2051/3/first_token_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,sampled_device_peak_MiB,89313,MiB,receipts/serving.json,/periods/prefix_128/sampled_device_peak_MiB
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,startup_s,122.03113829100039,s,receipts/serving.json,/periods/prefix_128/startup_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,observed_wall_s,7.792424552000739,s,receipts/serving.json,/periods/prefix_128/groups/short/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,observed,2,episodes,receipts/serving.json,/periods/prefix_128/groups/short/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,output_tokens_reported_in_all_recorded_turns,2114,tokens,receipts/serving.json,/periods/prefix_128/groups/short/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,input_tokens_reported_in_all_recorded_turns,11400,tokens,receipts/serving.json,/periods/prefix_128/groups/short/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,cached_tokens_reported_in_all_recorded_turns,8896,tokens,receipts/serving.json,/periods/prefix_128/groups/short/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,strict_correct,0,episodes,receipts/serving.json,/periods/prefix_128/groups/short/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,state_correct,2,episodes,receipts/serving.json,/periods/prefix_128/groups/short/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,prefix_128,extracted_correct,2,episodes,receipts/serving.json,/periods/prefix_128/groups/short/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,observed_wall_s,21.097781190000205,s,receipts/serving.json,/periods/prefix_128/groups/long/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,observed,2,episodes,receipts/serving.json,/periods/prefix_128/groups/long/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,output_tokens_reported_in_all_recorded_turns,4970,tokens,receipts/serving.json,/periods/prefix_128/groups/long/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,input_tokens_reported_in_all_recorded_turns,67726,tokens,receipts/serving.json,/periods/prefix_128/groups/long/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,cached_tokens_reported_in_all_recorded_turns,62208,tokens,receipts/serving.json,/periods/prefix_128/groups/long/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,strict_correct,0,episodes,receipts/serving.json,/periods/prefix_128/groups/long/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,state_correct,2,episodes,receipts/serving.json,/periods/prefix_128/groups/long/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,prefix_128,extracted_correct,2,episodes,receipts/serving.json,/periods/prefix_128/groups/long/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,observed_wall_s,28.890205742000944,s,receipts/serving.json,/periods/prefix_128/groups/all/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,observed,4,episodes,receipts/serving.json,/periods/prefix_128/groups/all/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,output_tokens_reported_in_all_recorded_turns,7084,tokens,receipts/serving.json,/periods/prefix_128/groups/all/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,input_tokens_reported_in_all_recorded_turns,79126,tokens,receipts/serving.json,/periods/prefix_128/groups/all/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,cached_tokens_reported_in_all_recorded_turns,71104,tokens,receipts/serving.json,/periods/prefix_128/groups/all/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,strict_correct,0,episodes,receipts/serving.json,/periods/prefix_128/groups/all/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,state_correct,4,episodes,receipts/serving.json,/periods/prefix_128/groups/all/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,prefix_128,extracted_correct,4,episodes,receipts/serving.json,/periods/prefix_128/groups/all/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,free_text,prefix_128,complete_panel_output_tokens_per_request_second,237.6968547404535,tokens/s,receipts/serving.json,/periods/prefix_128/text/complete_panel_output_tokens_per_request_second
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,free_text,prefix_128,p50_first_visible_ms_complete,84.43764499952522,ms,receipts/serving.json,/periods/prefix_128/text/p50_first_visible_ms_complete
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,prefix_128,time_to_first_token_trial_1,0.05614090400013083,s,receipts/serving-prefix_128.json,/short_prefill/original_656/1/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,prefix_128,time_to_first_token_trial_2,0.05600148499979696,s,receipts/serving-prefix_128.json,/short_prefill/original_656/2/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,prefix_128,time_to_first_token_trial_3,0.05604717799997161,s,receipts/serving-prefix_128.json,/short_prefill/original_656/3/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,prefix_128,time_to_first_token_trial_1,0.05857502300023043,s,receipts/serving-prefix_128.json,/short_prefill/slice_1024/1/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,prefix_128,time_to_first_token_trial_2,0.05924600600064878,s,receipts/serving-prefix_128.json,/short_prefill/slice_1024/2/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,prefix_128,time_to_first_token_trial_3,0.05848744000013539,s,receipts/serving-prefix_128.json,/short_prefill/slice_1024/3/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,prefix_128,time_to_first_token_trial_1,0.09124134600006073,s,receipts/serving-prefix_128.json,/short_prefill/last_eligible_2051/1/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,prefix_128,time_to_first_token_trial_2,0.0910063680003077,s,receipts/serving-prefix_128.json,/short_prefill/last_eligible_2051/2/first_token_s
+serving-prefix_128,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,prefix_128,time_to_first_token_trial_3,0.09127686700048798,s,receipts/serving-prefix_128.json,/short_prefill/last_eligible_2051/3/first_token_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,sampled_device_peak_MiB,89363,MiB,receipts/serving.json,/periods/replayssm/sampled_device_peak_MiB
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,startup_s,120.12807979599984,s,receipts/serving.json,/periods/replayssm/startup_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,observed_wall_s,6.529098814000463,s,receipts/serving.json,/periods/replayssm/groups/short/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,observed,2,episodes,receipts/serving.json,/periods/replayssm/groups/short/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,output_tokens_reported_in_all_recorded_turns,1717,tokens,receipts/serving.json,/periods/replayssm/groups/short/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,input_tokens_reported_in_all_recorded_turns,10787,tokens,receipts/serving.json,/periods/replayssm/groups/short/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,cached_tokens_reported_in_all_recorded_turns,8192,tokens,receipts/serving.json,/periods/replayssm/groups/short/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,strict_correct,0,episodes,receipts/serving.json,/periods/replayssm/groups/short/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,state_correct,2,episodes,receipts/serving.json,/periods/replayssm/groups/short/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,short,replayssm,extracted_correct,2,episodes,receipts/serving.json,/periods/replayssm/groups/short/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,observed_wall_s,19.179360064999855,s,receipts/serving.json,/periods/replayssm/groups/long/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,observed,2,episodes,receipts/serving.json,/periods/replayssm/groups/long/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,output_tokens_reported_in_all_recorded_turns,4859,tokens,receipts/serving.json,/periods/replayssm/groups/long/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,input_tokens_reported_in_all_recorded_turns,66102,tokens,receipts/serving.json,/periods/replayssm/groups/long/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,cached_tokens_reported_in_all_recorded_turns,60096,tokens,receipts/serving.json,/periods/replayssm/groups/long/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,strict_correct,0,episodes,receipts/serving.json,/periods/replayssm/groups/long/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,state_correct,2,episodes,receipts/serving.json,/periods/replayssm/groups/long/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,long,replayssm,extracted_correct,2,episodes,receipts/serving.json,/periods/replayssm/groups/long/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,observed_wall_s,25.708458879000318,s,receipts/serving.json,/periods/replayssm/groups/all/observed_wall_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,observed,4,episodes,receipts/serving.json,/periods/replayssm/groups/all/observed
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,output_tokens_reported_in_all_recorded_turns,6576,tokens,receipts/serving.json,/periods/replayssm/groups/all/output_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,input_tokens_reported_in_all_recorded_turns,76889,tokens,receipts/serving.json,/periods/replayssm/groups/all/input_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,cached_tokens_reported_in_all_recorded_turns,68288,tokens,receipts/serving.json,/periods/replayssm/groups/all/cached_tokens_reported_in_all_recorded_turns
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,strict_correct,0,episodes,receipts/serving.json,/periods/replayssm/groups/all/strict/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,state_correct,4,episodes,receipts/serving.json,/periods/replayssm/groups/all/state/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,replayssm,extracted_correct,4,episodes,receipts/serving.json,/periods/replayssm/groups/all/extracted/correct
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,free_text,replayssm,complete_panel_output_tokens_per_request_second,236.82014465451684,tokens/s,receipts/serving.json,/periods/replayssm/text/complete_panel_output_tokens_per_request_second
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,free_text,replayssm,p50_first_visible_ms_complete,88.25947749983243,ms,receipts/serving.json,/periods/replayssm/text/p50_first_visible_ms_complete
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,replayssm,time_to_first_token_trial_1,0.07140661999983422,s,receipts/serving-replayssm.json,/short_prefill/original_656/1/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,replayssm,time_to_first_token_trial_2,0.06242664199999126,s,receipts/serving-replayssm.json,/short_prefill/original_656/2/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,replayssm,time_to_first_token_trial_3,0.05604737199973897,s,receipts/serving-replayssm.json,/short_prefill/original_656/3/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,replayssm,time_to_first_token_trial_1,0.058691041999736626,s,receipts/serving-replayssm.json,/short_prefill/slice_1024/1/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,replayssm,time_to_first_token_trial_2,0.05853944000045885,s,receipts/serving-replayssm.json,/short_prefill/slice_1024/2/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,replayssm,time_to_first_token_trial_3,0.05856455800039839,s,receipts/serving-replayssm.json,/short_prefill/slice_1024/3/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,replayssm,time_to_first_token_trial_1,0.09130309000011039,s,receipts/serving-replayssm.json,/short_prefill/last_eligible_2051/1/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,replayssm,time_to_first_token_trial_2,0.09113982500002749,s,receipts/serving-replayssm.json,/short_prefill/last_eligible_2051/2/first_token_s
+serving-replayssm,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,replayssm,time_to_first_token_trial_3,0.0912690510003813,s,receipts/serving-replayssm.json,/short_prefill/last_eligible_2051/3/first_token_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,short_qsa,sampled_device_peak_MiB,89273,MiB,receipts/serving.json,/periods/short_qsa/sampled_device_peak_MiB
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,short_qsa,startup_s,118.03133862300001,s,receipts/serving.json,/periods/short_qsa/startup_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,short_qsa,time_to_first_token_trial_1,0.05704941499971028,s,receipts/serving-short_qsa.json,/short_prefill/original_656/1/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,short_qsa,time_to_first_token_trial_2,0.056842349999897124,s,receipts/serving-short_qsa.json,/short_prefill/original_656/2/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,short_qsa,time_to_first_token_trial_3,0.05646542100021179,s,receipts/serving-short_qsa.json,/short_prefill/original_656/3/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,short_qsa,time_to_first_token_trial_1,0.06002431900014926,s,receipts/serving-short_qsa.json,/short_prefill/slice_1024/1/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,short_qsa,time_to_first_token_trial_2,0.061734910999803105,s,receipts/serving-short_qsa.json,/short_prefill/slice_1024/2/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,short_qsa,time_to_first_token_trial_3,0.05892302399934124,s,receipts/serving-short_qsa.json,/short_prefill/slice_1024/3/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,short_qsa,time_to_first_token_trial_1,0.0951024949999919,s,receipts/serving-short_qsa.json,/short_prefill/last_eligible_2051/1/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,short_qsa,time_to_first_token_trial_2,0.09177210300003935,s,receipts/serving-short_qsa.json,/short_prefill/last_eligible_2051/2/first_token_s
+serving-short_qsa,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,short_qsa,time_to_first_token_trial_3,0.0919125600003099,s,receipts/serving-short_qsa.json,/short_prefill/last_eligible_2051/3/first_token_s
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,stock_short_repeat,sampled_device_peak_MiB,89281,MiB,receipts/serving.json,/periods/stock_short_repeat/sampled_device_peak_MiB
+serving,live_gpu_agent,RTX PRO 6000 Blackwell Server Edition,all,stock_short_repeat,startup_s,118.32671869500064,s,receipts/serving.json,/periods/stock_short_repeat/startup_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,stock_short_repeat,time_to_first_token_trial_1,0.05649657899994054,s,receipts/serving-stock_short_repeat.json,/short_prefill/original_656/1/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,stock_short_repeat,time_to_first_token_trial_2,0.05575199599934422,s,receipts/serving-stock_short_repeat.json,/short_prefill/original_656/2/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,original_656,stock_short_repeat,time_to_first_token_trial_3,0.05560092499945313,s,receipts/serving-stock_short_repeat.json,/short_prefill/original_656/3/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,stock_short_repeat,time_to_first_token_trial_1,0.05880647700087138,s,receipts/serving-stock_short_repeat.json,/short_prefill/slice_1024/1/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,stock_short_repeat,time_to_first_token_trial_2,0.058239656000296236,s,receipts/serving-stock_short_repeat.json,/short_prefill/slice_1024/2/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,slice_1024,stock_short_repeat,time_to_first_token_trial_3,0.058220031000018935,s,receipts/serving-stock_short_repeat.json,/short_prefill/slice_1024/3/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,stock_short_repeat,time_to_first_token_trial_1,0.09089231599955383,s,receipts/serving-stock_short_repeat.json,/short_prefill/last_eligible_2051/1/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,stock_short_repeat,time_to_first_token_trial_2,0.09079108800051472,s,receipts/serving-stock_short_repeat.json,/short_prefill/last_eligible_2051/2/first_token_s
+serving-stock_short_repeat,live_gpu_period,RTX PRO 6000 Blackwell Server Edition,last_eligible_2051,stock_short_repeat,time_to_first_token_trial_3,0.09098045399969124,s,receipts/serving-stock_short_repeat.json,/short_prefill/last_eligible_2051/3/first_token_s
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-656,paired,median_stock_us,172.5533405939738,us,receipts/qsa-selector.json,/cases/0/median_stock_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-656,paired,median_candidate_us,85.11599898338318,us,receipts/qsa-selector.json,/cases/0/median_candidate_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-656,paired,median_paired_saving_us,87.68266439437866,us,receipts/qsa-selector.json,/cases/0/median_paired_saving_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-656,paired,ordered_mismatches,0,indices,receipts/qsa-selector.json,/cases/0/ordered_mismatches
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-1509,paired,median_stock_us,174.49600497881573,us,receipts/qsa-selector.json,/cases/1/median_stock_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-1509,paired,median_candidate_us,85.84933479626973,us,receipts/qsa-selector.json,/cases/1/median_candidate_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-1509,paired,median_paired_saving_us,86.64533495903015,us,receipts/qsa-selector.json,/cases/1/median_paired_saving_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-cold-1509,paired,ordered_mismatches,0,indices,receipts/qsa-selector.json,/cases/1/ordered_mismatches
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-warm-1990,paired,median_stock_us,172.19733198483783,us,receipts/qsa-selector.json,/cases/2/median_stock_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-warm-1990,paired,median_candidate_us,85.10133624076843,us,receipts/qsa-selector.json,/cases/2/median_candidate_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-warm-1990,paired,median_paired_saving_us,87.18532820542653,us,receipts/qsa-selector.json,/cases/2/median_paired_saving_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,archive-warm-1990,paired,ordered_mismatches,0,indices,receipts/qsa-selector.json,/cases/2/ordered_mismatches
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,last-short-2051,paired,median_stock_us,166.23066862424216,us,receipts/qsa-selector.json,/cases/3/median_stock_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,last-short-2051,paired,median_candidate_us,81.07066651185355,us,receipts/qsa-selector.json,/cases/3/median_candidate_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,last-short-2051,paired,median_paired_saving_us,86.01866910854976,us,receipts/qsa-selector.json,/cases/3/median_paired_saving_us
+qsa-selector,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,last-short-2051,paired,ordered_mismatches,0,indices,receipts/qsa-selector.json,/cases/3/ordered_mismatches
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,stock,median_ms,0.2863619923591614,ms,receipts/routed-experts.json,/cells/0/arms/stock/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,stock,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/0/arms/stock/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,stock,differing_elements,0,elements,receipts/routed-experts.json,/cells/0/arms/stock/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,M16,median_ms,0.28049999475479126,ms,receipts/routed-experts.json,/cells/0/arms/M16/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,M16,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/0/arms/M16/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,M16,differing_elements,0,elements,receipts/routed-experts.json,/cells/0/arms/M16/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,M32,median_ms,0.28346799314022064,ms,receipts/routed-experts.json,/cells/0/arms/M32/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,M32,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/0/arms/M32/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / router,M32,differing_elements,0,elements,receipts/routed-experts.json,/cells/0/arms/M32/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,stock,median_ms,0.278999999165535,ms,receipts/routed-experts.json,/cells/1/arms/stock/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,stock,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/1/arms/stock/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,stock,differing_elements,0,elements,receipts/routed-experts.json,/cells/1/arms/stock/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,M16,median_ms,0.2721260040998459,ms,receipts/routed-experts.json,/cells/1/arms/M16/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,M16,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/1/arms/M16/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,M16,differing_elements,0,elements,receipts/routed-experts.json,/cells/1/arms/M16/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,M32,median_ms,0.27345800399780273,ms,receipts/routed-experts.json,/cells/1/arms/M32/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,M32,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/1/arms/M32/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,1 rows / concentrated,M32,differing_elements,0,elements,receipts/routed-experts.json,/cells/1/arms/M32/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,stock,median_ms,0.2889380007982254,ms,receipts/routed-experts.json,/cells/2/arms/stock/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,stock,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/2/arms/stock/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,stock,differing_elements,0,elements,receipts/routed-experts.json,/cells/2/arms/stock/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,M16,median_ms,0.2743600010871887,ms,receipts/routed-experts.json,/cells/2/arms/M16/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,M16,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/2/arms/M16/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,M16,differing_elements,0,elements,receipts/routed-experts.json,/cells/2/arms/M16/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,M32,median_ms,0.2841460108757019,ms,receipts/routed-experts.json,/cells/2/arms/M32/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,M32,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/2/arms/M32/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / router,M32,differing_elements,0,elements,receipts/routed-experts.json,/cells/2/arms/M32/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,stock,median_ms,0.276856005191803,ms,receipts/routed-experts.json,/cells/3/arms/stock/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,stock,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/3/arms/stock/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,stock,differing_elements,0,elements,receipts/routed-experts.json,/cells/3/arms/stock/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,M16,median_ms,0.2755640000104904,ms,receipts/routed-experts.json,/cells/3/arms/M16/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,M16,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/3/arms/M16/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,M16,differing_elements,0,elements,receipts/routed-experts.json,/cells/3/arms/M16/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,M32,median_ms,0.2727460116147995,ms,receipts/routed-experts.json,/cells/3/arms/M32/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,M32,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/3/arms/M32/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,8 rows / concentrated,M32,differing_elements,0,elements,receipts/routed-experts.json,/cells/3/arms/M32/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,stock,median_ms,0.48499199748039246,ms,receipts/routed-experts.json,/cells/4/arms/stock/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,stock,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/4/arms/stock/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,stock,differing_elements,0,elements,receipts/routed-experts.json,/cells/4/arms/stock/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,M16,median_ms,0.47402799129486084,ms,receipts/routed-experts.json,/cells/4/arms/M16/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,M16,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/4/arms/M16/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,M16,differing_elements,0,elements,receipts/routed-experts.json,/cells/4/arms/M16/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,M32,median_ms,0.4773259907960892,ms,receipts/routed-experts.json,/cells/4/arms/M32/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,M32,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/4/arms/M32/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / router,M32,differing_elements,0,elements,receipts/routed-experts.json,/cells/4/arms/M32/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,stock,median_ms,0.2437320053577423,ms,receipts/routed-experts.json,/cells/5/arms/stock/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,stock,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/5/arms/stock/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,stock,differing_elements,0,elements,receipts/routed-experts.json,/cells/5/arms/stock/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,M16,median_ms,0.24303199350833893,ms,receipts/routed-experts.json,/cells/5/arms/M16/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,M16,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/5/arms/M16/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,M16,differing_elements,0,elements,receipts/routed-experts.json,/cells/5/arms/M16/differing_elements
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,M32,median_ms,0.23758599907159805,ms,receipts/routed-experts.json,/cells/5/arms/M32/median_ms
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,M32,max_abs,0.0,absolute value,receipts/routed-experts.json,/cells/5/arms/M32/max_abs
+routed-experts,gpu_kernel,RTX PRO 6000 Blackwell Server Edition,128 rows / concentrated,M32,differing_elements,0,elements,receipts/routed-experts.json,/cells/5/arms/M32/differing_elements
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,full_target_gpu_generations_this_comparison,0,count,receipts/engine-compatibility.json,/full_target_gpu_generations_this_comparison
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,native_sglang_prompt_cases,256,count,receipts/engine-compatibility.json,/native_sglang_prompt_cases
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,native_sglang_parser_turns,250,count,receipts/engine-compatibility.json,/native_sglang_parser_turns
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,native_sglang_tool_calls,253,count,receipts/engine-compatibility.json,/native_sglang_tool_calls
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,llamacpp_exact_prompt_histories_before,4,count,receipts/engine-compatibility.json,/llamacpp_exact_prompt_histories_before
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,llamacpp_exact_prompt_histories_after,36,count,receipts/engine-compatibility.json,/llamacpp_exact_prompt_histories_after
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,restored_cumulative_input_positions,21159,count,receipts/engine-compatibility.json,/restored_cumulative_input_positions
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,llamacpp_native_http_inputs,8,count,receipts/engine-compatibility.json,/llamacpp_native_http_inputs
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,matched_synthetic_graph_coordinates,3072,count,receipts/engine-compatibility.json,/matched_synthetic_graph_coordinates
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,five_trained_gate_layers_max_abs_error_native_fp32,2.1457672119140625e-06,absolute error,receipts/engine-compatibility.json,/five_trained_gate_layers_max_abs_error_native_fp32
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,sampled_target_weight_coordinates,41472,count,receipts/engine-compatibility.json,/sampled_target_weight_coordinates
+engine-compatibility,cpu_replay,Ryzen 7 PRO 8840HS,compatibility fixture,native,portable_client_tests_passed,10,count,receipts/engine-compatibility.json,/portable_client_tests_passed
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,dflash2-pair,dflash2_bf16,output_tokens_per_request_second,213.470439705204,tokens/s,receipts/vllm-historical.json,/request_campaigns/dflash2-pair/dflash2_bf16/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,dflash2-pair,dflash2_bf16,p50_first_visible_ms,195.8727040037047,ms,receipts/vllm-historical.json,/request_campaigns/dflash2-pair/dflash2_bf16/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,dflash2-pair,dflash2_bf16,output_tokens,1862,tokens,receipts/vllm-historical.json,/request_campaigns/dflash2-pair/dflash2_bf16/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,dflash2-pair,reference_bf16,output_tokens_per_request_second,134.04686025643267,tokens/s,receipts/vllm-historical.json,/request_campaigns/dflash2-pair/reference_bf16/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,dflash2-pair,reference_bf16,p50_first_visible_ms,192.54673749674112,ms,receipts/vllm-historical.json,/request_campaigns/dflash2-pair/reference_bf16/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,dflash2-pair,reference_bf16,output_tokens,1855,tokens,receipts/vllm-historical.json,/request_campaigns/dflash2-pair/reference_bf16/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,mtp,output_tokens_per_request_second,178.16420359017877,tokens/s,receipts/vllm-historical.json,/request_campaigns/long-prefix/mtp/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,mtp,p50_first_visible_ms,167.2247644746676,ms,receipts/vllm-historical.json,/request_campaigns/long-prefix/mtp/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,mtp,output_tokens,1815,tokens,receipts/vllm-historical.json,/request_campaigns/long-prefix/mtp/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,mtp_prefix,output_tokens_per_request_second,184.1417736017442,tokens/s,receipts/vllm-historical.json,/request_campaigns/long-prefix/mtp_prefix/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,mtp_prefix,p50_first_visible_ms,112.4609645921737,ms,receipts/vllm-historical.json,/request_campaigns/long-prefix/mtp_prefix/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,mtp_prefix,output_tokens,1870,tokens,receipts/vllm-historical.json,/request_campaigns/long-prefix/mtp_prefix/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,prefix,output_tokens_per_request_second,136.32536723141158,tokens/s,receipts/vllm-historical.json,/request_campaigns/long-prefix/prefix/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,prefix,p50_first_visible_ms,110.16262706834823,ms,receipts/vllm-historical.json,/request_campaigns/long-prefix/prefix/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,prefix,output_tokens,1887,tokens,receipts/vllm-historical.json,/request_campaigns/long-prefix/prefix/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,reference,output_tokens_per_request_second,136.7877014162875,tokens/s,receipts/vllm-historical.json,/request_campaigns/long-prefix/reference/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,reference,p50_first_visible_ms,166.5616654790938,ms,receipts/vllm-historical.json,/request_campaigns/long-prefix/reference/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,reference,output_tokens,1918,tokens,receipts/vllm-historical.json,/request_campaigns/long-prefix/reference/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,reference_bf16,output_tokens_per_request_second,142.48206262816814,tokens/s,receipts/vllm-historical.json,/request_campaigns/long-prefix/reference_bf16/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,reference_bf16,p50_first_visible_ms,190.84942748304456,ms,receipts/vllm-historical.json,/request_campaigns/long-prefix/reference_bf16/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,long-prefix,reference_bf16,output_tokens,2003,tokens,receipts/vllm-historical.json,/request_campaigns/long-prefix/reference_bf16/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,mtp,output_tokens_per_request_second,154.98379412145582,tokens/s,receipts/vllm-historical.json,/request_campaigns/pilot-initial/mtp/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,mtp,p50_first_visible_ms,113.13254899869207,ms,receipts/vllm-historical.json,/request_campaigns/pilot-initial/mtp/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,mtp,output_tokens,1744,tokens,receipts/vllm-historical.json,/request_campaigns/pilot-initial/mtp/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,prefix,output_tokens_per_request_second,136.36939443331005,tokens/s,receipts/vllm-historical.json,/request_campaigns/pilot-initial/prefix/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,prefix,p50_first_visible_ms,103.96897100144997,ms,receipts/vllm-historical.json,/request_campaigns/pilot-initial/prefix/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,prefix,output_tokens,1782,tokens,receipts/vllm-historical.json,/request_campaigns/pilot-initial/prefix/output_tokens
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,reference,output_tokens_per_request_second,130.822116789506,tokens/s,receipts/vllm-historical.json,/request_campaigns/pilot-initial/reference/output_tokens_per_request_second
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,reference,p50_first_visible_ms,108.61379049310926,ms,receipts/vllm-historical.json,/request_campaigns/pilot-initial/reference/p50_first_visible_ms
+vllm-historical,historical_gpu,RTX PRO 6000 Blackwell Server Edition,pilot-initial,reference,output_tokens,1763,tokens,receipts/vllm-historical.json,/request_campaigns/pilot-initial/reference/output_tokens
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/fresh_episode,stock,median_request_preparation_panel_ms,75.9157,ms,receipts/combined.json,/route_wall_ms/short/fresh_episode/stock
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/fresh_episode,schema,median_request_preparation_panel_ms,45.0559,ms,receipts/combined.json,/route_wall_ms/short/fresh_episode/schema
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/fresh_episode,combined,median_request_preparation_panel_ms,23.6356,ms,receipts/combined.json,/route_wall_ms/short/fresh_episode/combined
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/exact_replay,stock,median_request_preparation_panel_ms,44.1571,ms,receipts/combined.json,/route_wall_ms/short/exact_replay/stock
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/exact_replay,schema,median_request_preparation_panel_ms,8.1013,ms,receipts/combined.json,/route_wall_ms/short/exact_replay/schema
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/exact_replay,combined,median_request_preparation_panel_ms,7.6969,ms,receipts/combined.json,/route_wall_ms/short/exact_replay/combined
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/fresh_episode,stock,median_request_preparation_panel_ms,410.6696,ms,receipts/combined.json,/route_wall_ms/long/fresh_episode/stock
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/fresh_episode,schema,median_request_preparation_panel_ms,236.6344,ms,receipts/combined.json,/route_wall_ms/long/fresh_episode/schema
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/fresh_episode,combined,median_request_preparation_panel_ms,88.105,ms,receipts/combined.json,/route_wall_ms/long/fresh_episode/combined
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/exact_replay,stock,median_request_preparation_panel_ms,214.7583,ms,receipts/combined.json,/route_wall_ms/long/exact_replay/stock
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/exact_replay,schema,median_request_preparation_panel_ms,41.0224,ms,receipts/combined.json,/route_wall_ms/long/exact_replay/schema
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/exact_replay,combined,median_request_preparation_panel_ms,40.847,ms,receipts/combined.json,/route_wall_ms/long/exact_replay/combined
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/fresh_episode,stock,median_request_preparation_panel_ms,15.5773,ms,receipts/combined.json,/route_wall_ms/text/fresh_episode/stock
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/fresh_episode,schema,median_request_preparation_panel_ms,14.9266,ms,receipts/combined.json,/route_wall_ms/text/fresh_episode/schema
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/fresh_episode,combined,median_request_preparation_panel_ms,8.0418,ms,receipts/combined.json,/route_wall_ms/text/fresh_episode/combined
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/exact_replay,stock,median_request_preparation_panel_ms,1.7777,ms,receipts/combined.json,/route_wall_ms/text/exact_replay/stock
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/exact_replay,schema,median_request_preparation_panel_ms,1.6874,ms,receipts/combined.json,/route_wall_ms/text/exact_replay/schema
+combined,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/exact_replay,combined,median_request_preparation_panel_ms,1.5609,ms,receipts/combined.json,/route_wall_ms/text/exact_replay/combined
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/fresh_episode,stock,median_request_preparation_panel_ms,74.6255,ms,receipts/combined-repeat.json,/route_wall_ms/short/fresh_episode/stock
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/fresh_episode,schema,median_request_preparation_panel_ms,43.7906,ms,receipts/combined-repeat.json,/route_wall_ms/short/fresh_episode/schema
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/fresh_episode,combined,median_request_preparation_panel_ms,23.5747,ms,receipts/combined-repeat.json,/route_wall_ms/short/fresh_episode/combined
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/exact_replay,stock,median_request_preparation_panel_ms,43.4325,ms,receipts/combined-repeat.json,/route_wall_ms/short/exact_replay/stock
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/exact_replay,schema,median_request_preparation_panel_ms,8.0573,ms,receipts/combined-repeat.json,/route_wall_ms/short/exact_replay/schema
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,short/exact_replay,combined,median_request_preparation_panel_ms,7.8656,ms,receipts/combined-repeat.json,/route_wall_ms/short/exact_replay/combined
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/fresh_episode,stock,median_request_preparation_panel_ms,407.7425,ms,receipts/combined-repeat.json,/route_wall_ms/long/fresh_episode/stock
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/fresh_episode,schema,median_request_preparation_panel_ms,242.0853,ms,receipts/combined-repeat.json,/route_wall_ms/long/fresh_episode/schema
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/fresh_episode,combined,median_request_preparation_panel_ms,89.04,ms,receipts/combined-repeat.json,/route_wall_ms/long/fresh_episode/combined
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/exact_replay,stock,median_request_preparation_panel_ms,217.9648,ms,receipts/combined-repeat.json,/route_wall_ms/long/exact_replay/stock
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/exact_replay,schema,median_request_preparation_panel_ms,41.8507,ms,receipts/combined-repeat.json,/route_wall_ms/long/exact_replay/schema
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,long/exact_replay,combined,median_request_preparation_panel_ms,41.2467,ms,receipts/combined-repeat.json,/route_wall_ms/long/exact_replay/combined
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/fresh_episode,stock,median_request_preparation_panel_ms,16.4416,ms,receipts/combined-repeat.json,/route_wall_ms/text/fresh_episode/stock
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/fresh_episode,schema,median_request_preparation_panel_ms,14.9459,ms,receipts/combined-repeat.json,/route_wall_ms/text/fresh_episode/schema
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/fresh_episode,combined,median_request_preparation_panel_ms,8.3226,ms,receipts/combined-repeat.json,/route_wall_ms/text/fresh_episode/combined
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/exact_replay,stock,median_request_preparation_panel_ms,1.6898,ms,receipts/combined-repeat.json,/route_wall_ms/text/exact_replay/stock
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/exact_replay,schema,median_request_preparation_panel_ms,1.7587,ms,receipts/combined-repeat.json,/route_wall_ms/text/exact_replay/schema
+combined-repeat,cpu_tokenizer,Ryzen 7 PRO 8840HS,text/exact_replay,combined,median_request_preparation_panel_ms,1.5588,ms,receipts/combined-repeat.json,/route_wall_ms/text/exact_replay/combined
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,short,stock,median_total_ms,516.770576,ms,receipts/prefix-cache.json,/summary/short/stock/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,short,stock,turns_per_period,68,turns,receipts/prefix-cache.json,/summary/short/stock/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,short,previous,median_total_ms,398.457577,ms,receipts/prefix-cache.json,/summary/short/previous/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,short,previous,turns_per_period,68,turns,receipts/prefix-cache.json,/summary/short/previous/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,short,segments8,median_total_ms,368.770218,ms,receipts/prefix-cache.json,/summary/short/segments8/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,short,segments8,turns_per_period,68,turns,receipts/prefix-cache.json,/summary/short/segments8/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,long,stock,median_total_ms,2898.006273,ms,receipts/prefix-cache.json,/summary/long/stock/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,long,stock,turns_per_period,182,turns,receipts/prefix-cache.json,/summary/long/stock/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,long,previous,median_total_ms,1876.5921739999999,ms,receipts/prefix-cache.json,/summary/long/previous/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,long,previous,turns_per_period,182,turns,receipts/prefix-cache.json,/summary/long/previous/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,long,segments8,median_total_ms,1798.4659820000002,ms,receipts/prefix-cache.json,/summary/long/segments8/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,long,segments8,turns_per_period,182,turns,receipts/prefix-cache.json,/summary/long/segments8/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,standalone,stock,median_total_ms,15.011535,ms,receipts/prefix-cache.json,/summary/standalone/stock/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,standalone,stock,turns_per_period,6,turns,receipts/prefix-cache.json,/summary/standalone/stock/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,standalone,previous,median_total_ms,15.7511975,ms,receipts/prefix-cache.json,/summary/standalone/previous/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,standalone,previous,turns_per_period,6,turns,receipts/prefix-cache.json,/summary/standalone/previous/turns_per_period
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,standalone,segments8,median_total_ms,14.448349,ms,receipts/prefix-cache.json,/summary/standalone/segments8/median_total_ms
+prefix-cache,cpu_tokenizer,Ryzen 7 PRO 8840HS,standalone,segments8,turns_per_period,6,turns,receipts/prefix-cache.json,/summary/standalone/segments8/turns_per_period
+detokenizer,cpu_tokenizer,Ryzen 7 PRO 8840HS,chunk_1,stock,median_panel_time,117.05383,ms,receipts/detokenizer.json,/measurements/1/median_ms/stock
+detokenizer,cpu_tokenizer,Ryzen 7 PRO 8840HS,chunk_1,candidate,median_panel_time,110.81662399999999,ms,receipts/detokenizer.json,/measurements/1/median_ms/candidate
+detokenizer,cpu_tokenizer,Ryzen 7 PRO 8840HS,chunk_3,stock,median_panel_time,41.678433999999996,ms,receipts/detokenizer.json,/measurements/3/median_ms/stock
+detokenizer,cpu_tokenizer,Ryzen 7 PRO 8840HS,chunk_3,candidate,median_panel_time,39.437642,ms,receipts/detokenizer.json,/measurements/3/median_ms/candidate
+detokenizer,cpu_tokenizer,Ryzen 7 PRO 8840HS,chunk_8,stock,median_panel_time,18.184702,ms,receipts/detokenizer.json,/measurements/8/median_ms/stock
+detokenizer,cpu_tokenizer,Ryzen 7 PRO 8840HS,chunk_8,candidate,median_panel_time,17.246113,ms,receipts/detokenizer.json,/measurements/8/median_ms/candidate
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/all,stock,median_batch_ms,1353.4125005,ms,receipts/segments-8.json,/timing/growing_history/summary/stock/all/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/short,stock,median_batch_ms,180.8703465,ms,receipts/segments-8.json,/timing/growing_history/summary/stock/short/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/long,stock,median_batch_ms,1172.542154,ms,receipts/segments-8.json,/timing/growing_history/summary/stock/long/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/all,large4,median_batch_ms,251.246776,ms,receipts/segments-8.json,/timing/growing_history/summary/large4/all/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/short,large4,median_batch_ms,45.795167500000005,ms,receipts/segments-8.json,/timing/growing_history/summary/large4/short/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/long,large4,median_batch_ms,205.45160850000002,ms,receipts/segments-8.json,/timing/growing_history/summary/large4/long/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/all,candidate,median_batch_ms,224.202807,ms,receipts/segments-8.json,/timing/growing_history/summary/candidate/all/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/short,candidate,median_batch_ms,45.7821345,ms,receipts/segments-8.json,/timing/growing_history/summary/candidate/short/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/long,candidate,median_batch_ms,177.7077645,ms,receipts/segments-8.json,/timing/growing_history/summary/candidate/long/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/all,stock,median_batch_ms,1359.127035,ms,receipts/segments-8.json,/timing/independent_requests/summary/stock/all/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/short,stock,median_batch_ms,180.7799465,ms,receipts/segments-8.json,/timing/independent_requests/summary/stock/short/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/long,stock,median_batch_ms,1178.4609624999998,ms,receipts/segments-8.json,/timing/independent_requests/summary/stock/long/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/all,large4,median_batch_ms,593.6212495,ms,receipts/segments-8.json,/timing/independent_requests/summary/large4/all/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/short,large4,median_batch_ms,109.3286495,ms,receipts/segments-8.json,/timing/independent_requests/summary/large4/short/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/long,large4,median_batch_ms,484.990599,ms,receipts/segments-8.json,/timing/independent_requests/summary/large4/long/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/all,candidate,median_batch_ms,593.897307,ms,receipts/segments-8.json,/timing/independent_requests/summary/candidate/all/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/short,candidate,median_batch_ms,109.4875875,ms,receipts/segments-8.json,/timing/independent_requests/summary/candidate/short/median_batch_ms
+segments-8,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/long,candidate,median_batch_ms,484.4908805,ms,receipts/segments-8.json,/timing/independent_requests/summary/candidate/long/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/all,stock,median_batch_ms,1371.482067,ms,receipts/segments-32.json,/timing/growing_history/summary/stock/all/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/short,stock,median_batch_ms,182.06546400000002,ms,receipts/segments-32.json,/timing/growing_history/summary/stock/short/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/long,stock,median_batch_ms,1189.7714465,ms,receipts/segments-32.json,/timing/growing_history/summary/stock/long/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/all,large4,median_batch_ms,251.903862,ms,receipts/segments-32.json,/timing/growing_history/summary/large4/all/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/short,large4,median_batch_ms,45.2948675,ms,receipts/segments-32.json,/timing/growing_history/summary/large4/short/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/long,large4,median_batch_ms,206.0027725,ms,receipts/segments-32.json,/timing/growing_history/summary/large4/long/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/all,large32,median_batch_ms,227.25428549999998,ms,receipts/segments-32.json,/timing/growing_history/summary/large32/all/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/short,large32,median_batch_ms,45.921849,ms,receipts/segments-32.json,/timing/growing_history/summary/large32/short/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,growing_history/long,large32,median_batch_ms,181.3324365,ms,receipts/segments-32.json,/timing/growing_history/summary/large32/long/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/all,stock,median_batch_ms,1390.3870594999999,ms,receipts/segments-32.json,/timing/independent_requests/summary/stock/all/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/short,stock,median_batch_ms,183.9560195,ms,receipts/segments-32.json,/timing/independent_requests/summary/stock/short/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/long,stock,median_batch_ms,1207.0141845,ms,receipts/segments-32.json,/timing/independent_requests/summary/stock/long/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/all,large4,median_batch_ms,614.5039165000001,ms,receipts/segments-32.json,/timing/independent_requests/summary/large4/all/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/short,large4,median_batch_ms,111.885063,ms,receipts/segments-32.json,/timing/independent_requests/summary/large4/short/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/long,large4,median_batch_ms,502.64139,ms,receipts/segments-32.json,/timing/independent_requests/summary/large4/long/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/all,large32,median_batch_ms,620.9372955,ms,receipts/segments-32.json,/timing/independent_requests/summary/large32/all/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/short,large32,median_batch_ms,112.8867135,ms,receipts/segments-32.json,/timing/independent_requests/summary/large32/short/median_batch_ms
+segments-32,cpu_tokenizer,Ryzen 7 PRO 8840HS,independent_requests/long,large32,median_batch_ms,507.00471200000004,ms,receipts/segments-32.json,/timing/independent_requests/summary/large32/long/median_batch_ms
+public-tokenizer-initial,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,stock,median_24_turn_ms,89.64178100000001,ms,receipts/public-tokenizer-initial.json,/summary/stock/median_24_turn_ms
+public-tokenizer-initial,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,stock,ms_per_request,3.7350742083333337,ms/request,receipts/public-tokenizer-initial.json,/summary/stock/ms_per_request
+public-tokenizer-initial,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,large4,median_24_turn_ms,33.3415995,ms,receipts/public-tokenizer-initial.json,/summary/large4/median_24_turn_ms
+public-tokenizer-initial,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,large4,ms_per_request,1.3892333125,ms/request,receipts/public-tokenizer-initial.json,/summary/large4/ms_per_request
+public-tokenizer-initial,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,candidate,median_24_turn_ms,25.7262825,ms,receipts/public-tokenizer-initial.json,/summary/candidate/median_24_turn_ms
+public-tokenizer-initial,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,candidate,ms_per_request,1.0719284375,ms/request,receipts/public-tokenizer-initial.json,/summary/candidate/ms_per_request
+public-tokenizer-repeat,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,stock,median_24_turn_ms,88.7466815,ms,receipts/public-tokenizer-repeat.json,/summary/stock/median_24_turn_ms
+public-tokenizer-repeat,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,stock,ms_per_request,3.6977783958333332,ms/request,receipts/public-tokenizer-repeat.json,/summary/stock/ms_per_request
+public-tokenizer-repeat,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,large4,median_24_turn_ms,33.365134,ms,receipts/public-tokenizer-repeat.json,/summary/large4/median_24_turn_ms
+public-tokenizer-repeat,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,large4,ms_per_request,1.3902139166666665,ms/request,receipts/public-tokenizer-repeat.json,/summary/large4/ms_per_request
+public-tokenizer-repeat,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,candidate,median_24_turn_ms,25.914862,ms,receipts/public-tokenizer-repeat.json,/summary/candidate/median_24_turn_ms
+public-tokenizer-repeat,external_input_cpu_replay,Ryzen 7 PRO 8840HS,24 public turns,candidate,ms_per_request,1.0797859166666666,ms/request,receipts/public-tokenizer-repeat.json,/summary/candidate/ms_per_request
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,elapsed_s,1244.179,s,receipts/elixir-h200-reference.json,/episode/elapsed_s
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,context_capacity,1048576,tokens,receipts/elixir-h200-reference.json,/episode/context_capacity
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,max_completed_input_tokens,1008544,tokens,receipts/elixir-h200-reference.json,/episode/max_completed_input_tokens
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,completed_turns,104,turns,receipts/elixir-h200-reference.json,/episode/completed_turns
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,exact_rows,407,journals,receipts/elixir-h200-reference.json,/audit/exact_rows
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,submitted_documents,576,journals,receipts/elixir-h200-reference.json,/audit/submitted_documents
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,priority_orders,144,orders,receipts/elixir-h200-reference.json,/audit/priority_orders
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,exact_order_rows,70,orders,receipts/elixir-h200-reference.json,/audit/exact_order_rows
+elixir-h200-reference,historical_single_episode,NVIDIA H200,warehouse,SGLang DFlash2 ReplaySSM,correct_site_values,4403,depot balances,receipts/elixir-h200-reference.json,/audit/correct_site_values
+checkpoint-inventory,weight_inventory,Checkpoint file inspection,miaomiao,pinned files,safetensors_total_file_bytes,60165545258,bytes,receipts/checkpoint-inventory.json,/repos/miaomiao/safetensors_total_file_bytes
+checkpoint-inventory,weight_inventory,Checkpoint file inspection,radix_nvfp4,pinned files,safetensors_total_file_bytes,46877915780,bytes,receipts/checkpoint-inventory.json,/repos/radix_nvfp4/safetensors_total_file_bytes
+checkpoint-inventory,weight_inventory,Checkpoint file inspection,radix_dflash2,pinned files,safetensors_total_file_bytes,790326352,bytes,receipts/checkpoint-inventory.json,/repos/radix_dflash2/safetensors_total_file_bytes

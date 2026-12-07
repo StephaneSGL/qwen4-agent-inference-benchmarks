@@ -1,0 +1,49 @@
+{
+  "pytorch": "2.14.1+cpu",
+  "seed": 941,
+  "cases": [
+    {
+      "rows": 1,
+      "vocab_size": 248320,
+      "argmax_ids": [
+        7
+      ],
+      "same_ids": true,
+      "postmask_winner_differs": true,
+      "fp32_result_matrix_bytes": 993280
+    },
+    {
+      "rows": 7,
+      "vocab_size": 248320,
+      "argmax_ids": [
+        7,
+        0,
+        1023,
+        33081,
+        67057,
+        239014,
+        155527
+      ],
+      "same_ids": true,
+      "postmask_winner_differs": true,
+      "fp32_result_matrix_bytes": 6952960
+    },
+    {
+      "rows": 8,
+      "vocab_size": 248320,
+      "argmax_ids": [
+        7,
+        0,
+        1023,
+        38550,
+        52554,
+        108165,
+        187792,
+        68172
+      ],
+      "same_ids": true,
+      "postmask_winner_differs": true,
+      "fp32_result_matrix_bytes": 7946240
+    }
+  ]
+}

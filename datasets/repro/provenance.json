@@ -1,0 +1,130 @@
+{
+  "release": "Elixir Blackwell paired evaluation, 2026-12-07",
+  "category": "repro",
+  "derivation": [
+    "The original mission generator, agent loop and worker scripts are included as project code. Serving images and all model weights remain upstream. The serving directories contain the source members of each scored job, with the one transformation specified below.",
+    "The recorded deliverables, grades and scored Qwen4 mission file preserve their verified collector bytes. The DavidAU mission file removes ephemeral tool-call identifiers. Full text of internal reasoning was never logged by these turn receipts.",
+    "The short initial process exited before generation. Its standalone score is undefined. Original source hashes for extra startup diagnostics and full backend inspection output are recorded without uploading host and infrastructure details.",
+    "Model configuration, revision references and tokenizer fingerprints identify the tested systems. The data license covers the original benchmark materials. Refer to the upstream providers for model weights and runtime images."
+  ],
+  "exported_originals_and_transforms": {
+    "serving/qwen4/gpu/run.py": {
+      "submitted_member_sha256": "12322c6c1a6cb809a251f7cdb860bd196455dba542165b7c11a5060dc575dac3",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/gpu/weights.json": {
+      "submitted_member_sha256": "1ad5a7375fb5a4d73a83177991e1a2d7ea04f81c4bcf24a719dc8de6e76b0f6f",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/mission/elixir.py": {
+      "submitted_member_sha256": "f44089b71b01cba23041b81a096f6006684e6464aa00e8f0bc8cd8a50039df47",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/runtime/agent.py": {
+      "submitted_member_sha256": "7858fc0d95ccac5105f9f96d628b63fd1aa49bf831b19258f39da82dda643848",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/runtime/native-receipt.json": {
+      "submitted_member_sha256": "c14caf537a3f6f75b18806cc646754cacf47f2e0dc95e7c1200220462d78c8e9",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/runtime/worker.py": {
+      "submitted_member_sha256": "a99e6b3276b2861984bbdef09ad13844d7b1a80eb9132efa0ff6690ce2549101",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/runtime/runner.py": {
+      "submitted_member_sha256": "ab97d26f8dcb585dcfdf5e583a3523cdf8fe2a43072538b9f4dc1749827fa4f4",
+      "export": "original_bytes"
+    },
+    "serving/qwen4/runtime/qwen.py": {
+      "submitted_member_sha256": "451f1d2ffd81ca2c4b148af698800d45f3333663d8a69a982a2f1fccd5e8d930",
+      "export": "original_bytes"
+    },
+    "evidence/qwen4/mission-result.json": {
+      "collector_sha256": "bbcdb394cc5906e65b5ec84aa20ad6580fead53a018f98b06eca0ff95c940bec",
+      "export": "original_bytes"
+    },
+    "evidence/qwen4/agent-deliverable.json": {
+      "collector_sha256": "a59ffe288edd157491ceefac1544bc0df04ff2cbb1a2a7876a053f267c95e133",
+      "export": "original_bytes"
+    },
+    "evidence/qwen4/grade.json": {
+      "collector_sha256": "840d1432cf433a5fad67cf1a6339f86a9dfbcf3db1819ac3d3e2fbe390bac99c",
+      "export": "original_bytes"
+    },
+    "evidence/qwen4/worker_result.json": {
+      "collector_sha256": "2b825914662e85ef46bcbb18d86121ab9046b90938dc6219e2d7c29d745ac38a",
+      "export": "original_bytes"
+    },
+    "serving/davidau/gpu/run.py": {
+      "submitted_member_sha256": "12322c6c1a6cb809a251f7cdb860bd196455dba542165b7c11a5060dc575dac3",
+      "export": "original_bytes"
+    },
+    "serving/davidau/gpu/weights.json": {
+      "submitted_member_sha256": "1ad5a7375fb5a4d73a83177991e1a2d7ea04f81c4bcf24a719dc8de6e76b0f6f",
+      "export": "original_bytes"
+    },
+    "serving/davidau/mission/elixir.py": {
+      "submitted_member_sha256": "f44089b71b01cba23041b81a096f6006684e6464aa00e8f0bc8cd8a50039df47",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/agent.py": {
+      "submitted_member_sha256": "7858fc0d95ccac5105f9f96d628b63fd1aa49bf831b19258f39da82dda643848",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/david-template-fingerprint.json": {
+      "submitted_member_sha256": "e00ab0cbb26d854fd3b55d224e00ed666b84ff90244f86765018a34f8953ba99",
+      "export": "transformed",
+      "change": "The workstation-relative renderer path was omitted."
+    },
+    "serving/davidau/runtime/david-weights.json": {
+      "submitted_member_sha256": "7b5d093da085c6d4d9f2fbf23c0bb8a4359d6da9649eb1e0ffba19f6e6aa740d",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/david.py": {
+      "submitted_member_sha256": "3377d9bc3d76eb3e7f828e3ea5aa7a4692ec966bc2913318cee3bec3041d8849",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/david_agent.py": {
+      "submitted_member_sha256": "edbfafcc68d36c86be87df69370d4b7caab9793a67c8bfc6c3fded93910224d9",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/native-receipt.json": {
+      "submitted_member_sha256": "c14caf537a3f6f75b18806cc646754cacf47f2e0dc95e7c1200220462d78c8e9",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/runner.py": {
+      "submitted_member_sha256": "9ae0d65fbd0eac9074e71451e205a289f49d801163f7256c3a52ea6cf625d355",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/worker.py": {
+      "submitted_member_sha256": "a99e6b3276b2861984bbdef09ad13844d7b1a80eb9132efa0ff6690ce2549101",
+      "export": "original_bytes"
+    },
+    "serving/davidau/runtime/preflight.py": {
+      "submitted_member_sha256": "596a8bdf91ab79494b739691a9f0061d1baab9ce10c3f5671a9dd2868eea9f6a",
+      "export": "original_bytes"
+    },
+    "evidence/davidau/mission-result.json": {
+      "collector_sha256": "28a3bedcd2a739aa12afed6fb7132e8d208cca1dc6e25ca89a4c11592f65d93b",
+      "export": "transformed",
+      "change": "Ephemeral tool-call IDs were removed. Function names and complete arguments were preserved."
+    },
+    "evidence/davidau/agent-deliverable.json": {
+      "collector_sha256": "bb81df727a049b9014e6812c4c2936051ce7849950675a5c2fd69ae71c189d5c",
+      "export": "original_bytes"
+    },
+    "evidence/davidau/grade.json": {
+      "collector_sha256": "b79608e930a04373e8b2ba70e274a2e375895588ca8a5687bf6be0c450f6bea2",
+      "export": "original_bytes"
+    },
+    "evidence/davidau/worker_result.json": {
+      "collector_sha256": "cc26a3f20a6e0ea213ab019ffca683af3373cb0c476b540cd3acc7824174fc1f",
+      "export": "original_bytes"
+    },
+    "evidence/davidau/at-one-hour.json": {
+      "collector_sha256": "3b27539448047a9e65f11119e1d09fa7067f1681470854d6360e8e62428760e5",
+      "export": "original_bytes"
+    }
+  }
+}

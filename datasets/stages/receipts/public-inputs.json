@@ -1,0 +1,56 @@
+{
+  "revision": "988c55ca1ee9ff3788a4b8c823c6146bc3b0b1d7",
+  "tokenizer_sha256": {
+    "tokenizer_config.json": "905ca410d792e6ac350c8b3047f49ea51ab5e9a2e83f054226a68cf458112d15",
+    "encoding_qwen4.py": "65b904c1196040fce39387469b9c94a80d005a031eef441fdcdc282f2ee50ad7",
+    "tokenization_qwen4.py": "ce4252e2cbc736892abbb28b20270c3aa72246c42699367d926de1128e6eaa18",
+    "tiktoken.model": "8dde380a6405e935f5de16a99eb61c824f3f814dd1ed298784c72babb7a03cdd"
+  },
+  "groups": {
+    "short.jsonl": {
+      "requests": 60,
+      "min": 31,
+      "median": 68.0,
+      "max": 1143
+    },
+    "code.jsonl": {
+      "requests": 20,
+      "min": 94,
+      "median": 138.5,
+      "max": 210
+    },
+    "agent.jsonl": {
+      "requests": 24,
+      "min": 2339,
+      "median": 4413.0,
+      "max": 10585
+    },
+    "long.jsonl": {
+      "requests": 14,
+      "min": 2055,
+      "median": 13520.0,
+      "max": 544345
+    }
+  },
+  "long_tokens_per_character_calibration": 0.352875,
+  "agent_trajectories": 3,
+  "distinct_agent_issue_ids": 1,
+  "separate_window_fit_experiment": [
+    {
+      "window_label_tokens": 229376,
+      "original_tokens": 242523,
+      "retained_character_budget": 600834,
+      "input_tokens": 224484,
+      "available_after_prefill_tokens": 4892,
+      "token_ids_sha256": "c9d4759991b0944dfc8bc7b24413f70dedf0cb4b0921cb04630f096ae1d30f03"
+    },
+    {
+      "window_label_tokens": 512000,
+      "original_tokens": 544345,
+      "retained_character_budget": 1347057,
+      "input_tokens": 502892,
+      "available_after_prefill_tokens": 9108,
+      "token_ids_sha256": "20db6f54e1971421186c62027f3a2e9d46b6d39d91bebc704fbb80601be8baa8"
+    }
+  ]
+}

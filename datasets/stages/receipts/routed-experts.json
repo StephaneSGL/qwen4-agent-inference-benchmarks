@@ -1,0 +1,429 @@
+{
+  "status": "measured",
+  "cells": [
+    {
+      "rows": 1,
+      "routing": "router",
+      "unique_experts": 8,
+      "max_rows_per_expert": 1,
+      "top8_ids_sha256": "4063eefa567cd8dbe51fff8a5418b0e9c17bb969e417e3d0febeb2bcb9465d75",
+      "up_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 128,
+        "GROUP_SIZE_M": 32,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "arms": {
+        "stock": {
+          "milliseconds": [
+            0.31004399061203003,
+            0.289792001247406,
+            0.282723993062973,
+            0.27561599016189575,
+            0.2838999927043915,
+            0.2888239920139313
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2863619923591614,
+          "median_paired_stock_minus_candidate_ms": 0.0
+        },
+        "M16": {
+          "milliseconds": [
+            0.2755480110645294,
+            0.28870001435279846,
+            0.30371999740600586,
+            0.2780759930610657,
+            0.28292399644851685,
+            0.2659119963645935
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.28049999475479126,
+          "median_paired_stock_minus_candidate_ms": 0.0010339915752410889
+        },
+        "M32": {
+          "milliseconds": [
+            0.29402801394462585,
+            0.27714401483535767,
+            0.280131995677948,
+            0.286188006401062,
+            0.28184399008750916,
+            0.28509199619293213
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.28346799314022064,
+          "median_paired_stock_minus_candidate_ms": 0.003161996603012085
+        }
+      },
+      "status": "measured"
+    },
+    {
+      "rows": 1,
+      "routing": "concentrated",
+      "unique_experts": 8,
+      "max_rows_per_expert": 1,
+      "top8_ids_sha256": "ff1f6ee5d67458cfac950f62e93042e21fcb867e2234dcc8721801231064ad40",
+      "up_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 128,
+        "GROUP_SIZE_M": 32,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "arms": {
+        "stock": {
+          "milliseconds": [
+            0.2888120114803314,
+            0.2771359980106354,
+            0.2758120000362396,
+            0.28199198842048645,
+            0.27054399251937866,
+            0.28086400032043457
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.278999999165535,
+          "median_paired_stock_minus_candidate_ms": 0.0
+        },
+        "M16": {
+          "milliseconds": [
+            0.27718400955200195,
+            0.2614000141620636,
+            0.27788400650024414,
+            0.2756440043449402,
+            0.26080000400543213,
+            0.2686080038547516
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2721260040998459,
+          "median_paired_stock_minus_candidate_ms": 0.010685995221138
+        },
+        "M32": {
+          "milliseconds": [
+            0.2743360102176666,
+            0.27257999777793884,
+            0.284171998500824,
+            0.2636440098285675,
+            0.2722640037536621,
+            0.27640798687934875
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.27345800399780273,
+          "median_paired_stock_minus_candidate_ms": 0.004506006836891174
+        }
+      },
+      "status": "measured"
+    },
+    {
+      "rows": 8,
+      "routing": "router",
+      "unique_experts": 56,
+      "max_rows_per_expert": 3,
+      "top8_ids_sha256": "135f265c79012101ed0408b9dfb745c6cb3a326a589b13ce1d3d1f7634b0f8be",
+      "up_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 128,
+        "GROUP_SIZE_M": 32,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "arms": {
+        "stock": {
+          "milliseconds": [
+            0.3114759922027588,
+            0.2959359884262085,
+            0.2960439920425415,
+            0.2819400131702423,
+            0.2753719985485077,
+            0.2791439890861511
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2889380007982254,
+          "median_paired_stock_minus_candidate_ms": 0.0
+        },
+        "M16": {
+          "milliseconds": [
+            0.2771359980106354,
+            0.27104800939559937,
+            0.26630398631095886,
+            0.27158400416374207,
+            0.27887600660324097,
+            0.28271999955177307
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2743600010871887,
+          "median_paired_stock_minus_candidate_ms": 0.017621994018554688
+        },
+        "M32": {
+          "milliseconds": [
+            0.28356000781059265,
+            0.2733120024204254,
+            0.28833600878715515,
+            0.28793999552726746,
+            0.27877599000930786,
+            0.28473201394081116
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2841460108757019,
+          "median_paired_stock_minus_candidate_ms": 0.002151995897293091
+        }
+      },
+      "status": "measured"
+    },
+    {
+      "rows": 8,
+      "routing": "concentrated",
+      "unique_experts": 8,
+      "max_rows_per_expert": 8,
+      "top8_ids_sha256": "de2a1f196d149de48fe4da2b85814aad20b75d676473614bc0b2d8933be18097",
+      "up_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 128,
+        "GROUP_SIZE_M": 32,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "arms": {
+        "stock": {
+          "milliseconds": [
+            0.28271999955177307,
+            0.2973879873752594,
+            0.27790799736976624,
+            0.2752799987792969,
+            0.2698720097541809,
+            0.2758040130138397
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.276856005191803,
+          "median_paired_stock_minus_candidate_ms": 0.0
+        },
+        "M16": {
+          "milliseconds": [
+            0.2877199947834015,
+            0.28474000096321106,
+            0.27650800347328186,
+            0.27043598890304565,
+            0.27064400911331177,
+            0.274619996547699
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2755640000104904,
+          "median_paired_stock_minus_candidate_ms": 0.001292005181312561
+        },
+        "M32": {
+          "milliseconds": [
+            0.3879759907722473,
+            0.277103990316391,
+            0.2673119902610779,
+            0.27136000990867615,
+            0.2643960118293762,
+            0.27413201332092285
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2727460116147995,
+          "median_paired_stock_minus_candidate_ms": 0.0046979933977127075
+        }
+      },
+      "status": "measured"
+    },
+    {
+      "rows": 128,
+      "routing": "router",
+      "unique_experts": 207,
+      "max_rows_per_expert": 37,
+      "top8_ids_sha256": "e33ede869233a3be3819c0f31dc81595e4055c8a55d612600035b6f2ef08b28f",
+      "up_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 128,
+        "GROUP_SIZE_M": 32,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "arms": {
+        "stock": {
+          "milliseconds": [
+            0.487064003944397,
+            0.4855960011482239,
+            0.48438799381256104,
+            0.4836199879646301,
+            0.4832879900932312,
+            0.4864479899406433
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.48499199748039246,
+          "median_paired_stock_minus_candidate_ms": 0.0
+        },
+        "M16": {
+          "milliseconds": [
+            0.4769439995288849,
+            0.47249600291252136,
+            0.47277599573135376,
+            0.47391998767852783,
+            0.47660401463508606,
+            0.47413599491119385
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.47402799129486084,
+          "median_paired_stock_minus_candidate_ms": 0.01086600124835968
+        },
+        "M32": {
+          "milliseconds": [
+            0.4765079915523529,
+            0.4755840003490448,
+            0.47603198885917664,
+            0.47814399003982544,
+            0.4793759882450104,
+            0.4791080057621002
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.4773259907960892,
+          "median_paired_stock_minus_candidate_ms": 0.007847994565963745
+        }
+      },
+      "status": "measured"
+    },
+    {
+      "rows": 128,
+      "routing": "concentrated",
+      "unique_experts": 8,
+      "max_rows_per_expert": 128,
+      "top8_ids_sha256": "44915e711f96b709729edc47dfa239defb2f60f76f29cbfd744c5525a082f58d",
+      "up_config": {
+        "BLOCK_SIZE_M": 64,
+        "BLOCK_SIZE_N": 128,
+        "BLOCK_SIZE_K": 128,
+        "GROUP_SIZE_M": 32,
+        "num_warps": 4,
+        "num_stages": 3
+      },
+      "arms": {
+        "stock": {
+          "milliseconds": [
+            0.25313600897789,
+            0.24352000653743744,
+            0.2405879944562912,
+            0.24536000192165375,
+            0.240339994430542,
+            0.24394400417804718
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.2437320053577423,
+          "median_paired_stock_minus_candidate_ms": 0.0
+        },
+        "M16": {
+          "milliseconds": [
+            0.2433439940214157,
+            0.24271999299526215,
+            0.23402400314807892,
+            0.24490800499916077,
+            0.24876800179481506,
+            0.23582400381565094
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.24303199350833893,
+          "median_paired_stock_minus_candidate_ms": 0.0036820024251937866
+        },
+        "M32": {
+          "milliseconds": [
+            0.23531599342823029,
+            0.2578960061073303,
+            0.2348639965057373,
+            0.2380400002002716,
+            0.2371319979429245,
+            0.25244399905204773
+          ],
+          "exact": true,
+          "max_abs": 0.0,
+          "differing_elements": 0,
+          "finite": true,
+          "median_ms": 0.23758599907159805,
+          "median_paired_stock_minus_candidate_ms": 0.004465997219085693
+        }
+      },
+      "status": "measured"
+    }
+  ],
+  "compute_capability": [
+    12,
+    0
+  ],
+  "pytorch": "2.14.1+cu130",
+  "triton": "3.8.0",
+  "index_sha256": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28",
+  "fused_module_sha256": "ddf9d054758213634db2dad3d72738f059c2bb4ed65403a695c51a6ff983108a",
+  "layer": 0,
+  "rows": [
+    1,
+    8,
+    128
+  ],
+  "quant_scale_block": [
+    128,
+    128
+  ],
+  "up_shape": [
+    256,
+    1024,
+    2048
+  ],
+  "down_shape": [
+    256,
+    2048,
+    512
+  ]
+}

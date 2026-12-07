@@ -1,0 +1,70 @@
+{
+  "measurements": {
+    "large4": {
+      "max_bytes_released": 173479,
+      "bytes_released_by_episode": {
+        "agent-01-stock-court-ambre": 75188,
+        "agent-01-stock-court-lilas": 74984,
+        "agent-01-stock-long-etain": 107874,
+        "agent-01-stock-long-opale": 139103,
+        "agent-02-combo-court-ambre": 73956,
+        "agent-02-combo-court-lilas": 82264,
+        "agent-02-combo-long-etain": 98426,
+        "agent-02-combo-long-opale": 173479,
+        "agent-03-sans-saut-court-ambre": 73956,
+        "agent-03-sans-saut-court-lilas": 82264,
+        "agent-03-sans-saut-long-etain": 98426,
+        "agent-03-sans-saut-long-opale": 172303,
+        "agent-04-dflash2-court-ambre": 87020,
+        "agent-04-dflash2-court-lilas": 87752,
+        "agent-04-dflash2-long-etain": 115282,
+        "agent-04-dflash2-long-opale": 155295,
+        "agent-05-sans-saut-court-ambre": 73956,
+        "agent-05-sans-saut-court-lilas": 82264,
+        "agent-05-sans-saut-long-etain": 98418,
+        "agent-05-sans-saut-long-opale": 172503,
+        "agent-06-combo-court-ambre": 73956,
+        "agent-06-combo-court-lilas": 82264,
+        "agent-06-combo-long-etain": 98426,
+        "agent-06-combo-long-opale": 158679,
+        "agent-07-stock-court-ambre": 75188,
+        "agent-07-stock-court-lilas": 74984,
+        "agent-07-stock-long-etain": 107874,
+        "agent-07-stock-long-opale": 145135
+      }
+    },
+    "candidate": {
+      "max_bytes_released": 182940,
+      "bytes_released_by_episode": {
+        "agent-01-stock-court-ambre": 75188,
+        "agent-01-stock-court-lilas": 74984,
+        "agent-01-stock-long-etain": 107874,
+        "agent-01-stock-long-opale": 167860,
+        "agent-02-combo-court-ambre": 73956,
+        "agent-02-combo-court-lilas": 82264,
+        "agent-02-combo-long-etain": 98426,
+        "agent-02-combo-long-opale": 180828,
+        "agent-03-sans-saut-court-ambre": 73956,
+        "agent-03-sans-saut-court-lilas": 82264,
+        "agent-03-sans-saut-long-etain": 98426,
+        "agent-03-sans-saut-long-opale": 179652,
+        "agent-04-dflash2-court-ambre": 87020,
+        "agent-04-dflash2-court-lilas": 87752,
+        "agent-04-dflash2-long-etain": 115282,
+        "agent-04-dflash2-long-opale": 171540,
+        "agent-05-sans-saut-court-ambre": 73956,
+        "agent-05-sans-saut-court-lilas": 82264,
+        "agent-05-sans-saut-long-etain": 98418,
+        "agent-05-sans-saut-long-opale": 179852,
+        "agent-06-combo-court-ambre": 73956,
+        "agent-06-combo-court-lilas": 82264,
+        "agent-06-combo-long-etain": 98426,
+        "agent-06-combo-long-opale": 182940,
+        "agent-07-stock-court-ambre": 75188,
+        "agent-07-stock-court-lilas": 74984,
+        "agent-07-stock-long-etain": 107874,
+        "agent-07-stock-long-opale": 169284
+      }
+    }
+  }
+}

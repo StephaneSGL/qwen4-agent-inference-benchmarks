@@ -1,0 +1,74 @@
+{
+  "matches": 10,
+  "total": 10,
+  "inputs": [
+    {
+      "prompt_tokens": 4936,
+      "expected": "0ce265a4595ef61675cc8ae0f479a27dc477bae5c0fdf8a75c6274af5b65d113",
+      "observed": "0ce265a4595ef61675cc8ae0f479a27dc477bae5c0fdf8a75c6274af5b65d113",
+      "matches": true
+    },
+    {
+      "prompt_tokens": 4935,
+      "expected": "71a867bcb9da715d18c179788d1e987abdb48cd591ba14321862ee85d14d6c0b",
+      "observed": "71a867bcb9da715d18c179788d1e987abdb48cd591ba14321862ee85d14d6c0b",
+      "matches": true
+    },
+    {
+      "case": "C-1",
+      "prompt_tokens": 4948,
+      "expected": "bdff9501dc41008feb3cd2ea76990ed04ffdcf83fe48f29dfbfa4544268c560d",
+      "observed": "bdff9501dc41008feb3cd2ea76990ed04ffdcf83fe48f29dfbfa4544268c560d",
+      "matches": true
+    },
+    {
+      "case": "C-2",
+      "prompt_tokens": 4951,
+      "expected": "1f154104344bf6231b74d9b34a9058f3598109236ee10983e0981950d9bf0101",
+      "observed": "1f154104344bf6231b74d9b34a9058f3598109236ee10983e0981950d9bf0101",
+      "matches": true
+    },
+    {
+      "case": "C-3",
+      "prompt_tokens": 4945,
+      "expected": "bd2c5122195cafa53161bbd07b56a9a9365103069ee8a8de5c4ea2b8b7ed849c",
+      "observed": "bd2c5122195cafa53161bbd07b56a9a9365103069ee8a8de5c4ea2b8b7ed849c",
+      "matches": true
+    },
+    {
+      "case": "C-4",
+      "prompt_tokens": 4952,
+      "expected": "9585b6f9295453531c90f023b47bab47e293a15a825e21106f59d5bd9858c2ac",
+      "observed": "9585b6f9295453531c90f023b47bab47e293a15a825e21106f59d5bd9858c2ac",
+      "matches": true
+    },
+    {
+      "case": "court-ambre",
+      "prompt_tokens": 656,
+      "expected": "e51323932850f032cf4e08204349c21aaac61bc9435b9d587dd3af843cd0a47b",
+      "observed": "e51323932850f032cf4e08204349c21aaac61bc9435b9d587dd3af843cd0a47b",
+      "matches": true
+    },
+    {
+      "case": "court-lilas",
+      "prompt_tokens": 653,
+      "expected": "af420f6e994fba6abd93e39abcaa07fd4c22cde82b0b66d4045eff81222e820a",
+      "observed": "af420f6e994fba6abd93e39abcaa07fd4c22cde82b0b66d4045eff81222e820a",
+      "matches": true
+    },
+    {
+      "case": "long-etain",
+      "prompt_tokens": 664,
+      "expected": "4f2959e96e867471907ced3bcb7d1e6791ce801e651cc8290edc8c92eeae1a81",
+      "observed": "4f2959e96e867471907ced3bcb7d1e6791ce801e651cc8290edc8c92eeae1a81",
+      "matches": true
+    },
+    {
+      "case": "long-opale",
+      "prompt_tokens": 1241,
+      "expected": "ebbfaa9c5f1fabaee5929deb5cf4beed8bb2a1c6c92d2e38a5df05dca2281343",
+      "observed": "ebbfaa9c5f1fabaee5929deb5cf4beed8bb2a1c6c92d2e38a5df05dca2281343",
+      "matches": true
+    }
+  ]
+}

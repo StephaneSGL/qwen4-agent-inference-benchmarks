@@ -1,0 +1,13 @@
+model,benchmark,value,unit,publisher,chart_url,chart_sha256
+Qwen4-35B-A3B,DeepSWE v1.1,61.8,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,Terminal Bench 4.1,21.2,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,FrontierCode-AA 2.0,16.1,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,NL2Repo,51.7,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,Work360,42.9,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,APEX Agents v1.1,59.0,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,AA-Briefcase v1.1,1486,Elo,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,AutomationBench-AA,57.9,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,HealthBench Professional,47.4,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,GPQA,86.9,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,Chartography,27.8,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663
+Qwen4-35B-A3B,VideoIndex,52.9,benchmark score,Qwen,https://qianwen-res.oss-cn-beijing.aliyuncs.com/qwen4-35ba3b/score.png,2c404443325ece895145c0bddb38be88a1fb4772a3ab94412693e2711a22c663

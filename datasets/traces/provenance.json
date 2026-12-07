@@ -1,0 +1,39 @@
+{
+  "release": "Elixir Blackwell paired evaluation, 2026-12-07",
+  "category": "traces",
+  "derivation": [
+    "GPU samples use the worker clock, including setup and shutdown. Milestones use the separate mission clock. Input token totals include repeated history and cached tokens. Completed turn totals exclude in-flight responses.",
+    "The raw files here retain the original bytes. CSV tables reshape their samples and the completed-turn or checkpoint records. The server profile retains known settings and replaces transient model directories with placeholders. The first startup attempt has GPU samples and no scored trajectory.",
+    "Timestamps in milestones are observed after completed turns. A milestone need not coincide with a regular time interval. Compactions are listed in occurrence order."
+  ],
+  "exported_originals_and_transforms": {
+    "raw/qwen4/gpu-utilization.json": {
+      "collector_sha256": "0ca06803c1fd09f9d42dca61c2e090af2c4487b0c0f4100c37ca772cdbf989cf",
+      "export": "original_bytes"
+    },
+    "raw/qwen4/checkpoint.json": {
+      "collector_sha256": "6af1c85cb035a4c931050838870e76260e8695a061426167618981caf0043560",
+      "export": "original_bytes"
+    },
+    "raw/davidau/gpu-utilization.json": {
+      "collector_sha256": "eac72eb4a430ed6ada3482ae7f35b1e47afe9d5ad39d7af247603ace3cb8f66d",
+      "export": "original_bytes"
+    },
+    "raw/davidau/checkpoint.json": {
+      "collector_sha256": "77024150e61793eb91cbfbfd0d31e7e073bc291e858bc40e04db02d988d01ebe",
+      "export": "original_bytes"
+    },
+    "raw/davidau/david-metrics.json": {
+      "collector_sha256": "6d19d0aeaf75063443183d7b5cc3434d6d102639f6c2073cc7eb9cf8173b1f6d",
+      "export": "original_bytes"
+    },
+    "raw/davidau-startup/gpu-utilization.json": {
+      "collector_sha256": "c368c5fd769d62cf9e0b2792928beb619a4551fa5ad3ff93859826c2bec666ba",
+      "export": "original_bytes"
+    },
+    "raw/davidau-startup/david-error.json": {
+      "export": "original_bytes",
+      "collector_sha256": "49a907b13f81bb48b7f869ab52ce96c1a3060fbbf3d37bf8ba14e2562d40bfcd"
+    }
+  }
+}

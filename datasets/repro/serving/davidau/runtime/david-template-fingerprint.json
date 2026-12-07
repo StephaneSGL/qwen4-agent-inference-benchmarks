@@ -1,0 +1,97 @@
+{
+  "source": {
+    "repo": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+    "revision": "bddf986b12012f60d85ae1b75b50a28342f06266",
+    "filename": "Qwen3.8-27B-TurboFCFusion-735-882-Here-Uncen-NEO-CODER-MAX-MTP-Q8_0.gguf",
+    "size": 30239020576,
+    "sha256": "54f27515edb20675f289f99b9c6d40d114fb634db21bae3fd4c901661aba85b9",
+    "evidence": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF/blob/bddf986b12012f60d85ae1b75b50a28342f06266/Qwen3.8-27B-TurboFCFusion-735-882-Here-Uncen-NEO-CODER-MAX-MTP-Q8_0.gguf",
+    "draft": "MTP head embedded in the same GGUF, no external draft"
+  },
+  "scope": "Vocabulary and template metadata from pinned GGUF; no model inference; live server and input token IDs not verified.",
+  "range": {
+    "http_status": 206,
+    "retrieved_start": 0,
+    "retrieved_end": 16777215,
+    "retrieved_bytes": 16777216,
+    "metadata_end_exclusive": 10943969,
+    "descriptors_end_exclusive": 10995211,
+    "tensor_data_start": 10995232,
+    "tensor_bytes_accidentally_retrieved": 5781984,
+    "tensor_bytes_retained_or_used": 0,
+    "truncated_header_sha256": "831a526cd4fe5e49bb8ffe77e650e1f8982f64a6c967d8e62c85ad832aa81f64"
+  },
+  "metadata": {
+    "architecture": "qwen35",
+    "block_count": 65,
+    "nextn_predict_layers": 1,
+    "mtp_tensor_descriptors": [
+      {
+        "name": "blk.64.nextn.eh_proj.weight",
+        "shape": [
+          10240,
+          5120
+        ],
+        "ggml_type": 8,
+        "offset": 30172237824
+      },
+      {
+        "name": "blk.64.nextn.enorm.weight",
+        "shape": [
+          5120
+        ],
+        "ggml_type": 0,
+        "offset": 30227943424
+      },
+      {
+        "name": "blk.64.nextn.hnorm.weight",
+        "shape": [
+          5120
+        ],
+        "ggml_type": 0,
+        "offset": 30227963904
+      },
+      {
+        "name": "blk.64.nextn.shared_head_norm.weight",
+        "shape": [
+          5120
+        ],
+        "ggml_type": 0,
+        "offset": 30227984384
+      }
+    ],
+    "vocab_count": 248320,
+    "chat_template_sha256": "514d5304fcac63bda60e6faf860d5657010cf43cbc4c633c8bf678ee184e7a37",
+    "vocab_only_sha256": "569ef45d4976e5011d9b30953cbf206a6947f307bb23b5965e0f1340e0533a40"
+  },
+  "native_renderer": {
+    "sha256": "7f8f08063eeaea4c1694e8d912d3c175702ce3a657ecf09fd12309efed072f6c",
+    "version": "llama.cpp b13004 CPU native server formatter",
+    "mission_input_sha256": "2d18766134a34328c3d43b136704b0bb1dd04d8778e5c90ec9511c73e50d503c",
+    "tool_schemas_sha256": "dc19c48bd47f879d6848c329528559172a36140dfc1a3b766d355ddaaa7c8d98",
+    "xhigh": {
+      "token_count": 1652,
+      "token_ids_sha256": "f6d1c1fdc3080b2a012dffd47256527793e9afdc5a2c838c8b598dbda25860b1",
+      "rendered_sha256": "82cc9889c16a44b832c15d378e92810a3f0a7a584d86e46b0d1416981a0830cd",
+      "rendered_suffix": "ows.<|im_end|>\n<|im_start|>assistant\n<think>\n"
+    },
+    "medium": {
+      "token_count": 1614,
+      "token_ids_sha256": "c06194387417aabdf8322013394ad90097ca388ec362ea0dbdaca41e318d03d0",
+      "rendered_sha256": "099d29cd6171f35534ee8119b99a107cb5ae83b427304cfafd232f3dab589dbf",
+      "rendered_suffix": "ows.<|im_end|>\n<|im_start|>assistant\n<think>\n"
+    },
+    "xhigh_differs_from_medium": true,
+    "default_equals_explicit_xhigh": true,
+    "nonthinking": {
+      "token_count": 1616,
+      "token_ids_sha256": "0129bdcac2eb378d955cb9895aa6b6eafaecdfe48ed92e72346c1e17bca4bf17",
+      "rendered_sha256": "ac0ce8f2259fa47703930dee8773e248109304d444b388a3ededa797c5748134",
+      "rendered_suffix": "d|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+    },
+    "preserve_true_contains_prior_reasoning": true,
+    "preserve_false_contains_prior_reasoning": false,
+    "two_turn_preserve_true_tokens": 1709,
+    "two_turn_preserve_false_tokens": 1701
+  }
+}

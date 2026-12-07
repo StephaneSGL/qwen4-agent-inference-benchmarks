@@ -1,0 +1,13 @@
+{
+  "inputs/journals.jsonl": "One source journal per product. Each carries eight opening balances, 24 warehouse movements and three retroactive voids.",
+  "inputs/release-plan.json": "Bills of materials and orders in allocation priority order, with the original rules.",
+  "inputs/task.json": "The original system and user prompts, tool declarations and mission seed.",
+  "mission/elixir.py": "Original generator, tool executor, and strict terminal grader; same bytes as the submitted mission.",
+  "runtime/analyze_results.py": "Independent scorer used to replay delivered stocks, voids and orders.",
+  "evidence/": "One directory per scored configuration. The deliverable contains the final manifest and submitted order plan, which is null for DavidAU. The turns in mission-result.json include counts, timings and message fingerprints.",
+  "serving/": "Submitted worker and controller source for each scored configuration. weight inventories identify upstream files by hash. No model weights are included.",
+  "verify.py": "Run with Python 3.10 or later. Verifies integrity, regenerates inputs and independently checks the final deliverables and stock-conservation findings.",
+  "run_agent.py": "Runs the original controller against a separately launched matching server using its native model alias, tokenizer, reasoning and tool parsers. The controller expects the serving profile and context recorded in the release.",
+  "input-provenance.json": "Original submitted bundle digests and hashes for the collected evidence across all three attempts.",
+  "provenance.json": "Original hashes and transformations for public files. checksums.json contains release-file hashes."
+}

@@ -1,0 +1,10 @@
+{
+  "release": "Elixir Blackwell paired evaluation, 2026-12-07",
+  "category": "scores",
+  "derivation": [
+    "A row with submitted=false records an outstanding item. Empty exactness fields correspond to outstanding items. An empty limiting SKU in a submitted order indicates a full fill.",
+    "The campaign file retains measured charges and the reconciliation outcome. Billing API responses, balances and account identifiers are excluded.",
+    "The stock check is post hoc. It reconstructs the total across depots with source voids applied and signed count replacements. A mismatch marks an error. Canceling depot errors or a void-list error alone can pass the total check."
+  ],
+  "exported_originals_and_transforms": {}
+}

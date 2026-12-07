@@ -1,0 +1,318 @@
+{
+  "status": "failed",
+  "revision": "b69214f35e86050e9e7663fefb0836c2b630b323",
+  "cases": [
+    {
+      "name": "archive-cold-656",
+      "sequences": [
+        [
+          656,
+          0
+        ]
+      ],
+      "rows": 656,
+      "keys": 164,
+      "host_bound": 164,
+      "eligible": true,
+      "dtype": "torch.float8_e4m3fn",
+      "ordered_mismatches": 0,
+      "ordered_output_sha256": "adbc6f7c0ad34b59d10ea7efc5267e61fbd4d2c124de2dcc7409e026d99ad674",
+      "observed_kernel_wrappers": {
+        "stock": {
+          "qsa_mqa_prefill_relative": 1,
+          "qsa_fast_topk": 1,
+          "expand_qsa_block_indices": 1
+        },
+        "candidate": {
+          "expand_qsa_block_indices": 1
+        }
+      },
+      "event_us": [
+        {
+          "stock": 191.01866086324057,
+          "candidate": 90.4373327891032
+        },
+        {
+          "candidate": 84.27466948827107,
+          "stock": 179.04800176620483
+        },
+        {
+          "stock": 166.42933090527853,
+          "candidate": 86.33599678675334
+        },
+        {
+          "candidate": 85.45066912968953,
+          "stock": 178.2533327738444
+        },
+        {
+          "stock": 172.1493403116862,
+          "candidate": 88.50133419036865
+        },
+        {
+          "candidate": 83.49600434303284,
+          "stock": 172.95734087626138
+        },
+        {
+          "stock": 170.36267121632895,
+          "candidate": 89.15733297665913
+        },
+        {
+          "candidate": 83.84266495704651,
+          "stock": 169.7466572125753
+        },
+        {
+          "stock": 169.41867272059122,
+          "candidate": 84.78132883707683
+        },
+        {
+          "candidate": 82.05066621303558,
+          "stock": 180.12267351150513
+        }
+      ],
+      "launches_per_timed_batch": 12,
+      "median_stock_us": 172.5533405939738,
+      "median_candidate_us": 85.11599898338318,
+      "median_paired_saving_us": 87.68266439437866,
+      "incremental_pytorch_allocated_peak_bytes": {
+        "stock": 12551680,
+        "candidate": 12112896
+      }
+    },
+    {
+      "name": "archive-cold-1509",
+      "sequences": [
+        [
+          1509,
+          0
+        ]
+      ],
+      "rows": 1509,
+      "keys": 377,
+      "host_bound": 377,
+      "eligible": true,
+      "dtype": "torch.float8_e4m3fn",
+      "ordered_mismatches": 0,
+      "ordered_output_sha256": "bd005ec500337a5d1c126d86fb78de7c7e0bcaf29690fdf9244b8d5ac67c84b4",
+      "observed_kernel_wrappers": {
+        "stock": {
+          "qsa_mqa_prefill_relative": 1,
+          "qsa_fast_topk": 1,
+          "expand_qsa_block_indices": 1
+        },
+        "candidate": {
+          "expand_qsa_block_indices": 1
+        }
+      },
+      "event_us": [
+        {
+          "stock": 174.7493346532186,
+          "candidate": 89.80000019073486
+        },
+        {
+          "candidate": 87.60533730189006,
+          "stock": 175.94667275746664
+        },
+        {
+          "stock": 171.70133193333945,
+          "candidate": 86.89333001772563
+        },
+        {
+          "candidate": 82.63466755549113,
+          "stock": 176.0800083478292
+        },
+        {
+          "stock": 172.29332526524863,
+          "candidate": 89.15199836095174
+        },
+        {
+          "candidate": 82.3359986146291,
+          "stock": 174.24267530441284
+        },
+        {
+          "stock": 168.0319905281067,
+          "candidate": 85.12266476949056
+        },
+        {
+          "candidate": 85.76800425847371,
+          "stock": 178.97067467371622
+        },
+        {
+          "stock": 169.00267203648886,
+          "candidate": 85.93066533406575
+        },
+        {
+          "candidate": 81.84800048669179,
+          "stock": 175.0719944636027
+        }
+      ],
+      "launches_per_timed_batch": 12,
+      "median_stock_us": 174.49600497881573,
+      "median_candidate_us": 85.84933479626973,
+      "median_paired_saving_us": 86.64533495903015,
+      "incremental_pytorch_allocated_peak_bytes": {
+        "stock": 30375936,
+        "candidate": 28061696
+      }
+    },
+    {
+      "name": "archive-warm-1990",
+      "sequences": [
+        [
+          1990,
+          1152
+        ]
+      ],
+      "rows": 838,
+      "keys": 497,
+      "host_bound": 497,
+      "eligible": true,
+      "dtype": "torch.float8_e4m3fn",
+      "ordered_mismatches": 0,
+      "ordered_output_sha256": "084b7d4ae72bcbe6bead535faeae7a3e2611c4d828d71d3f8c72f8bd1d985679",
+      "observed_kernel_wrappers": {
+        "stock": {
+          "qsa_mqa_prefill_relative": 1,
+          "qsa_fast_topk": 1,
+          "expand_qsa_block_indices": 1
+        },
+        "candidate": {
+          "expand_qsa_block_indices": 1
+        }
+      },
+      "event_us": [
+        {
+          "stock": 187.04533576965332,
+          "candidate": 88.04532885551453
+        },
+        {
+          "candidate": 83.77866943677266,
+          "stock": 171.32532596588135
+        },
+        {
+          "stock": 172.26133743921915,
+          "candidate": 85.43733755747478
+        },
+        {
+          "candidate": 87.81333764394124,
+          "stock": 174.2080052693685
+        },
+        {
+          "stock": 166.11733039220175,
+          "candidate": 89.05333280563354
+        },
+        {
+          "candidate": 83.146666487058,
+          "stock": 172.13332653045654
+        },
+        {
+          "stock": 176.29333337148032,
+          "candidate": 84.55199996630351
+        },
+        {
+          "candidate": 84.76533492406209,
+          "stock": 170.7866589228312
+        },
+        {
+          "stock": 170.46666145324707,
+          "candidate": 86.61866188049316
+        },
+        {
+          "candidate": 83.8640034198761,
+          "stock": 178.5093347231547
+        }
+      ],
+      "launches_per_timed_batch": 12,
+      "median_stock_us": 172.19733198483783,
+      "median_candidate_us": 85.10133624076843,
+      "median_paired_saving_us": 87.18532820542653,
+      "incremental_pytorch_allocated_peak_bytes": {
+        "stock": 17187840,
+        "candidate": 15472128
+      }
+    },
+    {
+      "name": "last-short-2051",
+      "sequences": [
+        [
+          2051,
+          2043
+        ]
+      ],
+      "rows": 8,
+      "keys": 512,
+      "host_bound": 512,
+      "eligible": true,
+      "dtype": "torch.float8_e4m3fn",
+      "ordered_mismatches": 0,
+      "ordered_output_sha256": "8dfb6e9150fa4a76a433fac72e3a36c7394abf6b2d4776a9a4773d42897a5f56",
+      "observed_kernel_wrappers": {
+        "stock": {
+          "qsa_mqa_prefill_relative": 1,
+          "qsa_fast_topk": 1,
+          "expand_qsa_block_indices": 1
+        },
+        "candidate": {
+          "expand_qsa_block_indices": 1
+        }
+      },
+      "event_us": [
+        {
+          "stock": 211.517333984375,
+          "candidate": 94.62666511535645
+        },
+        {
+          "candidate": 79.14133369922638,
+          "stock": 170.4639991124471
+        },
+        {
+          "stock": 160.87999939918518,
+          "candidate": 86.3146682580312
+        },
+        {
+          "candidate": 83.1386645634969,
+          "stock": 167.94133186340332
+        },
+        {
+          "stock": 165.71999589602152,
+          "candidate": 81.02133373419444
+        },
+        {
+          "candidate": 76.91466808319092,
+          "stock": 166.37866695721945
+        },
+        {
+          "stock": 163.6319955190023,
+          "candidate": 86.12533410390218
+        },
+        {
+          "candidate": 78.84799937407176,
+          "stock": 166.08267029126486
+        },
+        {
+          "stock": 163.25066486994425,
+          "candidate": 81.11999928951263
+        },
+        {
+          "candidate": 78.26399803161621,
+          "stock": 172.07733790079752
+        }
+      ],
+      "launches_per_timed_batch": 12,
+      "median_stock_us": 166.23066862424216,
+      "median_candidate_us": 81.07066651185355,
+      "median_paired_saving_us": 86.01866910854976,
+      "incremental_pytorch_allocated_peak_bytes": {
+        "stock": 214528,
+        "candidate": 151040
+      }
+    }
+  ],
+  "gpu_total_bytes": 102038896640,
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "sglang": "0.5.24.dev1+gcd1dc28",
+  "seed": 8171,
+  "pairs": 10,
+  "repeats": 12,
+  "current_case": "first-long-2052"
+}

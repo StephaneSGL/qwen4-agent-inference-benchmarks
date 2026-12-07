@@ -1,0 +1,5 @@
+{
+  "error": "CalledProcessError(127, ['/app/llama-server', '--help'])",
+  "server_log_tail": null,
+  "download_log_tail": null
+}

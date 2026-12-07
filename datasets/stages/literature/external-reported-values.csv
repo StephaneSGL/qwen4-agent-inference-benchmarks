@@ -1,0 +1,45 @@
+survey_id,reporter,model,metric,value,unit,setting,equipment_or_service,url
+S01,Hugging Face community,Qwen4-35B-A3B,PLE score,24.8,score,Codex 0.162.1; high reasoning,akashml service; GPU unspecified,https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/47
+S01,Hugging Face community,Qwen4-35B-A3B,PLE score,27.7,score,Harbor terminus-2; 150-turn cap,akashml service; GPU unspecified,https://huggingface.co/Qwen/Qwen4-35B-A3B/discussions/47
+S02,Alibaba,Qwen4-Max,tokens per task reduction,35,percent reduction,vendor comparison,Qwen hosted service; GPU unspecified,https://data.alibabagroup.com/ecms-files/1532295521/cecc5998-4c9c-4267-9e18-dafbfe2aa10f/%5BPress%20Release%5D%20Alibaba%20Unveils%20Qwen4-Max.pdf
+S02,Alibaba,Qwen4-Max,cost per task reduction,60,percent reduction,approximate; vendor comparison,Qwen hosted service; GPU unspecified,https://data.alibabagroup.com/ecms-files/1532295521/cecc5998-4c9c-4267-9e18-dafbfe2aa10f/%5BPress%20Release%5D%20Alibaba%20Unveils%20Qwen4-Max.pdf
+S03,tonyd2wild,Qwen4-35B-A3B NVFP4,generation rate,48.1,tokens/s,vLLM MTP; one stream,DGX Spark,https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark
+S03,tonyd2wild,Qwen4-35B-A3B NVFP4,generation rate,49.1,tokens/s,SGLang DFlash2; one stream,DGX Spark,https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark
+S03,tonyd2wild,Qwen4-35B-A3B NVFP4,aggregate generation rate,140.9,tokens/s,vLLM MTP; four streams,DGX Spark,https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark
+S03,tonyd2wild,Qwen4-35B-A3B NVFP4,aggregate generation rate,115.6,tokens/s,SGLang DFlash2; four streams,DGX Spark,https://github.com/tonyd2wild/Qwen4-35B-A3B-DGX-Spark
+S04,Joshua Warren,Qwen4-35B-A3B NVFP4,generation rate,34.03,tokens/s,ordinary decode,DGX Spark,https://joshuawarren.com/blog/qwen4-35b-day0-multi-hardware-benchmarks/
+S04,Joshua Warren,Qwen4-35B-A3B NVFP4,generation rate,86.59,tokens/s,DFlash2; reported median,DGX Spark,https://joshuawarren.com/blog/qwen4-35b-day0-multi-hardware-benchmarks/
+S05,lulakien,Qwen4-35B-A3B W4A16,needle retrieval,3,correct / 3,three needle checks,2 x RTX 3090,https://github.com/lulakien/qwen4-35b-a3b-2x3090
+S05,lulakien,Qwen4-35B-A3B W4A16,cold time to first token,168,s,cold cache,2 x RTX 3090,https://github.com/lulakien/qwen4-35b-a3b-2x3090
+S05,lulakien,Qwen4-35B-A3B W4A16,warm agent turn latency,0.45,s,warm at one million tokens,2 x RTX 3090,https://github.com/lulakien/qwen4-35b-a3b-2x3090
+S06,Gufo,Qwen4-35B-A3B Q4,generation rate,58.0,tokens/s,main b06368af; repeat 1,"Strix Halo, 128 GB",https://github.com/gufo-org/gufo/blob/main/docs/internal/models/qwen4-35b-a3b/BENCHMARKS.md
+S06,Gufo,Qwen4-35B-A3B Q4,generation rate,59.2,tokens/s,main b06368af; repeat 2,"Strix Halo, 128 GB",https://github.com/gufo-org/gufo/blob/main/docs/internal/models/qwen4-35b-a3b/BENCHMARKS.md
+S06,Gufo,Qwen4-35B-A3B Q4,generation rate,59.2,tokens/s,candidate; repeat 1,"Strix Halo, 128 GB",https://github.com/gufo-org/gufo/blob/main/docs/internal/models/qwen4-35b-a3b/BENCHMARKS.md
+S06,Gufo,Qwen4-35B-A3B Q4,generation rate,59.2,tokens/s,candidate; repeat 2,"Strix Halo, 128 GB",https://github.com/gufo-org/gufo/blob/main/docs/internal/models/qwen4-35b-a3b/BENCHMARKS.md
+S07,akynte,Qwen4-35B-A3B Q4_K_M,generation rate,37.2,tokens/s,filled context,"RTX 4060 Laptop, 8 GB; 61 GiB system RAM",https://gist.github.com/akynte/4f252e4a9fa3e152f7351f19c6837fb8
+S08,Atomic Engine,Qwen4-35B-A3B AD-IQ2_XS MTP,generation rate,62.8,tokens/s,2K input,"RTX 4070 Laptop, 8 GB; 16 GB system RAM",https://github.com/AtomicBot-ai/atomic-engine#benchmarks
+S08,Atomic Engine,Qwen4-35B-A3B AD-IQ2_XS MTP,generation rate,58.5,tokens/s,32K input,"RTX 4070 Laptop, 8 GB; 16 GB system RAM",https://github.com/AtomicBot-ai/atomic-engine#benchmarks
+S08,Atomic Engine,Qwen4-35B-A3B AD-IQ2_XS MTP,time to first token,2.54,s,2K input; excludes load and tokenization,"RTX 4070 Laptop, 8 GB; 16 GB system RAM",https://github.com/AtomicBot-ai/atomic-engine#benchmarks
+S08,Atomic Engine,Qwen4-35B-A3B AD-IQ2_XS MTP,time to first token,31.85,s,32K input; excludes load and tokenization,"RTX 4070 Laptop, 8 GB; 16 GB system RAM",https://github.com/AtomicBot-ai/atomic-engine#benchmarks
+S10,kr4ckhe4d,Qwen4-35B-A3B UD-Q6_K_XL MTP,agent-eval,50,points / 63,author harness,See linked hardware profile,https://github.com/kr4ckhe4d/local-llm-benchmarks
+S10,kr4ckhe4d,Qwen4-35B-A3B UD-Q6_K_XL MTP,generation rate,71,tokens/s,124K filled context,See linked hardware profile,https://github.com/kr4ckhe4d/local-llm-benchmarks
+S11,Artificial Analysis,Qwen4-35B-A3B Xhigh,Intelligence Index,25,index points,v5.0.2,Alibaba API; GPU unspecified,https://artificialanalysis.ai/models/qwen4-35b-a3b/
+S11,Artificial Analysis,Qwen4-35B-A3B Xhigh,Terminal-Bench 4.1,21.2,percent,Xhigh,Alibaba API; GPU unspecified,https://artificialanalysis.ai/models/qwen4-35b-a3b/
+S11,Artificial Analysis,Qwen4-35B-A3B Xhigh,FrontierCode,16.1,percent,Xhigh,Alibaba API; GPU unspecified,https://artificialanalysis.ai/models/qwen4-35b-a3b/
+S11,Artificial Analysis,Qwen4-35B-A3B Xhigh,HLE-Diamond,11.1,percent,Xhigh,Alibaba API; GPU unspecified,https://artificialanalysis.ai/models/qwen4-35b-a3b/
+S13,Radiance benchmark author,Qwen4 IQ8R; Radiance 2.5 without draft,cold time to first token,132,s,"single client, no draft","4 x Radeon AI PRO R9700, TP4",https://www.reddit.com/r/LocalLLaMA/comments/1yeky7k/qwen_4_35ba3b_benchmarks_4x_r9700_up_to_1m/
+S13,Radiance benchmark author,Qwen4 IQ8R; Radiance 2.5 without draft,prefill rate,7593,tokens/s,"single client, no draft","4 x Radeon AI PRO R9700, TP4",https://www.reddit.com/r/LocalLLaMA/comments/1yeky7k/qwen_4_35ba3b_benchmarks_4x_r9700_up_to_1m/
+S13,Radiance benchmark author,Qwen4 IQ8R; Radiance 2.5 without draft,generation rate,45,tokens/s,"single client, no draft","4 x Radeon AI PRO R9700, TP4",https://www.reddit.com/r/LocalLLaMA/comments/1yeky7k/qwen_4_35ba3b_benchmarks_4x_r9700_up_to_1m/
+S14,AMD,Qwen4 35B BF16 or FP8 MXFP4 experts,output throughput increase,54,percent increase,MXFP4 routed experts versus BF16 experts,AMD Instinct MI350 series,https://www.amd.com/en/developer/resources/technical-articles/2026/day-0-support-for-qwen-4-0-on-amd-instinct-gpus.html
+S15,oMLX,Qwen4 oQ6h fp16 MTP,prefill rate,768.4,tokens/s,one session,"Apple M1 Max, 32-core GPU, 64 GB",https://omlx.ai/benchmarks/performance/1efyfjn6
+S15,oMLX,Qwen4 oQ6h fp16 MTP,generation rate,55.0,tokens/s,one session,"Apple M1 Max, 32-core GPU, 64 GB",https://omlx.ai/benchmarks/performance/1efyfjn6
+S15,oMLX,Qwen4 oQ6h fp16 MTP,time to first token,42.647,s,one session,"Apple M1 Max, 32-core GPU, 64 GB",https://omlx.ai/benchmarks/performance/1efyfjn6
+S16,kaushikvira,Qwen4 NVFP4 int8 KV spec 8,generation rate,488.0,tokens/s,conversation,RTX 5090,https://huggingface.co/kaushikvira/Qwen4-35B-A3B-nvfp4-basalt
+S16,kaushikvira,Qwen4 NVFP4 int8 KV spec 8,generation rate,1141.7,tokens/s,structured output,RTX 5090,https://huggingface.co/kaushikvira/Qwen4-35B-A3B-nvfp4-basalt
+S16,kaushikvira,Qwen4 NVFP4 int8 KV spec 8,quality check,4,correct / 5,separate quality run; published spot check,RTX PRO 5000,https://huggingface.co/kaushikvira/Qwen4-35B-A3B-nvfp4-basalt
+S17,SGLang maintainers,Qwen4 NVFP4 DFlash2,generation rate,320.3,tokens/s,"NVFP4, DFlash2, GPU-resident PLE",RTX PRO 6000,https://docs.sglang.io/cookbook/autoregressive/Qwen/Qwen4-35B-A3B
+S18,vLLM and Inferact,Qwen4-35B-A3B-FP8,output rate,514,tokens/s,FP8 target,1 x B300,https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html
+S19,vLLM and Inferact,Qwen4-35B-A3B BF16 with NVFP4 KV FP8 indexer MTP3,output rate,701,tokens/s,batch invariance disabled,"1 x GB200, TP1",https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html
+S19,vLLM and Inferact,Qwen4-35B-A3B BF16 with NVFP4 KV FP8 indexer MTP3,output rate,620,tokens/s,batch invariance enabled,"1 x GB200, TP1",https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html
+S20,vLLM and Inferact,Qwen4-35B-A3B BF16 with NVFP4 KV FP8 indexer MTP3,aggregate output rate,6821,tokens/s,batch invariance disabled,"1 x GB200, TP1",https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html
+S20,vLLM and Inferact,Qwen4-35B-A3B BF16 with NVFP4 KV FP8 indexer MTP3,aggregate output rate,6322,tokens/s,batch invariance enabled,"1 x GB200, TP1",https://vllm-project.github.io/2026/12/04/qwen4-35b-a3b.html

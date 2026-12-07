@@ -1,0 +1,361 @@
+{
+  "revision": "47573dd0a42e3e771d6e204a77ec04cb1ccdbb63",
+  "index_sha256": "2b2c439ee21216b63d9fb49fe214c37f527077f4b40454a34c6e87ced12c0d28",
+  "samples": [
+    {
+      "safetensors": "model.language_model.layers.0.mlp.experts.0.gate_proj.weight",
+      "shard": "model-00011-of-00033.safetensors",
+      "source_dtype": "F8_E4M3",
+      "gguf": "blk.0.ffn_gate_exps.weight",
+      "expert": 0,
+      "scale_sha256": "ec313539d04d0faa0e3155b24e5b43ce1c835b133e963fef5d51b820006c607c",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 2048,
+          "source_slice_sha256": "6aa10a63e07b9a3080aec1dba46a900a2e21fe283572f721a267538575f526cf",
+          "gguf_slice_sha256": "6446e661cc556655c0a01d23edd64f64bb93688d9cbe284fdc398e29aa1d5798",
+          "exact_fraction": 0.0029296875,
+          "relative_l2": 0.02658859088277461,
+          "cosine": 0.9996478725622392,
+          "max_abs": 0.004866600036621094
+        },
+        {
+          "row": 257,
+          "coordinates": 2048,
+          "source_slice_sha256": "90c65da189ae1c5e4528a9681d384883beb6ab118589e526e14528f455f85b84",
+          "gguf_slice_sha256": "6f873c783e4cb16e812709760cfb4471d062970ab1b85fcadecb1003e4df9df8",
+          "exact_fraction": 0.00146484375,
+          "relative_l2": 0.026725284715485412,
+          "cosine": 0.9996428161878197,
+          "max_abs": 0.004904270172119141
+        },
+        {
+          "row": 511,
+          "coordinates": 2048,
+          "source_slice_sha256": "6a74acaf942fdef2f13af2d37168eb430f6651f032cb95f798992263db114f7c",
+          "gguf_slice_sha256": "9def2271a2308321f7d5bd8a87fe910273b76eb12d640462bf61cf6bf81682a2",
+          "exact_fraction": 0.00146484375,
+          "relative_l2": 0.027569005146713725,
+          "cosine": 0.9996199034835995,
+          "max_abs": 0.0037584304809570312
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.0.mlp.experts.0.down_proj.weight",
+      "shard": "model-00012-of-00033.safetensors",
+      "source_dtype": "F8_E4M3",
+      "gguf": "blk.0.ffn_down_exps.weight",
+      "expert": 0,
+      "scale_sha256": "a2a6756cd1b8bbae6b43eb3178903288c29c69582d1c2af5f06956de7a6b0101",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 512,
+          "source_slice_sha256": "de1a904a907142a7ecb7ad9018a12cb306594b836dc1c5cc44633b1cd09ef28c",
+          "gguf_slice_sha256": "96fde69ec23c53a10c8a4849fd24d5a20149cb9c389c1f895b34f6d9e66285ce",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.027634136701253944,
+          "cosine": 0.9996228193832496,
+          "max_abs": 0.002445697784423828
+        },
+        {
+          "row": 1025,
+          "coordinates": 512,
+          "source_slice_sha256": "c6d215a23c137747765744a72fcc5b155fcd6448a3184a9152c5c5d2c5c36389",
+          "gguf_slice_sha256": "f4f71d77a42dcac1dd2c81b182fff93666f49d131bf60599b00be1803dacff48",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.025623246758237416,
+          "cosine": 0.9996750672384348,
+          "max_abs": 0.00506591796875
+        },
+        {
+          "row": 2047,
+          "coordinates": 512,
+          "source_slice_sha256": "6049599c74e8fbc531b1c621cd946bab57ae1be00b3bf26c461d071a9961fac9",
+          "gguf_slice_sha256": "0ec1a68e22302d112532f58f121429bd88f70873332b8b148231941775f1edd1",
+          "exact_fraction": 0.01171875,
+          "relative_l2": 0.026605735518611926,
+          "cosine": 0.9996468963131386,
+          "max_abs": 0.0033082962036132812
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.0.mlp.gate.weight",
+      "shard": "model-00033-of-00033.safetensors",
+      "source_dtype": "BF16",
+      "gguf": "blk.0.ffn_gate_inp.weight",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 2048,
+          "source_slice_sha256": "a4a63d85a35455271985346640dba38fa5cfe39a2bde2d93341668921a09b137",
+          "gguf_slice_sha256": "791e587f63cd8fdbf73791957f55a69a40648fe0790c0c847be87784c3ac7cf7",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0,
+          "max_abs": 0.0
+        },
+        {
+          "row": 129,
+          "coordinates": 2048,
+          "source_slice_sha256": "b57d89ac3a2a6f2cd1e7b2fc0cd15c0f4052481a4d08adcdcbdcb1ea9cf55e63",
+          "gguf_slice_sha256": "651da0e31c58a155a456e6ab7e38dd99e334d94146bb7c3557bd5eb75c43e295",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0000000000000002,
+          "max_abs": 0.0
+        },
+        {
+          "row": 255,
+          "coordinates": 2048,
+          "source_slice_sha256": "e14c0b4b0c865da0e4f6931e033dd172fade12e63a9c69d05097358c763c37e4",
+          "gguf_slice_sha256": "199116f39257a0559eb4aa45993631c75ee806284bef7d998668e1bebeb1b973",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 0.9999999999999999,
+          "max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.20.mlp.experts.127.gate_proj.weight",
+      "shard": "model-00021-of-00033.safetensors",
+      "source_dtype": "F8_E4M3",
+      "gguf": "blk.20.ffn_gate_exps.weight",
+      "expert": 127,
+      "scale_sha256": "f8ffad444681050e448a6331b83916079d20f4c60fbe29dd8dba6f620a2ec673",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 2048,
+          "source_slice_sha256": "188066228842e472af0c25d58f86d6529d584d8270d8dc7ac85ec17770ec36a0",
+          "gguf_slice_sha256": "343b326068052af8812529901f1a837614f4aa861a9df386c821fd4856afb946",
+          "exact_fraction": 0.00048828125,
+          "relative_l2": 0.027181503825851758,
+          "cosine": 0.9996305186396447,
+          "max_abs": 0.005342960357666016
+        },
+        {
+          "row": 257,
+          "coordinates": 2048,
+          "source_slice_sha256": "31ba7e1f18eff37b7233535dd6a5381c8b4f37a95f286d6c16ac15a02f0e512f",
+          "gguf_slice_sha256": "d8ccd4186220b81afa16ede53c6b24c53ffb273e1cb5df943b2b408141ba8bfe",
+          "exact_fraction": 0.00048828125,
+          "relative_l2": 0.027613092379359567,
+          "cosine": 0.9996187212056337,
+          "max_abs": 0.004385948181152344
+        },
+        {
+          "row": 511,
+          "coordinates": 2048,
+          "source_slice_sha256": "145ed7a659dbf07307ef25a7db90d6720c65ad04f83265724bcf20f1ffb12b1d",
+          "gguf_slice_sha256": "a1ffe76a9f99f909533ff3c1da81a2b1e244cf86e9ce0903ef5633749a54b7ac",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.027017403021638766,
+          "cosine": 0.9996374916038324,
+          "max_abs": 0.003162384033203125
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.20.mlp.experts.127.down_proj.weight",
+      "shard": "model-00021-of-00033.safetensors",
+      "source_dtype": "F8_E4M3",
+      "gguf": "blk.20.ffn_down_exps.weight",
+      "expert": 127,
+      "scale_sha256": "3c9e027c4a7d998ed9ca04e7d7dad34b41f195e2ecf09b5c832cae696c31e384",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 512,
+          "source_slice_sha256": "14890aa2194130d25f412b5b1a54abe35eed60db7bac3ba93b8d2b40d9b079e3",
+          "gguf_slice_sha256": "5d752d80c733e45b446d06767e1c9fb23894105e0be63e594169aecd104ca9ec",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.027855418937115246,
+          "cosine": 0.9996184833639445,
+          "max_abs": 0.003680907189846039
+        },
+        {
+          "row": 1025,
+          "coordinates": 512,
+          "source_slice_sha256": "0762aa77636d58622e34876c8141c6ea70766480fedc2bd41bd0177f7ef4417f",
+          "gguf_slice_sha256": "b067c0ad9cd1234fd14b90957d427c3c6a0fe4d7d6e230b4ffc52edaced97b66",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.025595570286296252,
+          "cosine": 0.9996728312278949,
+          "max_abs": 0.0033422261476516724
+        },
+        {
+          "row": 2047,
+          "coordinates": 512,
+          "source_slice_sha256": "ee20c6cc59e0d04e6c6e9a5a7711ce9eb6107edc4a3d5683afaa3e082a0675fa",
+          "gguf_slice_sha256": "4fa174dd554ece52ff5d22012f26a1a397414bdd1117c5e6aadc734bc5bd1dfd",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.026134480998062114,
+          "cosine": 0.9996584361837783,
+          "max_abs": 0.0032250508666038513
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.20.mlp.gate.weight",
+      "shard": "model-00032-of-00033.safetensors",
+      "source_dtype": "BF16",
+      "gguf": "blk.20.ffn_gate_inp.weight",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 2048,
+          "source_slice_sha256": "88284b081d8471512d6b5ddc8e338d48104f58887544b4962d0df3c95fa08e03",
+          "gguf_slice_sha256": "2e81910ab1510747b7c4aed9e8c0c2873ea4c5e4d215ba6456c439e407315835",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0000000000000002,
+          "max_abs": 0.0
+        },
+        {
+          "row": 129,
+          "coordinates": 2048,
+          "source_slice_sha256": "9e4fd6a8e46393262eb06c1f002098b4e3cf6e348728d871bff52646eea39878",
+          "gguf_slice_sha256": "5ff7003044ccdf2046ed26c3fef6d2be7c80f954e0d6cbe888226384c0aa340e",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0,
+          "max_abs": 0.0
+        },
+        {
+          "row": 255,
+          "coordinates": 2048,
+          "source_slice_sha256": "2249009d6fbc9e8d3c18675a90e2921c593302e0a90e748771ebe18e03754625",
+          "gguf_slice_sha256": "ce3f85a020487c58dec6e3b70f953fb46bc2559ab85dd7b8d5554d0ba3f73730",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 0.9999999999999999,
+          "max_abs": 0.0
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.39.mlp.experts.255.gate_proj.weight",
+      "shard": "model-00031-of-00033.safetensors",
+      "source_dtype": "F8_E4M3",
+      "gguf": "blk.39.ffn_gate_exps.weight",
+      "expert": 255,
+      "scale_sha256": "4ba7d131419ef3ec03556ace49aa716ebef34f4b778d39776dd5fe08157774cd",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 2048,
+          "source_slice_sha256": "cab8bd18b32e94217c5ffce4fe19fa97fedf1df00c7bb9390f6c58f72f47e651",
+          "gguf_slice_sha256": "458dc76951e2b4766c811a892189616ae591f18344ba191d75053a3ffd4c18b9",
+          "exact_fraction": 0.00048828125,
+          "relative_l2": 0.02758592873997948,
+          "cosine": 0.9996197380246155,
+          "max_abs": 0.0044765472412109375
+        },
+        {
+          "row": 257,
+          "coordinates": 2048,
+          "source_slice_sha256": "c2c69a0e9dc1afa874ebe27728da247ed2ae18283bb51da7e1829b3f142ea5c6",
+          "gguf_slice_sha256": "ff727202658751338e5deb4ceee6b9cf78f86d14427e0c3b0c0196319d7cbc9c",
+          "exact_fraction": 0.00146484375,
+          "relative_l2": 0.02611397091472682,
+          "cosine": 0.9996597008647728,
+          "max_abs": 0.004874229431152344
+        },
+        {
+          "row": 511,
+          "coordinates": 2048,
+          "source_slice_sha256": "dee9d3f3f1af70a394c19406fef30bfaed84b58fcad475897557b41588c1cb5d",
+          "gguf_slice_sha256": "b47970cc240594c0e7eadcf56086c6fb3e151a91dc9a1fb0ff9cf1342ba43c14",
+          "exact_fraction": 0.00048828125,
+          "relative_l2": 0.027774574763483124,
+          "cosine": 0.999614446751541,
+          "max_abs": 0.010438919067382812
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.39.mlp.experts.255.down_proj.weight",
+      "shard": "model-00031-of-00033.safetensors",
+      "source_dtype": "F8_E4M3",
+      "gguf": "blk.39.ffn_down_exps.weight",
+      "expert": 255,
+      "scale_sha256": "07875acddc3c43d978fc16623a4fc89ccdadab102f86833aa3c29d6ef8f115be",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 512,
+          "source_slice_sha256": "59ab91101399ce9bf78a8bc4feacd274c8dc78d219e82dc7418ab675e3cf4025",
+          "gguf_slice_sha256": "a33db31a63124368368bba9c4b6d96d1dc6055fa2f0a07edb727cd73c18da676",
+          "exact_fraction": 0.001953125,
+          "relative_l2": 0.028393583833776156,
+          "cosine": 0.9995970473335459,
+          "max_abs": 0.004869937896728516
+        },
+        {
+          "row": 1025,
+          "coordinates": 512,
+          "source_slice_sha256": "78d27effeefbdcf4370cd9384e033987264e1bd903d275cf2a55832053b49ab4",
+          "gguf_slice_sha256": "3d1e84941102bc7773e426daec875bf3a37c68cbcd09d34806cb21269675689c",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.0258848314493778,
+          "cosine": 0.999665236520515,
+          "max_abs": 0.002910137176513672
+        },
+        {
+          "row": 2047,
+          "coordinates": 512,
+          "source_slice_sha256": "950f82afb0454091fbf506017b544899487e63ad30cf213bb54a905ee22bbef5",
+          "gguf_slice_sha256": "35001fde273e6d90ed765ef38de934824ff83f7a51ca04d6f901454f38671c61",
+          "exact_fraction": 0.0,
+          "relative_l2": 0.02833182202384324,
+          "cosine": 0.9996042303024123,
+          "max_abs": 0.004055500030517578
+        }
+      ]
+    },
+    {
+      "safetensors": "model.language_model.layers.39.mlp.gate.weight",
+      "shard": "model-00032-of-00033.safetensors",
+      "source_dtype": "BF16",
+      "gguf": "blk.39.ffn_gate_inp.weight",
+      "rows": [
+        {
+          "row": 0,
+          "coordinates": 2048,
+          "source_slice_sha256": "92e36f787e8b49db2975bbfd5ed156f91046611b7d8b32c1cceb7a069e1f5c04",
+          "gguf_slice_sha256": "9939eb56e29856872df49c431e99d00be297a59a7da28cc412c61b5c004e9e0f",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0,
+          "max_abs": 0.0
+        },
+        {
+          "row": 129,
+          "coordinates": 2048,
+          "source_slice_sha256": "e138e5df47a0ca30bcf950c6d8e04801edacfaeb68cf82ff519888b993b108f2",
+          "gguf_slice_sha256": "38ce18a3b2e22194760b1381c002d330c523d1196ddfd5e2a81b9ee75b104f6a",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 1.0000000000000002,
+          "max_abs": 0.0
+        },
+        {
+          "row": 255,
+          "coordinates": 2048,
+          "source_slice_sha256": "ff68336d6bf9dc9e951cc4ad0d69668092a2263a9d6f5dd5072faad87eca5bc3",
+          "gguf_slice_sha256": "cc2e630c361780cf0670bfc958a5e5b96dbe2b115464f9bba30fd218589f4bac",
+          "exact_fraction": 1.0,
+          "relative_l2": 0.0,
+          "cosine": 0.9999999999999998,
+          "max_abs": 0.0
+        }
+      ]
+    }
+  ],
+  "coordinates": 41472
+}

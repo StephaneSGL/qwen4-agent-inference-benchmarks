@@ -1,0 +1,1783 @@
+{
+  "modules": {
+    "MOD-001": {
+      "ELX-157": 1,
+      "ELX-245": 2,
+      "ELX-302": 1,
+      "ELX-334": 1,
+      "ELX-376": 2,
+      "ELX-451": 3
+    },
+    "MOD-002": {
+      "ELX-074": 2,
+      "ELX-199": 2,
+      "ELX-304": 3,
+      "ELX-380": 2,
+      "ELX-429": 1,
+      "ELX-502": 2
+    },
+    "MOD-003": {
+      "ELX-027": 3,
+      "ELX-238": 2,
+      "ELX-301": 1,
+      "ELX-337": 3,
+      "ELX-387": 2,
+      "ELX-511": 3
+    },
+    "MOD-004": {
+      "ELX-208": 2,
+      "ELX-266": 2,
+      "ELX-280": 1,
+      "ELX-377": 3,
+      "ELX-468": 1,
+      "ELX-481": 3
+    },
+    "MOD-005": {
+      "ELX-217": 1,
+      "ELX-319": 2,
+      "ELX-442": 2,
+      "ELX-448": 1,
+      "ELX-489": 2,
+      "ELX-505": 1
+    },
+    "MOD-006": {
+      "ELX-183": 3,
+      "ELX-248": 2,
+      "ELX-296": 1,
+      "ELX-458": 2,
+      "ELX-495": 2,
+      "ELX-539": 1
+    },
+    "MOD-007": {
+      "ELX-005": 2,
+      "ELX-127": 1,
+      "ELX-193": 2,
+      "ELX-358": 2,
+      "ELX-371": 3,
+      "ELX-443": 2
+    },
+    "MOD-008": {
+      "ELX-016": 2,
+      "ELX-444": 1,
+      "ELX-463": 1,
+      "ELX-526": 2,
+      "ELX-569": 2,
+      "ELX-572": 2
+    },
+    "MOD-009": {
+      "ELX-052": 2,
+      "ELX-398": 2,
+      "ELX-399": 1,
+      "ELX-422": 3,
+      "ELX-423": 3,
+      "ELX-490": 2
+    },
+    "MOD-010": {
+      "ELX-063": 3,
+      "ELX-204": 3,
+      "ELX-207": 3,
+      "ELX-240": 2,
+      "ELX-295": 1,
+      "ELX-528": 2
+    },
+    "MOD-011": {
+      "ELX-194": 3,
+      "ELX-246": 2,
+      "ELX-286": 3,
+      "ELX-332": 3,
+      "ELX-336": 3,
+      "ELX-383": 2
+    },
+    "MOD-012": {
+      "ELX-040": 1,
+      "ELX-048": 1,
+      "ELX-096": 1,
+      "ELX-274": 3,
+      "ELX-419": 1,
+      "ELX-449": 2
+    },
+    "MOD-013": {
+      "ELX-037": 1,
+      "ELX-084": 2,
+      "ELX-184": 2,
+      "ELX-379": 3,
+      "ELX-424": 2,
+      "ELX-473": 1
+    },
+    "MOD-014": {
+      "ELX-010": 3,
+      "ELX-125": 1,
+      "ELX-171": 1,
+      "ELX-198": 2,
+      "ELX-222": 1,
+      "ELX-499": 2
+    },
+    "MOD-015": {
+      "ELX-076": 1,
+      "ELX-135": 3,
+      "ELX-136": 1,
+      "ELX-320": 2,
+      "ELX-508": 2,
+      "ELX-565": 3
+    },
+    "MOD-016": {
+      "ELX-075": 1,
+      "ELX-213": 2,
+      "ELX-289": 2,
+      "ELX-410": 1,
+      "ELX-500": 3,
+      "ELX-538": 3
+    },
+    "MOD-017": {
+      "ELX-020": 1,
+      "ELX-058": 3,
+      "ELX-101": 2,
+      "ELX-122": 3,
+      "ELX-131": 2,
+      "ELX-264": 3
+    },
+    "MOD-018": {
+      "ELX-086": 2,
+      "ELX-146": 3,
+      "ELX-203": 3,
+      "ELX-357": 3,
+      "ELX-503": 3,
+      "ELX-544": 1
+    },
+    "MOD-019": {
+      "ELX-079": 2,
+      "ELX-112": 1,
+      "ELX-252": 1,
+      "ELX-391": 2,
+      "ELX-517": 2,
+      "ELX-541": 3
+    },
+    "MOD-020": {
+      "ELX-078": 3,
+      "ELX-105": 1,
+      "ELX-228": 3,
+      "ELX-326": 2,
+      "ELX-374": 1,
+      "ELX-509": 2
+    },
+    "MOD-021": {
+      "ELX-070": 1,
+      "ELX-089": 3,
+      "ELX-242": 2,
+      "ELX-297": 3,
+      "ELX-366": 1,
+      "ELX-453": 2
+    },
+    "MOD-022": {
+      "ELX-012": 3,
+      "ELX-017": 2,
+      "ELX-047": 3,
+      "ELX-348": 3,
+      "ELX-393": 1,
+      "ELX-462": 3
+    },
+    "MOD-023": {
+      "ELX-085": 1,
+      "ELX-092": 2,
+      "ELX-210": 2,
+      "ELX-253": 3,
+      "ELX-412": 1,
+      "ELX-487": 2
+    },
+    "MOD-024": {
+      "ELX-189": 2,
+      "ELX-239": 3,
+      "ELX-339": 1,
+      "ELX-467": 1,
+      "ELX-507": 2,
+      "ELX-557": 2
+    },
+    "MOD-025": {
+      "ELX-044": 3,
+      "ELX-107": 2,
+      "ELX-163": 3,
+      "ELX-206": 1,
+      "ELX-292": 1,
+      "ELX-452": 3
+    },
+    "MOD-026": {
+      "ELX-059": 3,
+      "ELX-108": 1,
+      "ELX-143": 3,
+      "ELX-329": 2,
+      "ELX-355": 2,
+      "ELX-470": 1
+    },
+    "MOD-027": {
+      "ELX-018": 2,
+      "ELX-080": 3,
+      "ELX-104": 1,
+      "ELX-312": 2,
+      "ELX-408": 2,
+      "ELX-450": 3
+    },
+    "MOD-028": {
+      "ELX-002": 2,
+      "ELX-057": 3,
+      "ELX-062": 3,
+      "ELX-120": 3,
+      "ELX-389": 3,
+      "ELX-491": 2
+    },
+    "MOD-029": {
+      "ELX-119": 3,
+      "ELX-151": 2,
+      "ELX-385": 2,
+      "ELX-469": 2,
+      "ELX-471": 1,
+      "ELX-515": 2
+    },
+    "MOD-030": {
+      "ELX-103": 3,
+      "ELX-152": 2,
+      "ELX-255": 1,
+      "ELX-362": 2,
+      "ELX-485": 2,
+      "ELX-558": 1
+    },
+    "MOD-031": {
+      "ELX-054": 3,
+      "ELX-069": 2,
+      "ELX-293": 2,
+      "ELX-361": 3,
+      "ELX-478": 3,
+      "ELX-571": 3
+    },
+    "MOD-032": {
+      "ELX-023": 2,
+      "ELX-024": 3,
+      "ELX-111": 2,
+      "ELX-381": 1,
+      "ELX-563": 1,
+      "ELX-576": 2
+    },
+    "MOD-033": {
+      "ELX-001": 2,
+      "ELX-050": 1,
+      "ELX-116": 1,
+      "ELX-138": 2,
+      "ELX-436": 2,
+      "ELX-492": 2
+    },
+    "MOD-034": {
+      "ELX-003": 3,
+      "ELX-033": 3,
+      "ELX-368": 1,
+      "ELX-432": 3,
+      "ELX-494": 2,
+      "ELX-520": 2
+    },
+    "MOD-035": {
+      "ELX-235": 1,
+      "ELX-472": 3,
+      "ELX-474": 1,
+      "ELX-488": 1,
+      "ELX-501": 1,
+      "ELX-523": 1
+    },
+    "MOD-036": {
+      "ELX-067": 1,
+      "ELX-149": 2,
+      "ELX-166": 1,
+      "ELX-299": 3,
+      "ELX-524": 3,
+      "ELX-564": 1
+    },
+    "MOD-037": {
+      "ELX-049": 3,
+      "ELX-056": 3,
+      "ELX-102": 1,
+      "ELX-216": 2,
+      "ELX-259": 2,
+      "ELX-285": 1
+    },
+    "MOD-038": {
+      "ELX-043": 3,
+      "ELX-090": 3,
+      "ELX-165": 2,
+      "ELX-192": 3,
+      "ELX-416": 3,
+      "ELX-513": 2
+    },
+    "MOD-039": {
+      "ELX-028": 2,
+      "ELX-113": 1,
+      "ELX-147": 1,
+      "ELX-173": 3,
+      "ELX-262": 3,
+      "ELX-527": 1
+    },
+    "MOD-040": {
+      "ELX-118": 2,
+      "ELX-141": 2,
+      "ELX-247": 3,
+      "ELX-250": 1,
+      "ELX-258": 1,
+      "ELX-480": 1
+    },
+    "MOD-041": {
+      "ELX-009": 3,
+      "ELX-134": 2,
+      "ELX-137": 1,
+      "ELX-346": 2,
+      "ELX-370": 3,
+      "ELX-445": 1
+    },
+    "MOD-042": {
+      "ELX-177": 2,
+      "ELX-287": 1,
+      "ELX-305": 3,
+      "ELX-394": 2,
+      "ELX-413": 1,
+      "ELX-465": 3
+    },
+    "MOD-043": {
+      "ELX-099": 1,
+      "ELX-128": 1,
+      "ELX-236": 3,
+      "ELX-260": 2,
+      "ELX-441": 1,
+      "ELX-455": 2
+    },
+    "MOD-044": {
+      "ELX-011": 1,
+      "ELX-233": 3,
+      "ELX-291": 3,
+      "ELX-306": 2,
+      "ELX-386": 1,
+      "ELX-521": 2
+    },
+    "MOD-045": {
+      "ELX-030": 3,
+      "ELX-220": 2,
+      "ELX-307": 1,
+      "ELX-354": 3,
+      "ELX-401": 1,
+      "ELX-404": 1
+    },
+    "MOD-046": {
+      "ELX-114": 2,
+      "ELX-290": 1,
+      "ELX-344": 1,
+      "ELX-392": 2,
+      "ELX-395": 1,
+      "ELX-483": 2
+    },
+    "MOD-047": {
+      "ELX-158": 2,
+      "ELX-215": 3,
+      "ELX-359": 2,
+      "ELX-367": 1,
+      "ELX-493": 1,
+      "ELX-547": 1
+    },
+    "MOD-048": {
+      "ELX-026": 1,
+      "ELX-313": 1,
+      "ELX-345": 3,
+      "ELX-350": 2,
+      "ELX-402": 3,
+      "ELX-560": 3
+    },
+    "MOD-049": {
+      "ELX-229": 3,
+      "ELX-267": 3,
+      "ELX-331": 1,
+      "ELX-456": 2,
+      "ELX-497": 2,
+      "ELX-519": 3
+    },
+    "MOD-050": {
+      "ELX-144": 2,
+      "ELX-265": 2,
+      "ELX-330": 3,
+      "ELX-414": 1,
+      "ELX-447": 3,
+      "ELX-512": 2
+    },
+    "MOD-051": {
+      "ELX-051": 1,
+      "ELX-181": 3,
+      "ELX-214": 2,
+      "ELX-324": 1,
+      "ELX-382": 1,
+      "ELX-476": 1
+    },
+    "MOD-052": {
+      "ELX-094": 2,
+      "ELX-170": 3,
+      "ELX-310": 1,
+      "ELX-328": 1,
+      "ELX-428": 3,
+      "ELX-549": 1
+    },
+    "MOD-053": {
+      "ELX-039": 2,
+      "ELX-055": 3,
+      "ELX-110": 1,
+      "ELX-190": 1,
+      "ELX-278": 3,
+      "ELX-372": 1
+    },
+    "MOD-054": {
+      "ELX-041": 2,
+      "ELX-211": 2,
+      "ELX-333": 1,
+      "ELX-400": 3,
+      "ELX-464": 1,
+      "ELX-575": 3
+    },
+    "MOD-055": {
+      "ELX-015": 1,
+      "ELX-025": 3,
+      "ELX-029": 2,
+      "ELX-145": 1,
+      "ELX-533": 1,
+      "ELX-543": 2
+    },
+    "MOD-056": {
+      "ELX-046": 2,
+      "ELX-098": 1,
+      "ELX-243": 3,
+      "ELX-294": 1,
+      "ELX-303": 2,
+      "ELX-316": 3
+    },
+    "MOD-057": {
+      "ELX-038": 1,
+      "ELX-140": 3,
+      "ELX-223": 3,
+      "ELX-363": 3,
+      "ELX-396": 2,
+      "ELX-439": 2
+    },
+    "MOD-058": {
+      "ELX-008": 3,
+      "ELX-167": 1,
+      "ELX-338": 3,
+      "ELX-421": 3,
+      "ELX-440": 3,
+      "ELX-516": 3
+    },
+    "MOD-059": {
+      "ELX-064": 3,
+      "ELX-271": 3,
+      "ELX-315": 1,
+      "ELX-477": 2,
+      "ELX-522": 2,
+      "ELX-525": 3
+    },
+    "MOD-060": {
+      "ELX-019": 2,
+      "ELX-205": 1,
+      "ELX-257": 2,
+      "ELX-283": 1,
+      "ELX-318": 2,
+      "ELX-431": 1
+    },
+    "MOD-061": {
+      "ELX-021": 3,
+      "ELX-061": 1,
+      "ELX-417": 2,
+      "ELX-425": 1,
+      "ELX-454": 3,
+      "ELX-510": 3
+    },
+    "MOD-062": {
+      "ELX-068": 3,
+      "ELX-180": 3,
+      "ELX-227": 3,
+      "ELX-403": 1,
+      "ELX-433": 1,
+      "ELX-546": 2
+    },
+    "MOD-063": {
+      "ELX-117": 1,
+      "ELX-161": 1,
+      "ELX-231": 2,
+      "ELX-327": 1,
+      "ELX-506": 1,
+      "ELX-562": 3
+    },
+    "MOD-064": {
+      "ELX-088": 1,
+      "ELX-150": 1,
+      "ELX-178": 3,
+      "ELX-221": 1,
+      "ELX-351": 2,
+      "ELX-542": 2
+    },
+    "MOD-065": {
+      "ELX-065": 3,
+      "ELX-073": 2,
+      "ELX-081": 1,
+      "ELX-095": 1,
+      "ELX-109": 1,
+      "ELX-269": 2
+    },
+    "MOD-066": {
+      "ELX-007": 2,
+      "ELX-031": 1,
+      "ELX-244": 1,
+      "ELX-446": 2,
+      "ELX-537": 2,
+      "ELX-545": 3
+    },
+    "MOD-067": {
+      "ELX-035": 2,
+      "ELX-072": 2,
+      "ELX-106": 2,
+      "ELX-185": 2,
+      "ELX-378": 3,
+      "ELX-532": 2
+    },
+    "MOD-068": {
+      "ELX-060": 2,
+      "ELX-115": 1,
+      "ELX-159": 3,
+      "ELX-365": 2,
+      "ELX-559": 1,
+      "ELX-570": 1
+    },
+    "MOD-069": {
+      "ELX-042": 2,
+      "ELX-191": 1,
+      "ELX-218": 1,
+      "ELX-270": 2,
+      "ELX-322": 2,
+      "ELX-426": 2
+    },
+    "MOD-070": {
+      "ELX-123": 1,
+      "ELX-201": 3,
+      "ELX-347": 3,
+      "ELX-457": 3,
+      "ELX-530": 3,
+      "ELX-561": 3
+    },
+    "MOD-071": {
+      "ELX-126": 1,
+      "ELX-139": 2,
+      "ELX-188": 3,
+      "ELX-284": 2,
+      "ELX-418": 3,
+      "ELX-529": 1
+    },
+    "MOD-072": {
+      "ELX-154": 1,
+      "ELX-232": 1,
+      "ELX-279": 3,
+      "ELX-340": 3,
+      "ELX-460": 2,
+      "ELX-536": 2
+    },
+    "MOD-073": {
+      "ELX-032": 3,
+      "ELX-097": 2,
+      "ELX-160": 2,
+      "ELX-277": 3,
+      "ELX-309": 2,
+      "ELX-535": 2
+    },
+    "MOD-074": {
+      "ELX-142": 2,
+      "ELX-175": 2,
+      "ELX-282": 1,
+      "ELX-435": 3,
+      "ELX-475": 2,
+      "ELX-554": 1
+    },
+    "MOD-075": {
+      "ELX-006": 3,
+      "ELX-176": 1,
+      "ELX-263": 3,
+      "ELX-343": 2,
+      "ELX-411": 2,
+      "ELX-504": 2
+    },
+    "MOD-076": {
+      "ELX-162": 1,
+      "ELX-197": 2,
+      "ELX-288": 3,
+      "ELX-325": 1,
+      "ELX-438": 2,
+      "ELX-514": 3
+    },
+    "MOD-077": {
+      "ELX-045": 1,
+      "ELX-174": 1,
+      "ELX-234": 3,
+      "ELX-342": 3,
+      "ELX-375": 1,
+      "ELX-553": 2
+    },
+    "MOD-078": {
+      "ELX-091": 2,
+      "ELX-179": 3,
+      "ELX-409": 2,
+      "ELX-484": 3,
+      "ELX-498": 3,
+      "ELX-566": 1
+    },
+    "MOD-079": {
+      "ELX-034": 2,
+      "ELX-261": 1,
+      "ELX-321": 1,
+      "ELX-406": 2,
+      "ELX-482": 2,
+      "ELX-518": 1
+    },
+    "MOD-080": {
+      "ELX-132": 3,
+      "ELX-225": 2,
+      "ELX-249": 3,
+      "ELX-254": 1,
+      "ELX-272": 1,
+      "ELX-323": 2
+    },
+    "MOD-081": {
+      "ELX-155": 3,
+      "ELX-182": 3,
+      "ELX-335": 1,
+      "ELX-384": 1,
+      "ELX-466": 1,
+      "ELX-548": 3
+    },
+    "MOD-082": {
+      "ELX-083": 2,
+      "ELX-130": 2,
+      "ELX-153": 3,
+      "ELX-251": 3,
+      "ELX-397": 2,
+      "ELX-461": 2
+    },
+    "MOD-083": {
+      "ELX-195": 3,
+      "ELX-202": 2,
+      "ELX-212": 3,
+      "ELX-311": 2,
+      "ELX-434": 1,
+      "ELX-552": 3
+    },
+    "MOD-084": {
+      "ELX-013": 1,
+      "ELX-071": 2,
+      "ELX-196": 1,
+      "ELX-224": 3,
+      "ELX-352": 1,
+      "ELX-353": 2
+    },
+    "MOD-085": {
+      "ELX-022": 3,
+      "ELX-187": 2,
+      "ELX-230": 2,
+      "ELX-237": 3,
+      "ELX-407": 3,
+      "ELX-496": 1
+    },
+    "MOD-086": {
+      "ELX-036": 2,
+      "ELX-100": 3,
+      "ELX-133": 1,
+      "ELX-186": 2,
+      "ELX-281": 1,
+      "ELX-390": 1
+    },
+    "MOD-087": {
+      "ELX-053": 2,
+      "ELX-300": 2,
+      "ELX-349": 3,
+      "ELX-459": 1,
+      "ELX-550": 2,
+      "ELX-551": 2
+    },
+    "MOD-088": {
+      "ELX-004": 1,
+      "ELX-066": 3,
+      "ELX-169": 1,
+      "ELX-308": 1,
+      "ELX-360": 1,
+      "ELX-415": 2
+    },
+    "MOD-089": {
+      "ELX-164": 3,
+      "ELX-219": 1,
+      "ELX-276": 3,
+      "ELX-364": 3,
+      "ELX-388": 2,
+      "ELX-555": 1
+    },
+    "MOD-090": {
+      "ELX-082": 2,
+      "ELX-273": 2,
+      "ELX-275": 2,
+      "ELX-427": 3,
+      "ELX-479": 1,
+      "ELX-531": 3
+    },
+    "MOD-091": {
+      "ELX-121": 3,
+      "ELX-156": 1,
+      "ELX-200": 1,
+      "ELX-540": 3,
+      "ELX-567": 2,
+      "ELX-574": 3
+    },
+    "MOD-092": {
+      "ELX-014": 2,
+      "ELX-129": 1,
+      "ELX-168": 2,
+      "ELX-226": 2,
+      "ELX-298": 1,
+      "ELX-430": 1
+    },
+    "MOD-093": {
+      "ELX-087": 3,
+      "ELX-268": 2,
+      "ELX-317": 3,
+      "ELX-341": 1,
+      "ELX-420": 2,
+      "ELX-486": 3
+    },
+    "MOD-094": {
+      "ELX-124": 1,
+      "ELX-148": 3,
+      "ELX-209": 2,
+      "ELX-241": 3,
+      "ELX-373": 2,
+      "ELX-573": 1
+    },
+    "MOD-095": {
+      "ELX-077": 2,
+      "ELX-172": 2,
+      "ELX-256": 3,
+      "ELX-356": 2,
+      "ELX-369": 2,
+      "ELX-568": 1
+    },
+    "MOD-096": {
+      "ELX-093": 1,
+      "ELX-314": 3,
+      "ELX-405": 1,
+      "ELX-437": 3,
+      "ELX-534": 3,
+      "ELX-556": 1
+    }
+  },
+  "kits": {
+    "KIT-001": {
+      "MOD-001": 2,
+      "MOD-002": 2,
+      "MOD-083": 3,
+      "MOD-092": 2
+    },
+    "KIT-002": {
+      "MOD-003": 2,
+      "MOD-004": 1,
+      "MOD-017": 3,
+      "MOD-054": 3
+    },
+    "KIT-003": {
+      "MOD-005": 1,
+      "MOD-006": 2,
+      "MOD-026": 3,
+      "MOD-071": 2
+    },
+    "KIT-004": {
+      "MOD-007": 3,
+      "MOD-008": 2,
+      "MOD-014": 1,
+      "MOD-078": 3
+    },
+    "KIT-005": {
+      "MOD-005": 2,
+      "MOD-009": 3,
+      "MOD-010": 2,
+      "MOD-059": 3
+    },
+    "KIT-006": {
+      "MOD-011": 2,
+      "MOD-012": 2,
+      "MOD-059": 3,
+      "MOD-093": 2
+    },
+    "KIT-007": {
+      "MOD-013": 2,
+      "MOD-014": 3,
+      "MOD-049": 2,
+      "MOD-050": 3
+    },
+    "KIT-008": {
+      "MOD-015": 3,
+      "MOD-016": 2,
+      "MOD-034": 3,
+      "MOD-044": 2
+    },
+    "KIT-009": {
+      "MOD-005": 3,
+      "MOD-013": 3,
+      "MOD-017": 3,
+      "MOD-018": 3
+    },
+    "KIT-010": {
+      "MOD-019": 2,
+      "MOD-020": 3,
+      "MOD-057": 2,
+      "MOD-076": 3
+    },
+    "KIT-011": {
+      "MOD-021": 2,
+      "MOD-022": 1,
+      "MOD-033": 3,
+      "MOD-075": 2
+    },
+    "KIT-012": {
+      "MOD-023": 2,
+      "MOD-024": 3,
+      "MOD-040": 2,
+      "MOD-064": 3
+    },
+    "KIT-013": {
+      "MOD-002": 1,
+      "MOD-025": 1,
+      "MOD-026": 3,
+      "MOD-065": 3
+    },
+    "KIT-014": {
+      "MOD-027": 1,
+      "MOD-028": 1,
+      "MOD-068": 2,
+      "MOD-085": 1
+    },
+    "KIT-015": {
+      "MOD-025": 2,
+      "MOD-029": 1,
+      "MOD-030": 2,
+      "MOD-094": 1
+    },
+    "KIT-016": {
+      "MOD-011": 1,
+      "MOD-027": 2,
+      "MOD-031": 2,
+      "MOD-032": 1
+    },
+    "KIT-017": {
+      "MOD-033": 2,
+      "MOD-034": 1,
+      "MOD-064": 2
+    },
+    "KIT-018": {
+      "MOD-023": 2,
+      "MOD-035": 3,
+      "MOD-036": 3,
+      "MOD-067": 3
+    },
+    "KIT-019": {
+      "MOD-037": 1,
+      "MOD-038": 1,
+      "MOD-080": 1,
+      "MOD-082": 1
+    },
+    "KIT-020": {
+      "MOD-039": 1,
+      "MOD-040": 3,
+      "MOD-069": 2
+    },
+    "KIT-021": {
+      "MOD-021": 3,
+      "MOD-041": 3,
+      "MOD-042": 3,
+      "MOD-087": 3
+    },
+    "KIT-022": {
+      "MOD-033": 2,
+      "MOD-043": 1,
+      "MOD-044": 1,
+      "MOD-055": 2
+    },
+    "KIT-023": {
+      "MOD-045": 3,
+      "MOD-046": 3,
+      "MOD-056": 1,
+      "MOD-087": 3
+    },
+    "KIT-024": {
+      "MOD-003": 1,
+      "MOD-043": 1,
+      "MOD-047": 2,
+      "MOD-048": 1
+    },
+    "KIT-025": {
+      "MOD-005": 2,
+      "MOD-019": 1,
+      "MOD-049": 3,
+      "MOD-050": 1
+    },
+    "KIT-026": {
+      "MOD-014": 1,
+      "MOD-046": 2,
+      "MOD-051": 1,
+      "MOD-052": 2
+    },
+    "KIT-027": {
+      "MOD-053": 3,
+      "MOD-054": 3,
+      "MOD-064": 1,
+      "MOD-093": 2
+    },
+    "KIT-028": {
+      "MOD-047": 2,
+      "MOD-055": 1,
+      "MOD-056": 3,
+      "MOD-085": 2
+    },
+    "KIT-029": {
+      "MOD-017": 1,
+      "MOD-038": 1,
+      "MOD-057": 1,
+      "MOD-058": 1
+    },
+    "KIT-030": {
+      "MOD-044": 1,
+      "MOD-057": 2,
+      "MOD-059": 3,
+      "MOD-060": 1
+    },
+    "KIT-031": {
+      "MOD-033": 1,
+      "MOD-061": 1,
+      "MOD-062": 1,
+      "MOD-081": 1
+    },
+    "KIT-032": {
+      "MOD-063": 1,
+      "MOD-064": 1,
+      "MOD-065": 2,
+      "MOD-093": 3
+    },
+    "KIT-033": {
+      "MOD-053": 3,
+      "MOD-065": 2,
+      "MOD-066": 2,
+      "MOD-089": 1
+    },
+    "KIT-034": {
+      "MOD-004": 2,
+      "MOD-067": 1,
+      "MOD-068": 1,
+      "MOD-096": 3
+    },
+    "KIT-035": {
+      "MOD-001": 1,
+      "MOD-028": 2,
+      "MOD-069": 3,
+      "MOD-070": 2
+    },
+    "KIT-036": {
+      "MOD-033": 2,
+      "MOD-071": 2,
+      "MOD-072": 2,
+      "MOD-076": 2
+    },
+    "KIT-037": {
+      "MOD-056": 2,
+      "MOD-072": 3,
+      "MOD-073": 1,
+      "MOD-074": 1
+    },
+    "KIT-038": {
+      "MOD-038": 3,
+      "MOD-075": 3,
+      "MOD-076": 3,
+      "MOD-080": 3
+    },
+    "KIT-039": {
+      "MOD-009": 1,
+      "MOD-066": 3,
+      "MOD-077": 3,
+      "MOD-078": 3
+    },
+    "KIT-040": {
+      "MOD-078": 2,
+      "MOD-079": 1,
+      "MOD-080": 2,
+      "MOD-096": 1
+    },
+    "KIT-041": {
+      "MOD-055": 1,
+      "MOD-081": 2,
+      "MOD-082": 1,
+      "MOD-091": 3
+    },
+    "KIT-042": {
+      "MOD-041": 3,
+      "MOD-083": 2,
+      "MOD-084": 1,
+      "MOD-096": 1
+    },
+    "KIT-043": {
+      "MOD-052": 1,
+      "MOD-085": 2,
+      "MOD-086": 1,
+      "MOD-095": 2
+    },
+    "KIT-044": {
+      "MOD-042": 3,
+      "MOD-045": 1,
+      "MOD-087": 2,
+      "MOD-088": 2
+    },
+    "KIT-045": {
+      "MOD-013": 1,
+      "MOD-089": 1,
+      "MOD-090": 3,
+      "MOD-093": 3
+    },
+    "KIT-046": {
+      "MOD-021": 1,
+      "MOD-047": 3,
+      "MOD-091": 2,
+      "MOD-092": 3
+    },
+    "KIT-047": {
+      "MOD-004": 2,
+      "MOD-050": 2,
+      "MOD-093": 3,
+      "MOD-094": 3
+    },
+    "KIT-048": {
+      "MOD-037": 1,
+      "MOD-048": 1,
+      "MOD-095": 2,
+      "MOD-096": 3
+    }
+  },
+  "orders": [
+    {
+      "order_id": "ORD-001",
+      "kit": "KIT-001",
+      "requested": 71
+    },
+    {
+      "order_id": "ORD-002",
+      "kit": "KIT-002",
+      "requested": 89
+    },
+    {
+      "order_id": "ORD-003",
+      "kit": "KIT-003",
+      "requested": 82
+    },
+    {
+      "order_id": "ORD-004",
+      "kit": "KIT-004",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-005",
+      "kit": "KIT-005",
+      "requested": 115
+    },
+    {
+      "order_id": "ORD-006",
+      "kit": "KIT-006",
+      "requested": 92
+    },
+    {
+      "order_id": "ORD-007",
+      "kit": "KIT-007",
+      "requested": 56
+    },
+    {
+      "order_id": "ORD-008",
+      "kit": "KIT-008",
+      "requested": 104
+    },
+    {
+      "order_id": "ORD-009",
+      "kit": "KIT-009",
+      "requested": 87
+    },
+    {
+      "order_id": "ORD-010",
+      "kit": "KIT-010",
+      "requested": 43
+    },
+    {
+      "order_id": "ORD-011",
+      "kit": "KIT-011",
+      "requested": 45
+    },
+    {
+      "order_id": "ORD-012",
+      "kit": "KIT-012",
+      "requested": 84
+    },
+    {
+      "order_id": "ORD-013",
+      "kit": "KIT-013",
+      "requested": 82
+    },
+    {
+      "order_id": "ORD-014",
+      "kit": "KIT-014",
+      "requested": 98
+    },
+    {
+      "order_id": "ORD-015",
+      "kit": "KIT-015",
+      "requested": 113
+    },
+    {
+      "order_id": "ORD-016",
+      "kit": "KIT-016",
+      "requested": 79
+    },
+    {
+      "order_id": "ORD-017",
+      "kit": "KIT-017",
+      "requested": 36
+    },
+    {
+      "order_id": "ORD-018",
+      "kit": "KIT-018",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-019",
+      "kit": "KIT-019",
+      "requested": 99
+    },
+    {
+      "order_id": "ORD-020",
+      "kit": "KIT-020",
+      "requested": 62
+    },
+    {
+      "order_id": "ORD-021",
+      "kit": "KIT-021",
+      "requested": 78
+    },
+    {
+      "order_id": "ORD-022",
+      "kit": "KIT-022",
+      "requested": 46
+    },
+    {
+      "order_id": "ORD-023",
+      "kit": "KIT-023",
+      "requested": 51
+    },
+    {
+      "order_id": "ORD-024",
+      "kit": "KIT-024",
+      "requested": 102
+    },
+    {
+      "order_id": "ORD-025",
+      "kit": "KIT-025",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-026",
+      "kit": "KIT-026",
+      "requested": 103
+    },
+    {
+      "order_id": "ORD-027",
+      "kit": "KIT-027",
+      "requested": 114
+    },
+    {
+      "order_id": "ORD-028",
+      "kit": "KIT-028",
+      "requested": 44
+    },
+    {
+      "order_id": "ORD-029",
+      "kit": "KIT-029",
+      "requested": 58
+    },
+    {
+      "order_id": "ORD-030",
+      "kit": "KIT-030",
+      "requested": 116
+    },
+    {
+      "order_id": "ORD-031",
+      "kit": "KIT-031",
+      "requested": 42
+    },
+    {
+      "order_id": "ORD-032",
+      "kit": "KIT-032",
+      "requested": 32
+    },
+    {
+      "order_id": "ORD-033",
+      "kit": "KIT-033",
+      "requested": 112
+    },
+    {
+      "order_id": "ORD-034",
+      "kit": "KIT-034",
+      "requested": 57
+    },
+    {
+      "order_id": "ORD-035",
+      "kit": "KIT-035",
+      "requested": 62
+    },
+    {
+      "order_id": "ORD-036",
+      "kit": "KIT-036",
+      "requested": 88
+    },
+    {
+      "order_id": "ORD-037",
+      "kit": "KIT-037",
+      "requested": 77
+    },
+    {
+      "order_id": "ORD-038",
+      "kit": "KIT-038",
+      "requested": 105
+    },
+    {
+      "order_id": "ORD-039",
+      "kit": "KIT-039",
+      "requested": 55
+    },
+    {
+      "order_id": "ORD-040",
+      "kit": "KIT-040",
+      "requested": 116
+    },
+    {
+      "order_id": "ORD-041",
+      "kit": "KIT-041",
+      "requested": 34
+    },
+    {
+      "order_id": "ORD-042",
+      "kit": "KIT-042",
+      "requested": 56
+    },
+    {
+      "order_id": "ORD-043",
+      "kit": "KIT-043",
+      "requested": 78
+    },
+    {
+      "order_id": "ORD-044",
+      "kit": "KIT-044",
+      "requested": 73
+    },
+    {
+      "order_id": "ORD-045",
+      "kit": "KIT-045",
+      "requested": 77
+    },
+    {
+      "order_id": "ORD-046",
+      "kit": "KIT-046",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-047",
+      "kit": "KIT-047",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-048",
+      "kit": "KIT-048",
+      "requested": 63
+    },
+    {
+      "order_id": "ORD-049",
+      "kit": "KIT-001",
+      "requested": 117
+    },
+    {
+      "order_id": "ORD-050",
+      "kit": "KIT-002",
+      "requested": 82
+    },
+    {
+      "order_id": "ORD-051",
+      "kit": "KIT-003",
+      "requested": 100
+    },
+    {
+      "order_id": "ORD-052",
+      "kit": "KIT-004",
+      "requested": 58
+    },
+    {
+      "order_id": "ORD-053",
+      "kit": "KIT-005",
+      "requested": 111
+    },
+    {
+      "order_id": "ORD-054",
+      "kit": "KIT-006",
+      "requested": 105
+    },
+    {
+      "order_id": "ORD-055",
+      "kit": "KIT-007",
+      "requested": 87
+    },
+    {
+      "order_id": "ORD-056",
+      "kit": "KIT-008",
+      "requested": 98
+    },
+    {
+      "order_id": "ORD-057",
+      "kit": "KIT-009",
+      "requested": 117
+    },
+    {
+      "order_id": "ORD-058",
+      "kit": "KIT-010",
+      "requested": 39
+    },
+    {
+      "order_id": "ORD-059",
+      "kit": "KIT-011",
+      "requested": 47
+    },
+    {
+      "order_id": "ORD-060",
+      "kit": "KIT-012",
+      "requested": 70
+    },
+    {
+      "order_id": "ORD-061",
+      "kit": "KIT-013",
+      "requested": 86
+    },
+    {
+      "order_id": "ORD-062",
+      "kit": "KIT-014",
+      "requested": 99
+    },
+    {
+      "order_id": "ORD-063",
+      "kit": "KIT-015",
+      "requested": 85
+    },
+    {
+      "order_id": "ORD-064",
+      "kit": "KIT-016",
+      "requested": 98
+    },
+    {
+      "order_id": "ORD-065",
+      "kit": "KIT-017",
+      "requested": 44
+    },
+    {
+      "order_id": "ORD-066",
+      "kit": "KIT-018",
+      "requested": 88
+    },
+    {
+      "order_id": "ORD-067",
+      "kit": "KIT-019",
+      "requested": 30
+    },
+    {
+      "order_id": "ORD-068",
+      "kit": "KIT-020",
+      "requested": 95
+    },
+    {
+      "order_id": "ORD-069",
+      "kit": "KIT-021",
+      "requested": 49
+    },
+    {
+      "order_id": "ORD-070",
+      "kit": "KIT-022",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-071",
+      "kit": "KIT-023",
+      "requested": 103
+    },
+    {
+      "order_id": "ORD-072",
+      "kit": "KIT-024",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-073",
+      "kit": "KIT-025",
+      "requested": 46
+    },
+    {
+      "order_id": "ORD-074",
+      "kit": "KIT-026",
+      "requested": 99
+    },
+    {
+      "order_id": "ORD-075",
+      "kit": "KIT-027",
+      "requested": 110
+    },
+    {
+      "order_id": "ORD-076",
+      "kit": "KIT-028",
+      "requested": 74
+    },
+    {
+      "order_id": "ORD-077",
+      "kit": "KIT-029",
+      "requested": 37
+    },
+    {
+      "order_id": "ORD-078",
+      "kit": "KIT-030",
+      "requested": 93
+    },
+    {
+      "order_id": "ORD-079",
+      "kit": "KIT-031",
+      "requested": 118
+    },
+    {
+      "order_id": "ORD-080",
+      "kit": "KIT-032",
+      "requested": 57
+    },
+    {
+      "order_id": "ORD-081",
+      "kit": "KIT-033",
+      "requested": 71
+    },
+    {
+      "order_id": "ORD-082",
+      "kit": "KIT-034",
+      "requested": 95
+    },
+    {
+      "order_id": "ORD-083",
+      "kit": "KIT-035",
+      "requested": 74
+    },
+    {
+      "order_id": "ORD-084",
+      "kit": "KIT-036",
+      "requested": 52
+    },
+    {
+      "order_id": "ORD-085",
+      "kit": "KIT-037",
+      "requested": 104
+    },
+    {
+      "order_id": "ORD-086",
+      "kit": "KIT-038",
+      "requested": 64
+    },
+    {
+      "order_id": "ORD-087",
+      "kit": "KIT-039",
+      "requested": 99
+    },
+    {
+      "order_id": "ORD-088",
+      "kit": "KIT-040",
+      "requested": 44
+    },
+    {
+      "order_id": "ORD-089",
+      "kit": "KIT-041",
+      "requested": 107
+    },
+    {
+      "order_id": "ORD-090",
+      "kit": "KIT-042",
+      "requested": 120
+    },
+    {
+      "order_id": "ORD-091",
+      "kit": "KIT-043",
+      "requested": 50
+    },
+    {
+      "order_id": "ORD-092",
+      "kit": "KIT-044",
+      "requested": 106
+    },
+    {
+      "order_id": "ORD-093",
+      "kit": "KIT-045",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-094",
+      "kit": "KIT-046",
+      "requested": 112
+    },
+    {
+      "order_id": "ORD-095",
+      "kit": "KIT-047",
+      "requested": 99
+    },
+    {
+      "order_id": "ORD-096",
+      "kit": "KIT-048",
+      "requested": 106
+    },
+    {
+      "order_id": "ORD-097",
+      "kit": "KIT-001",
+      "requested": 92
+    },
+    {
+      "order_id": "ORD-098",
+      "kit": "KIT-002",
+      "requested": 102
+    },
+    {
+      "order_id": "ORD-099",
+      "kit": "KIT-003",
+      "requested": 116
+    },
+    {
+      "order_id": "ORD-100",
+      "kit": "KIT-004",
+      "requested": 32
+    },
+    {
+      "order_id": "ORD-101",
+      "kit": "KIT-005",
+      "requested": 68
+    },
+    {
+      "order_id": "ORD-102",
+      "kit": "KIT-006",
+      "requested": 53
+    },
+    {
+      "order_id": "ORD-103",
+      "kit": "KIT-007",
+      "requested": 115
+    },
+    {
+      "order_id": "ORD-104",
+      "kit": "KIT-008",
+      "requested": 81
+    },
+    {
+      "order_id": "ORD-105",
+      "kit": "KIT-009",
+      "requested": 89
+    },
+    {
+      "order_id": "ORD-106",
+      "kit": "KIT-010",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-107",
+      "kit": "KIT-011",
+      "requested": 45
+    },
+    {
+      "order_id": "ORD-108",
+      "kit": "KIT-012",
+      "requested": 89
+    },
+    {
+      "order_id": "ORD-109",
+      "kit": "KIT-013",
+      "requested": 68
+    },
+    {
+      "order_id": "ORD-110",
+      "kit": "KIT-014",
+      "requested": 63
+    },
+    {
+      "order_id": "ORD-111",
+      "kit": "KIT-015",
+      "requested": 76
+    },
+    {
+      "order_id": "ORD-112",
+      "kit": "KIT-016",
+      "requested": 71
+    },
+    {
+      "order_id": "ORD-113",
+      "kit": "KIT-017",
+      "requested": 102
+    },
+    {
+      "order_id": "ORD-114",
+      "kit": "KIT-018",
+      "requested": 48
+    },
+    {
+      "order_id": "ORD-115",
+      "kit": "KIT-019",
+      "requested": 42
+    },
+    {
+      "order_id": "ORD-116",
+      "kit": "KIT-020",
+      "requested": 74
+    },
+    {
+      "order_id": "ORD-117",
+      "kit": "KIT-021",
+      "requested": 45
+    },
+    {
+      "order_id": "ORD-118",
+      "kit": "KIT-022",
+      "requested": 72
+    },
+    {
+      "order_id": "ORD-119",
+      "kit": "KIT-023",
+      "requested": 92
+    },
+    {
+      "order_id": "ORD-120",
+      "kit": "KIT-024",
+      "requested": 115
+    },
+    {
+      "order_id": "ORD-121",
+      "kit": "KIT-025",
+      "requested": 37
+    },
+    {
+      "order_id": "ORD-122",
+      "kit": "KIT-026",
+      "requested": 41
+    },
+    {
+      "order_id": "ORD-123",
+      "kit": "KIT-027",
+      "requested": 60
+    },
+    {
+      "order_id": "ORD-124",
+      "kit": "KIT-028",
+      "requested": 61
+    },
+    {
+      "order_id": "ORD-125",
+      "kit": "KIT-029",
+      "requested": 108
+    },
+    {
+      "order_id": "ORD-126",
+      "kit": "KIT-030",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-127",
+      "kit": "KIT-031",
+      "requested": 88
+    },
+    {
+      "order_id": "ORD-128",
+      "kit": "KIT-032",
+      "requested": 75
+    },
+    {
+      "order_id": "ORD-129",
+      "kit": "KIT-033",
+      "requested": 68
+    },
+    {
+      "order_id": "ORD-130",
+      "kit": "KIT-034",
+      "requested": 99
+    },
+    {
+      "order_id": "ORD-131",
+      "kit": "KIT-035",
+      "requested": 39
+    },
+    {
+      "order_id": "ORD-132",
+      "kit": "KIT-036",
+      "requested": 43
+    },
+    {
+      "order_id": "ORD-133",
+      "kit": "KIT-037",
+      "requested": 76
+    },
+    {
+      "order_id": "ORD-134",
+      "kit": "KIT-038",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-135",
+      "kit": "KIT-039",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-136",
+      "kit": "KIT-040",
+      "requested": 97
+    },
+    {
+      "order_id": "ORD-137",
+      "kit": "KIT-041",
+      "requested": 105
+    },
+    {
+      "order_id": "ORD-138",
+      "kit": "KIT-042",
+      "requested": 61
+    },
+    {
+      "order_id": "ORD-139",
+      "kit": "KIT-043",
+      "requested": 94
+    },
+    {
+      "order_id": "ORD-140",
+      "kit": "KIT-044",
+      "requested": 117
+    },
+    {
+      "order_id": "ORD-141",
+      "kit": "KIT-045",
+      "requested": 54
+    },
+    {
+      "order_id": "ORD-142",
+      "kit": "KIT-046",
+      "requested": 117
+    },
+    {
+      "order_id": "ORD-143",
+      "kit": "KIT-047",
+      "requested": 83
+    },
+    {
+      "order_id": "ORD-144",
+      "kit": "KIT-048",
+      "requested": 112
+    }
+  ],
+  "rules": "Each kit lists module quantities; each module lists component SKU quantities. Expand all modules, multiplying quantities and summing repeated SKU requirements. Pool closing inventory across all eight sites per SKU. Process orders in the listed order. For each order, fill as many whole kits as possible up to requested, consume the components immediately, and carry remaining stocks forward. For a partially filled order, limiting_sku is the lexicographically smallest SKU whose remaining stock after this order is less than the quantity needed for one further kit. For a fully filled order, limiting_sku is null. All components are required."
+}

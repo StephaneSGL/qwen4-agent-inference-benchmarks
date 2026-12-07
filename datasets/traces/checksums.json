@@ -1,0 +1,16 @@
+{
+  "compactions.csv": "3ceec9d2e9c01492c415068025535a83689a81bcb567a3a5b61c71d7d60f38ba",
+  "data-dictionary.json": "72b6b2bb8ba167e6a89c1926802bdbbcd661a403f6e494b898877c3299aa0125",
+  "gpu-samples.csv": "2d93489349c774492631a6230e5aaa884502dab59b41ccbace3e23e0f665f257",
+  "hardware-profiles.json": "8d343f6bf7fb063def6a703dbd0ddc0e0369163cac14dc611418f977593cc329",
+  "milestones.csv": "764274092918c9e37eb7fb1e71d44e0d4cbf504d97ec0134efee7687f3fd6026",
+  "provenance.json": "e20dbb1d312a15f2c3a652ad7f35ac1e0f343082a8dd02b8b25350bd95ca3c34",
+  "raw/davidau/checkpoint.json": "77024150e61793eb91cbfbfd0d31e7e073bc291e858bc40e04db02d988d01ebe",
+  "raw/davidau/david-metrics.json": "6d19d0aeaf75063443183d7b5cc3434d6d102639f6c2073cc7eb9cf8173b1f6d",
+  "raw/davidau/gpu-utilization.json": "eac72eb4a430ed6ada3482ae7f35b1e47afe9d5ad39d7af247603ace3cb8f66d",
+  "raw/davidau-startup/david-error.json": "49a907b13f81bb48b7f869ab52ce96c1a3060fbbf3d37bf8ba14e2562d40bfcd",
+  "raw/davidau-startup/gpu-utilization.json": "c368c5fd769d62cf9e0b2792928beb619a4551fa5ad3ff93859826c2bec666ba",
+  "raw/qwen4/checkpoint.json": "6af1c85cb035a4c931050838870e76260e8695a061426167618981caf0043560",
+  "raw/qwen4/gpu-utilization.json": "0ca06803c1fd09f9d42dca61c2e090af2c4487b0c0f4100c37ca772cdbf989cf",
+  "turns.csv": "548c167c771e8db0a0226b2b9af0c5604d0981d6ef2b851f08d4185c24f11527"
+}

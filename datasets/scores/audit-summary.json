@@ -1,0 +1,81 @@
+{
+  "qwen4": {
+    "final": {
+      "total_documents": 576,
+      "submitted_documents": 576,
+      "exact_rows": 560,
+      "wrong_submitted_rows": 16,
+      "pending_rows": 0,
+      "correct_site_values": 4592,
+      "submitted_site_values": 4608,
+      "total_site_values": 4608,
+      "correct_void_sets": 576,
+      "allocation": "wrong",
+      "passed": false,
+      "priority_orders": 144,
+      "exact_order_rows": 140,
+      "correct_order_quantities": 142,
+      "correct_order_constraints": 142,
+      "offline_allocator_on_delivered_stock": {
+        "priority_orders": 144,
+        "exact_order_rows_against_oracle": 144,
+        "correct_quantities_against_oracle": 144,
+        "exact_order_rows_matching_agent": 140
+      },
+      "grade_discrepancies": {}
+    },
+    "one_hour": null,
+    "last_observation_by_900s": {
+      "elapsed_s": 879.725,
+      "turns": 58,
+      "submitted": 556,
+      "exact": 541,
+      "max_prompt": 229192,
+      "output_tokens": 371608
+    }
+  },
+  "davidau": {
+    "final": {
+      "total_documents": 576,
+      "submitted_documents": 436,
+      "exact_rows": 436,
+      "wrong_submitted_rows": 0,
+      "pending_rows": 140,
+      "correct_site_values": 3488,
+      "submitted_site_values": 3488,
+      "total_site_values": 4608,
+      "correct_void_sets": 436,
+      "allocation": "pending",
+      "passed": false,
+      "priority_orders": 144,
+      "grade_discrepancies": {}
+    },
+    "one_hour": {
+      "elapsed_s": 3600.0,
+      "turns_completed": 204,
+      "max_completed_prompt": 229273,
+      "completed_output_tokens": 297782,
+      "grade": {
+        "allocation_exact": false,
+        "release_plan_submitted": false,
+        "total_documents": 576,
+        "submitted_documents": 404,
+        "correct_site_values": 3232,
+        "total_site_values": 4608,
+        "correct_void_sets": 404,
+        "exact_rows": 404,
+        "passed": false,
+        "tool_calls": 204
+      },
+      "note": "Recorded snapshot of completed turns and submissions at timer callback; in-flight response token counts are unavailable. Grade is the worker aggregate, not an independent snapshot replay."
+    },
+    "last_observation_by_900s": {
+      "elapsed_s": 871.532,
+      "turns": 57,
+      "submitted": 112,
+      "exact": 112,
+      "max_prompt": 191960,
+      "output_tokens": 83008
+    }
+  }
+}

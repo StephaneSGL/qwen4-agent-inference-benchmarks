@@ -1,0 +1,24 @@
+{
+  "observed_cost_usd": "4.537467",
+  "ledger_checked_utc": "2026-12-07T22:23:20.988317+00:00",
+  "charge_rounded_for_display_usd": "4.54",
+  "matched_account_credit_change": true,
+  "jobs": [
+    {
+      "arm": "qwen4",
+      "scored": true,
+      "final_charge_usd": "1.466656"
+    },
+    {
+      "arm": "davidau-startup",
+      "scored": false,
+      "final_charge_usd": null
+    },
+    {
+      "arm": "davidau",
+      "scored": true,
+      "final_charge_usd": "3.070811"
+    }
+  ],
+  "startup_attempt": "The first DavidAU process exited with code 127 before the episode. No separate charge appeared at reconciliation."
+}

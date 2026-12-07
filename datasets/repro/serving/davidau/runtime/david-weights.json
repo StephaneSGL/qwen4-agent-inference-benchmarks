@@ -1,0 +1,9 @@
+{
+  "repo": "DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF",
+  "revision": "bddf986b12012f60d85ae1b75b50a28342f06266",
+  "filename": "Qwen3.8-27B-TurboFCFusion-735-882-Here-Uncen-NEO-CODER-MAX-MTP-Q8_0.gguf",
+  "size": 30239020576,
+  "sha256": "54f27515edb20675f289f99b9c6d40d114fb634db21bae3fd4c901661aba85b9",
+  "evidence": "https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF/blob/bddf986b12012f60d85ae1b75b50a28342f06266/Qwen3.8-27B-TurboFCFusion-735-882-Here-Uncen-NEO-CODER-MAX-MTP-Q8_0.gguf",
+  "draft": "MTP head embedded in the same GGUF, no external draft"
+}

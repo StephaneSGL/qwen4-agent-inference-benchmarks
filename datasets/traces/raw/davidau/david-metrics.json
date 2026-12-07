@@ -1,0 +1,28 @@
+{
+  "source": "llama.cpp a105b192467c08611c1a00aec4f322bb947275ee /metrics",
+  "before": {
+    "status": "ok",
+    "values": {
+      "llamacpp:spec_decode_num_draft_tokens_total": 0.0,
+      "llamacpp:spec_decode_num_accepted_tokens_total": 0.0,
+      "llamacpp:spec_decode_num_drafts_total": 0.0
+    },
+    "missing": []
+  },
+  "after": {
+    "status": "ok",
+    "values": {
+      "llamacpp:spec_decode_num_draft_tokens_total": 245256.0,
+      "llamacpp:spec_decode_num_accepted_tokens_total": 239270.0,
+      "llamacpp:spec_decode_num_drafts_total": 81752.0
+    },
+    "missing": []
+  },
+  "delta": {
+    "llamacpp:spec_decode_num_draft_tokens_total": 245256.0,
+    "llamacpp:spec_decode_num_accepted_tokens_total": 239270.0,
+    "llamacpp:spec_decode_num_drafts_total": 81752.0
+  },
+  "draft_generation_observed": true,
+  "acceptance_fraction": 0.9755928499200835
+}

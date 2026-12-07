@@ -1,0 +1,5 @@
+survey_id,reporter,model,metric,value,unit,setting,equipment_or_service,url
+S12,StephaneGSL,Qwen4-35B-A3B community FP8 abliterated,end-to-end output rate,134.05,tokens/s,ordinary decode,RTX PRO 6000 Blackwell Server Edition,https://huggingface.co/datasets/StephaneGSL/qwen4-fp8-vllm-benchmark
+S12,StephaneGSL,Qwen4-35B-A3B community FP8 abliterated,end-to-end output rate,213.47,tokens/s,DFlash2,RTX PRO 6000 Blackwell Server Edition,https://huggingface.co/datasets/StephaneGSL/qwen4-fp8-vllm-benchmark
+S12,StephaneGSL,Qwen4-35B-A3B community FP8 abliterated,median time to first text,192.55,ms,ordinary decode,RTX PRO 6000 Blackwell Server Edition,https://huggingface.co/datasets/StephaneGSL/qwen4-fp8-vllm-benchmark
+S12,StephaneGSL,Qwen4-35B-A3B community FP8 abliterated,median time to first text,195.87,ms,DFlash2,RTX PRO 6000 Blackwell Server Edition,https://huggingface.co/datasets/StephaneGSL/qwen4-fp8-vllm-benchmark
