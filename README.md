@@ -10,7 +10,7 @@ A warehouse agent has to close 576 inventory journals across eight depots, then 
 | Peak sampled VRAM, GiB | 93.54 | 45.47 |
 | GPU charge for the scored run, USD | 1.466656 | 3.070811 |
 
-Each system ran one trajectory with a 262,144-token context on an NVIDIA RTX PRO 6000 Blackwell Server Edition. Both missed the strict pass. The comaprison covers the deployed configurations, including their models, tokenizers, engines and decoding settings. [Download the paper](paper/elixir-warehouse-benchmark.pdf)
+Each system ran one trajectory with a 262,144-token context on an NVIDIA RTX PRO 6000 Blackwell Server Edition. Both missed the strict pass. The comaprison covers the deployed configurations, including their models, tokenizers, engines and decoding settings. [Download the paper](https://raw.githubusercontent.com/StephaneSGL/qwen4-agent-inference-benchmarks/main/paper/elixir-warehouse-benchmark.pdf)
 
 [![Inventory progress and GPU memory during the two missions](figures/comparison.png)](figures/comparison.png)
 

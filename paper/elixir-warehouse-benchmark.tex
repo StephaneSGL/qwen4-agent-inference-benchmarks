@@ -1,0 +1,109 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=3cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{xcolor}
+\definecolor{linkblue}{rgb}{0,0,.55}
+\usepackage[colorlinks=true,allcolors=linkblue]{hyperref}
+\hypersetup{pdftitle={Closing the warehouse shift: A long-horizon comparison of Qwen4 and DavidAU on one Blackwell GPU},pdfauthor={StephaneGSL},pdflang={en}}
+\input{elixir-figures}
+\title{Closing the warehouse shift\\
+A long-horizon comparison of Qwen4 and DavidAU\\
+on one Blackwell GPU}
+\author{StephaneGSL}
+\date{7 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+Elixir asks an agent to reconcile 576 product journals across eight depots and use the resulting stock to fill 144 orders. We ran the same shift once per system on an NVIDIA RTX PRO 6000 Blackwell, with a 65-minute deadline. Qwen4-35B-A3B with SGLang and DFlash2 submitted a release after 24~min~55~s. Independent replay found 560 exact journals and 140 exact orders. DavidAU Qwen3.8-27B with llama.cpp and multi-token prediction reached the deadline with 436 exact journals and no order plan. On those same 436 journals, Qwen4 matched the reference on 424. Neither system satisfied the full release criterion.
+\end{abstract}
+
+\tableofcontents
+
+\section{The warehouse task}
+Each journal records the opening stock of one product at eight depots, followed by 24 numbered entries and three cancellations. An entry can receive or dispatch stock, adjust a balance, move units between depots, or replace a depot's balance with a physical count. A cancellation removes the named entry retrospectively. If that entry was a physical count, subsequent movements must be applied to the balance that would have existed without the count. In total the shift contains 15,552 events. A journal is exact when its eight closing balances and its set of cancelled entry identifiers all agree with an independent replay.
+
+Orders draw on the same stock. A bill of materials specifies how to assemble 48 kits from 96 modules and the modules from component products. The agent pools each product's closing stock across depots and processes the 144 orders in priority order. Each order consumes the components needed for the kits it can fill. For a partial fill, the agent must also identify the first component, in lexicographic order, that prevents it from assembling one more kit. A successful release requires all 576 exact journals and all 144 exact order rows. The task generator and scoring code are available in the reproduction archive~\cite{reproduction}.
+
+\section{Serving configurations and timing}
+Each system served one active conversation on a single 96~GB NVIDIA RTX PRO 6000 Blackwell Server Edition. Both received the same generated shift (seed 20261207), initial messages and tool schemas. Both used their native \texttt{xhigh} reasoning setting, greedy decoding, sampling seed 42 and an admitted context of 262,144 tokens. The 65-minute clock began after setup. Submitting a final release ended the episode immediately.
+
+Table~\ref{tab:serving} gives the serving configuration of each system. Each completed one scored run.
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{@{}lll@{}}
+\hline
+Setting & Qwen4~\cite{qwenweights,draftweights} & DavidAU~\cite{davidweights} \\
+\hline
+Target weights & 35B-A3B FP8 safetensors & 27B Q8\_0 GGUF \\
+Runtime & SGLang & llama.cpp b13004 \\
+Draft method & DFlash2, block size 8 & Embedded MTP, up to 3 tokens \\
+Attention cache & BF16 & FP16 \\
+\hline
+\end{tabular}
+\caption{Serving configurations. Qwen4 used ReplaySSM for recurrent state. MTP denotes multi-token prediction.}
+\label{tab:serving}
+\end{table}
+
+\section{Results}
+\subsection{Coverage and accuracy}
+Figure~\ref{fig:progress} shows the number of exact journals over time. The last recorded checkpoints before 15 minutes occurred at 14~min~40~s for Qwen4 and 14~min~32~s for DavidAU. At those checkpoints the agents had submitted 556 and 112 journals, of which 541 and 112 were exact. At 60 minutes the DavidAU worker recorded 404 exact journals and 3,232 correct depot balances. At the deadline, DavidAU had submitted journals for 436 products. Matching those product identifiers across the two runs gives 424 exact journals for Qwen4 and 436 for DavidAU. Table~\ref{tab:elixir-results} reports the final submissions~\cite{scores}.
+
+\begin{figure}[htbp]
+\centering
+\journalplot
+\caption{Exact journals at each recorded checkpoint. Filled circles show Qwen4 and open circles show DavidAU. Time starts when the agent receives the shift.}
+\label{fig:progress}
+\end{figure}
+
+\begin{table}[htbp]
+\centering
+\begin{tabular}{lrr}
+\hline
+Measure & Qwen4 & DavidAU \\
+\hline
+Mission time & 24 min 55 s & 65 min 00 s \\
+Stopping event & Release submitted & Deadline \\
+Journals submitted (of 576) & 576 & 436 \\
+Exact journals (of 576) & 560 & 436 \\
+Exact journals on shared set (of 436) & 424 & 436 \\
+Exact depot balances (of 4,608) & 4,592 & 3,488 \\
+Exact cancellation sets (of 576) & 576 & 436 \\
+Exact order rows (of 144) & 140 & No plan submitted \\
+\hline
+\end{tabular}
+\caption{Final inventory and order results on the same shift. The shared set contains the 436 products submitted by both systems.}
+\label{tab:elixir-results}
+\end{table}
+
+\subsection{Context use, device memory and cost}
+Qwen4 completed 77 model turns and made 288 tool calls. DavidAU completed 220 turns and made 220 tool calls. Their largest completed inputs were 229,192 and 229,273 tokens, respectively. Counting both input and output, the largest completed calls reached 262,128 and 229,379 tokens. The conversation history was compacted ten times for Qwen4 and five times for DavidAU. The token counts use each system's own tokenizer~\cite{traces}.
+
+Figure~\ref{fig:memory} gives peak device-wide GPU memory. Usage reached 93.54~GiB for Qwen4 and 45.47~GiB for DavidAU, including memory reserved by the runtimes. The monitor polled about every two seconds during the mission. Mean sampled GPU utilization was 86.55\% over 736 samples for Qwen4 and 90.23\% over 1,920 samples for DavidAU. The scored jobs cost US\$1.466656 and US\$3.070811 for 32 and 67 billed minutes, respectively, or US\$4.537467 in total. An earlier DavidAU launch stopped before model loading and had no separate charge at reconciliation~\cite{scores,traces}.
+
+\begin{figure}[htbp]
+\centering
+\memoryplot
+\caption{Maximum device memory observed during each mission. The driver samples include memory reserved by the inference engine.}
+\label{fig:memory}
+\end{figure}
+
+\section{Inventory errors and order allocation}
+Each of Qwen4's 16 incorrect journals had one incorrect depot balance. All 576 cancellation sets were exact. A stock-total check applied after the run flagged all 16 incorrect journals and none of the 560 exact ones. It compares the sum of the submitted depot balances with the expected total after valid external movements and physical counts. Transfers cancel in this sum. Equal and opposite errors at two depots can therefore escape the check, as can a wrong cancellation set that leaves the total unchanged.
+
+The submitted order plan gave the correct fill quantity for 142 of 144 orders and the correct limiting-component field for 142. Both fields were correct on 140 rows. A deterministic allocator then processed the original orders using the stock Qwen4 had actually submitted, including the 16 incorrect balances. All 144 resulting rows matched the reference. For this shift, the submitted stock was sufficient to reconstruct the correct allocation. Both checks ran after the episode. Their effects on agent decisions, elapsed time and strict release success remain unmeasured~\cite{scores,reproduction}.
+
+\section{Scope of the comparison}
+The two stopping times correspond to different outcomes. Qwen4 submitted a release with errors, while DavidAU reached the deadline with 140 journals and the order plan still outstanding. Time to a fully correct release was unobserved in both runs. Each result describes one trajectory on one generated shift. Model weights, tokenizers, inference engines, caches and speculative decoding methods all varied between the runs. DavidAU accepted 239,270 of 245,256 draft tokens (97.56\%). Measuring the contribution of either speculative decoder to task completion would require holding the rest of its serving configuration fixed and repeating the task with speculation disabled.
+
+\begin{thebibliography}{9}
+\bibitem{scores} StephaneGSL. \href{https://huggingface.co/datasets/StephaneGSL/elixir-agent-scores}{\emph{Elixir agent scores}}. Episode results, independent replay and order-level scores, 2026.
+\bibitem{traces} StephaneGSL. \href{https://huggingface.co/datasets/StephaneGSL/elixir-agent-traces}{\emph{Elixir agent traces}}. Turn records, milestones, compactions and GPU samples, 2026.
+\bibitem{reproduction} StephaneGSL. \href{https://huggingface.co/datasets/StephaneGSL/elixir-agent-reproduction}{\emph{Elixir agent reproduction archive}}. Task generator, inputs, serving configurations and scoring code, 2026. \href{https://github.com/StephaneSGL/qwen4-agent-inference-benchmarks}{Study repository on GitHub}.
+\bibitem{qwenweights} miaomiao1233. \href{https://huggingface.co/miaomiao1233/Qwen4-35B-A3B-Uncensored-Q8-GGUF/tree/47573dd0a42e3e771d6e204a77ec04cb1ccdbb63}{\emph{Qwen4-35B-A3B target checkpoint}}, revision \texttt{47573dd0}.
+\bibitem{draftweights} RadixArk. \href{https://huggingface.co/RadixArk/Qwen4-35B-A3B-Dflash2/tree/cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7}{\emph{Qwen4-35B-A3B DFlash2 draft checkpoint}}, revision \texttt{cb9d9b21}.
+\bibitem{davidweights} DavidAU. \href{https://huggingface.co/DavidAU/Qwen3.8-27B-TURBO-Fable-Cold-Fusion-735-882-Heretic-Uncensored-NEO-CODER-MAX-MTP-GGUF/tree/bddf986b12012f60d85ae1b75b50a28342f06266}{\emph{Qwen3.8-27B NEO-CODER-MAX-MTP GGUF}}, revision \texttt{bddf986b}.
+\end{thebibliography}
+
+\end{document}
